@@ -1,0 +1,10 @@
+#!/bin/sh
+# Rebuild data/data.zip and models/models.zip when files under data/ changed since the last build, and stage it.
+# data/* is git-ignored except the zip(s); see README 25.16. Install: cp scripts/git-hooks/pre-commit .git/hooks/
+cd "$(git rev-parse --show-toplevel)" || exit 1
+python scripts/make_data_zip.py --if-stale || { echo "pre-commit: make_data_zip.py failed"; exit 1; }
+git add -f data/data.zip
+if [ -f data/data_scores.zip ]; then git add -f data/data_scores.zip; else git rm -q --cached --ignore-unmatch data/data_scores.zip; fi
+python scripts/make_models_zip.py --if-stale || { echo "pre-commit: make_models_zip.py failed"; exit 1; }
+git add -f models/models.zip
+exit 0

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>InView harness</title></head>
+<body>
+<h1>InView harness</h1>
+<button id="go">Start S5 (user activation for model download)</button> <button id="go6">Start S6 (WebLLM)</button>
+<pre id="log"></pre>
+<script type="module">
+  import * as S5 from './s5_nano.js';
+  import * as S6 from './s6_webllm.js';
+  window.S5 = S5; window.S6 = S6;
+  const log = (m) => { document.getElementById('log').textContent += m + '\n'; console.log(m); };
+  window.harnessLog = log;
+  document.getElementById('go').addEventListener('click', async () => {
+    window.__activated = true;
+    try {
+      const cats = await (await fetch('/categories.json')).json();
+      window.__nano = await S5.create(cats, log);
+      log('nano ready ' + JSON.stringify(window.__nano));
+    } catch (e) { window.__nanoErr = String(e); log('nano error ' + e); }
+  });
+  document.getElementById('go6').addEventListener('click', async () => {
+    try {
+      const cats = await (await fetch('/categories.json')).json();
+      window.__s6 = await S6.create(cats, log);
+      log('s6 ready ' + JSON.stringify(window.__s6));
+    } catch (e) { window.__s6Err = String(e); log('s6 error ' + e); }
+  });
+  window.__ready = true;
+</script>
+</body></html>
