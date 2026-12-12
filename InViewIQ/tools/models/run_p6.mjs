@@ -35,10 +35,10 @@ if (SYS === 's1' || SYS === 's2') {
     const emb = (await ext(texts.map((t) => cfg.prefix + t), { pooling: cfg.pooling, normalize: true, truncation: true, max_length: 512 })).tolist();
     return emb.map((e) => softmax(cfg.centroids.map((c) => c.reduce((s, v, d) => s + v * e[d], 0) / 0.05)));
   };
-} else if (SYS === 's4') {
+} else if (SYS === 's4' || SYS === 's4b') {  // s4b: class-balanced variant (referee revision)
   env.localModelPath = path.join(ROOT, 'models');
   env.allowRemoteModels = false;
-  const NAME = 's4_bge_small', MAX = 512;
+  const NAME = SYS === 's4b' ? 's4b_bge_small' : 's4_bge_small', MAX = 512;
   const tok = await AutoTokenizer.from_pretrained(NAME);
   const model = await AutoModelForSequenceClassification.from_pretrained(NAME, { dtype: 'q8', ...sess });
   const SEP = tok.sep_token_id, K = Object.keys(model.config.id2label).length;

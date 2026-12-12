@@ -21,7 +21,9 @@ const CFG = { s5: { profile: 'chrome-profile', port: 8765, cdp: 9333, mod: 'S5' 
   const server = spawn(process.execPath, [path.join(__dirname, 'server.js'), String(CFG.port)], { stdio: 'ignore' });
   const chrome = spawn('C:/Program Files/Google/Chrome/Application/chrome.exe',
     [`--user-data-dir=${path.join(ROOT, 'data', 'p5', CFG.profile)}`, `--remote-debugging-port=${CFG.cdp}`, '--no-first-run',
-     '--no-default-browser-check', '--window-size=1366,900', 'about:blank'], { stdio: 'ignore' });
+     '--no-default-browser-check', '--window-size=1366,900',
+     // keep timers and rendering at full speed when the window is hidden or the session is locked (2026-12-10: ~100 s stalls per item)
+     '--disable-background-timer-throttling', '--disable-backgrounding-occluded-windows', '--disable-renderer-backgrounding', 'about:blank'], { stdio: 'ignore' });
   await new Promise((r) => setTimeout(r, 4000));
   const browser = await chromium.connectOverCDP(`http://127.0.0.1:${CFG.cdp}`);
   const page = await browser.contexts()[0].newPage();

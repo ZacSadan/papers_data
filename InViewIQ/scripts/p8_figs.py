@@ -55,6 +55,14 @@ with open(F / 'tab_mapping.tex', 'w', encoding='utf-8') as f:
     f.write(f'{{{B}scriptsize{B}begin{{longtable}}{{p{{0.27{B}linewidth}}p{{0.66{B}linewidth}}}}\n'
             f'{B}caption{{Mapping from editorial section names (case-insensitive regular expressions, shown simplified) to IAB Tier-1 categories.}}{B}label{{tab:mapping}}{NL}\n'
             f'{B}toprule\nCategory & Section-name patterns {NL}\n{B}midrule{B}endhead\n')
-    for c, pat in RULES.items(): f.write(f"{amp(c)} & {esc(pat)} {NL}\n")
+    # readable forms of regex shorthands (referee: parsing artefacts such as "university, ies")
+    FIX = [('university, ies', 'university, universities'), ('art and, ' + B + '& design', 'art and design, art ' + B + '& design'),
+           ('theater, re', 'theater, theatre'), ('gallery, ies', 'gallery, galleries'), ('anniversary, ies', 'anniversary, anniversaries'),
+           ('campaign d{4}', 'campaign + year'), ('celebrity, ies', 'celebrity, celebrities'), ('formula 1, one', 'formula 1, formula one')]
+    def show(p):
+        p = esc(p)
+        for a, b in FIX: p = p.replace(a, b)
+        return p
+    for c, pat in RULES.items(): f.write(f"{amp(c)} & {show(pat)} {NL}\n")
     f.write(f'{B}bottomrule\n{B}end{{longtable}}}}\n')
 print(cnt.sum().to_dict(), off[:6])

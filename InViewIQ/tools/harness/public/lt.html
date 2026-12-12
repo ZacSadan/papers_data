@@ -1,0 +1,57 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Long-task test</title>
+<!-- Long-task test (post hoc): cold load, first call and steady-state latency of S1-S4, run either on the page's main
+     thread or in a module Web Worker, with main-thread long tasks (> 50 ms, PerformanceObserver 'longtask') and
+     event-loop lag (a 16 ms interval probe) recorded per phase. Query: ?sys=s1..s4&mode=main|worker&threads=1|4&n=50.
+     Inputs: e5_items.json (viewport texts and page excerpts of at most 1,500 words). Result in window.__lt. -->
+<script src="/models-js/bow.js"></script>
+<pre id="log"></pre>
+<script type="module">
+import { makeScorer } from '/lt_score.mjs';
+const log = (m) => { document.getElementById('log').textContent += m + '\n'; };
+const q = new URLSearchParams(location.search), SYS = q.get('sys'), MODE = q.get('mode') || 'main';
+const THREADS = Number(q.get('threads') || 1), N = Number(q.get('n') || 50), WARM = 5;
+const pct = (a, p) => { if (!a.length) return 0; const s = [...a].sort((x, y) => x - y); return s[Math.min(s.length - 1, Math.floor(p * s.length))]; };
+const tasks = [];
+new PerformanceObserver((l) => { for (const e of l.getEntries()) tasks.push([e.startTime, e.duration]); }).observe({ type: 'longtask', buffered: true });
+let lags = [], last = performance.now();
+setInterval(() => { const now = performance.now(); lags.push([now, Math.max(0, now - last - 16)]); last = now; }, 16);
+const idle = () => new Promise((r) => setTimeout(r, 300));            // let pending long-task entries arrive
+function phase(t0, t1) {                                              // long tasks and probe stalls overlapping [t0, t1], clipped
+  const clip = (a, b) => Math.max(0, Math.min(b, t1) - Math.max(a, t0));
+  const lt = tasks.map(([s, d]) => [d, clip(s, s + d)]).filter(([, c]) => c > 0);
+  const lg = lags.map(([t, v]) => clip(t - v, t)).filter((c) => c > 0);
+  return { wall_ms: Math.round(t1 - t0), longtasks: lt.length, longtask_ms: Math.round(lt.reduce((a, [, c]) => a + c, 0)),
+           tbt_ms: Math.round(lt.reduce((a, [d, c]) => a + Math.max(0, c - 50 * c / d), 0)), max_longtask_ms: Math.round(Math.max(0, ...lt.map(([d]) => d))),
+           lag_max_ms: Math.round(Math.max(0, ...lg)) };
+}
+const tick = () => new Promise((r) => setTimeout(r, 0));              // each classification starts in its own task
+try {
+  const items = await (await fetch('/e5_items.json')).json();
+  let score;
+  const tl0 = performance.now();
+  if (MODE === 'worker') {
+    const w = new Worker('/lt_worker.mjs', { type: 'module' }); let next = 0; const pend = new Map();
+    await new Promise((res, rej) => { w.onmessage = ({ data }) => data.init ? res() : null; w.onerror = (e) => rej(e.message); w.postMessage({ init: true, sys: SYS, threads: THREADS }); });
+    w.onmessage = ({ data }) => { const p = pend.get(data.id); pend.delete(data.id); data.error ? p[1](data.error) : p[0](data); };
+    score = (text) => new Promise((res, rej) => { const id = next++; pend.set(id, [res, rej]); w.postMessage({ id, text }); });
+  } else {
+    const f = await makeScorer(SYS, THREADS); score = (t) => f(t);
+  }
+  const tl1 = performance.now(); await idle();
+  const res = { sys: SYS, mode: MODE, threads: THREADS, n: N, isolated: self.crossOriginIsolated, load: phase(tl0, tl1) };
+  { await tick(); const c0 = performance.now(); while (performance.now() - c0 < 300) {} const c1 = performance.now(); await idle(); res.calib_300ms = phase(c0, c1); }  // must show one ~300 ms long task
+  for (const [name, texts] of Object.entries(items)) {
+    await tick(); const a0 = performance.now(); await score(texts[0]); const a1 = performance.now(); await idle();
+    res[`${name}_first`] = { ms: Math.round(a1 - a0), ...phase(a0, a1) };
+    for (const t of texts.slice(1, 1 + WARM)) { await tick(); await score(t); }
+    await idle();
+    const ms = [], s0 = performance.now();
+    for (const t of texts.slice(10, 10 + N)) { await tick(); const a = performance.now(); await score(t); ms.push(performance.now() - a); }
+    const s1 = performance.now(); await idle();
+    res[`${name}_steady`] = { median_ms: +pct(ms, 0.5).toFixed(1), p95_ms: +pct(ms, 0.95).toFixed(1), ...phase(s0, s1) };
+  }
+  window.__lt = res; log(JSON.stringify(res));
+} catch (e) { window.__lt = { sys: SYS, mode: MODE, error: String(e) }; log('error ' + e); }
+</script>

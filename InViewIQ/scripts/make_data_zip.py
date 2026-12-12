@@ -3,7 +3,7 @@
 Excluded (kept only locally; re-creatable from Common Crawl / live pages by the pipeline scripts):
   - Chrome profiles (browser data + the 4 GB Gemini Nano model): data/p5/chrome-profile*
   - raw captures, snapshots and page screenshots: WARC, MHTML, HTML, JPG/PNG, tar/jar/h5 archives, the third-party benchmark repo (data/bench)
-  - any JSONL/JSON/Parquet/CSV whose records carry page text (fields such as input, text, html, content, body)
+  - any JSONL/JSON/Parquet/CSV whose records carry page text (fields such as input, text, html, content, body, or any *_text)
   - E8 judge batch files (batch_*.txt hold page text), *.STOP, logs of running jobs are kept (small)
 The zip is deterministic in content (sorted paths, fixed timestamps), so git only sees a change when a file changed.
 Usage: python scripts/make_data_zip.py [--dry-run | --if-stale]   (--if-stale: used by the git pre-commit hook)
@@ -33,7 +33,7 @@ def has_text_fields(path):
                     if not line: break
                     try: r = json.loads(line)
                     except Exception: continue
-                    if isinstance(r, dict) and TEXT_FIELDS & set(r): return True
+                    if isinstance(r, dict) and (TEXT_FIELDS & set(r) or any(k.endswith('_text') for k in r)): return True  # e.g. v0_text (X1H)
             return False
         if p.endswith('.parquet'):
             import pyarrow.parquet as pq

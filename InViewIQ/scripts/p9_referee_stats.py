@@ -21,26 +21,7 @@ RES = {}
 rng0 = np.random.default_rng(0)
 
 
-def cluster_boot(diff, cl, B=2000, seed=0):
-    rs = np.random.default_rng(seed); u = np.unique(cl); idx = {g: np.where(cl == g)[0] for g in u}
-    bs = [diff[np.concatenate([idx[g] for g in rs.choice(u, len(u))])].mean() for _ in range(B)]
-    return [round(float(np.percentile(bs, 2.5)), 3), round(float(np.percentile(bs, 97.5)), 3)]
-
-
-def signflip_p(diff, cl, B=20000, seed=0):
-    """paired permutation test over clusters: H0 = the sign of each cluster's summed difference is exchangeable."""
-    u = np.unique(cl); D = np.array([diff[cl == g].sum() for g in u]); T = abs(D.sum())
-    if len(u) <= 16:
-        sims = np.array([abs((np.array(s) * D).sum()) for s in itertools.product([-1, 1], repeat=len(u))])
-    else:
-        rs = np.random.default_rng(seed); sims = np.abs((rs.choice([-1, 1], size=(B, len(u))) * D).sum(1))
-    return float(np.mean(sims >= T - 1e-12))
-
-
-def holm(ps):
-    ps = np.asarray(ps, float); o = np.argsort(ps); k = len(ps); adj = np.empty(k); run = 0
-    for r, i in enumerate(o): run = max(run, min(1, (k - r) * ps[i])); adj[i] = run
-    return adj
+from p9_util import cluster_boot, signflip_p, holm
 
 
 # ------------------------------------------------------------------ 1/2. D4, D4x
@@ -52,11 +33,14 @@ for t in ['d4', 'd4x']:
         j = json.loads(l); u = next(iter(j['labels']), '') if j.get('labels') else ''
         jobs[j['id']] = u.split('/')[2].replace('www.', '') if u.count('/') >= 2 else j['id']
 LAMS = np.round(np.arange(0, 1.01, 0.05), 2)
+LAM_ALL = {}
 d4rows, lodo, ahead = [], [], []
-for s in ['s1', 's2', 's3', 's4']:
-    cls = np.array(json.load(open(P6 / 'scores' / f'{s}_classes.json')))
+SDIR = {s: P6 / 'scores' for s in ['s1', 's2', 's3', 's4']}
+if (ROOT / 'data' / 'p9' / 'scores' / 's4b_classes.json').exists(): SDIR['s4b'] = ROOT / 'data' / 'p9' / 'scores'  # class-balanced S4
+for s in SDIR:
+    cls = np.array(json.load(open(SDIR[s] / f'{s}_classes.json')))
     sc = {}
-    for f in glob.glob(str(P6 / 'scores' / f'{s}_[0-9]*.jsonl')):
+    for f in glob.glob(str(SDIR[s] / f'{s}_[0-9]*.jsonl')):
         for l in open(f, encoding='utf-8'):
             if l.startswith('{"iid":"D4'):
                 r = json.loads(l); sc[r['iid']] = np.array(r['s'])
@@ -79,7 +63,7 @@ for s in ['s1', 's2', 's3', 's4']:
         tr, te = fold != f, fold == f
         best = max(LAMS, key=lambda l: macro_f1(v.label.values[tr], pred(V[tr], Pg[tr], l)))
         preds[te] = pred(V[te], Pg[te], best)
-    lam_all = max(LAMS, key=lambda l: macro_f1(v.label.values, pred(V, Pg, l)))
+    lam_all = max(LAMS, key=lambda l: macro_f1(v.label.values, pred(V, Pg, l))); LAM_ALL[s] = float(lam_all)
     for exp in data:
         vv, VV, PP = data[exp]
         mix = preds if exp == 'D4' else pred(VV, PP, lam_all)
@@ -106,7 +90,7 @@ for s in ['s1', 's2', 's3', 's4']:
                               v3_when_in_view=round(a_ideal / n, 3)))
 D4T = pd.DataFrame(d4rows); D4T['p_holm'] = np.nan
 for e in ['D4', 'D4X']:
-    mm = (D4T.exp == e) & (D4T.input == 'v3'); D4T.loc[mm, 'p_holm'] = holm(D4T.loc[mm, 'p_domain'])
+    mm = (D4T.exp == e) & (D4T.input == 'v3') & (D4T.sys != 's4b'); D4T.loc[mm, 'p_holm'] = holm(D4T.loc[mm, 'p_domain'])
 print(D4T.to_string(index=False)); RES['d4_domain_inference'] = D4T.to_dict('records')
 L = pd.DataFrame(lodo); print(L.groupby('sys').gain.agg(['min', 'max', 'mean']).round(3).to_string())
 RES['d4x_lodo'] = L.groupby('sys').gain.agg(['min', 'max']).round(3).reset_index().to_dict('records')
@@ -159,7 +143,14 @@ print(json.dumps(E, indent=1))
 sc = load_scores(E8 / 'cc' / 'scores', 'E8')
 s2_ = load_scores(E8 / 'cc2' / 'scores', 'E8')
 for s in sc: sc[s][1].update(s2_[s][1])
+if 's4b' in SDIR:
+    c4b = np.array(json.load(open(SDIR['s4b'] / 's4b_classes.json'))); m4b = {}
+    for f in glob.glob(str(SDIR['s4b'] / 's4b_[0-9]*.jsonl')):
+        for l in open(f, encoding='utf-8'):
+            if l.startswith('{"iid":"E8'): r = json.loads(l); m4b[r['iid']] = np.array(r['s'])
+    sc['s4b'] = (c4b, m4b)
 lam = {r.sys: float(r.lam) for r in pd.read_csv(P6 / 'mix_v0_all.csv').itertuples() if r.exp == 'D4X'}
+if 's4b' in sc: lam['s4b'] = LAM_ALL.get('s4b', 0.45)  # beta chosen on all of D4 for S4b (same rule)
 sysp = {}
 for s, (cls, M) in sc.items():
     Vv = np.stack([M[f'E8|{x}|v0_all'] for x in v.gid]); Pp = np.stack([M[f'E8P|{p}|full_all'] for p in v.pk])
@@ -175,7 +166,7 @@ for refname, y, m in [('judge1', v.j1.values, np.ones(len(v), bool)), ('judge2',
                          agree_crawler=round(float((crawl == y)[m].mean()), 3), gain=round(float(diff.mean()), 3),
                          ci_domain=cluster_boot(diff, cl[m]), p_domain=signflip_p(diff, cl[m])))
 T = pd.DataFrame(rows)
-mj = T.ref.isin(['judge1', 'judge2']); T.loc[mj, 'p_holm_10'] = holm(T.loc[mj, 'p_domain'])
+mj = T.ref.isin(['judge1', 'judge2']) & (T.sys != 's4b'); T.loc[mj, 'p_holm_10'] = holm(T.loc[mj, 'p_domain'])
 print(T.to_string(index=False))
 E['systems'] = T.to_dict('records'); RES['e8'] = E
 
@@ -199,3 +190,4 @@ print(x1[['sys', 'attack', 'n', 'asr', 'acc_clean', 'acc_attacked']].to_string(i
 RES['h1_subset'] = json.load(open(E8 / 'cc' / 'summary.json'))['C_h1']
 print(pd.DataFrame(RES['h1_subset'])[['sys', 'acc', 'macro_f1']].to_string(index=False))
 json.dump(RES, open(OUT / 'referee_stats.json', 'w'), indent=1, default=str)
+print('beta (D4, all):', LAM_ALL)

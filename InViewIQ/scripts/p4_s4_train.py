@@ -25,6 +25,9 @@ LR = float(sys.argv[5]) if len(sys.argv) > 5 else 5e-5
 EPOCHS, MAXLEN, SEED = 3, 512, 13
 import os
 EXPORT_ONLY = os.environ.get('EXPORT_ONLY') == '1'
+# referee revision (README 25.22): CLASS_WEIGHT=1 trains the class-balanced variant (S4b): cross-entropy weighted by
+# (N / (K * n_c)) ** 0.5, i.e. the square root of inverse class frequency, so rare classes are not ignored.
+CLASS_WEIGHT = os.environ.get('CLASS_WEIGHT') == '1'
 OUTM, OUTD = ROOT / 'models' / NAME, ROOT / 'data' / 'p4'
 OUTM.mkdir(parents=True, exist_ok=True); OUTD.mkdir(parents=True, exist_ok=True)
 random.seed(SEED); np.random.seed(SEED); torch.manual_seed(SEED)
@@ -45,6 +48,8 @@ def main():
         e = tok([page_input(a, b) for a, b in zip(df.title, df.text)], truncation=True, max_length=MAXLEN)
         return [dict({k: e[k][i] for k in e}, labels=c2i[l]) for i, l in enumerate(df.label)]
     t0 = time.time(); Etr, Eva = enc(tr), enc(va); tok_s = time.time() - t0
+    cnt = np.bincount([c2i[l] for l in tr.label], minlength=len(classes)).astype(float)
+    CW = torch.tensor((cnt.sum() / (len(classes) * np.maximum(cnt, 1))) ** 0.5, dtype=torch.float32).cuda()
     coll = lambda b: tok.pad(b, return_tensors='pt')
     # length-bucketed batches cut padding (sorted chunks, shuffled order)
     def batches(E, shuffle):
@@ -80,7 +85,12 @@ def main():
         for bi, b in enumerate(bl):
             x = coll([Etr[i] for i in b])
             with torch.autocast('cuda', dtype=torch.float16):
-                loss = model(**{k: v.cuda() for k, v in x.items()}).loss / ACCUM
+                if CLASS_WEIGHT:
+                    lab = x.pop('labels').cuda()
+                    lg = model(**{k: v.cuda() for k, v in x.items()}).logits.float()
+                    loss = torch.nn.functional.cross_entropy(lg, lab, weight=CW) / ACCUM
+                else:
+                    loss = model(**{k: v.cuda() for k, v in x.items()}).loss / ACCUM
             scaler.scale(loss).backward()
             if (bi + 1) % ACCUM == 0:
                 scaler.unscale_(opt); torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
