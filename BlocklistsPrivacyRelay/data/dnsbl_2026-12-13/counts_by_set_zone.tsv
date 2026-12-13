@@ -1,0 +1,301 @@
+set	family	zone	queried	listed_any_code	codes
+relay_apple_icloud	v4	all.s5h.net	641	8	127.0.0.2:8
+relay_apple_icloud	v4	bl.0spam.org	641	0	
+relay_apple_icloud	v4	bl.mailspike.net	641	0	
+relay_apple_icloud	v4	bl.spamcop.net	641	0	
+relay_apple_icloud	v4	dnsbl.dronebl.org	641	0	
+relay_apple_icloud	v4	dnsbl.spfbl.net	641	32	127.0.0.4:8; 127.0.0.5:24
+relay_apple_icloud	v4	psbl.surriel.com	641	0	
+relay_apple_icloud	v4	spam.spamrats.com	641	0	
+relay_apple_icloud	v6	bl.0spam.org	500	0	
+relay_apple_icloud	v6	bl.mailspike.net	500	0	
+relay_apple_icloud	v6	dnsbl.dronebl.org	500	0	
+relay_apple_icloud	v6	dnsbl.spfbl.net	500	0	
+relay_cloudflare_egress_not_apple	v4	all.s5h.net	2242	24	127.0.0.2:24
+relay_cloudflare_egress_not_apple	v4	bl.0spam.org	2242	0	
+relay_cloudflare_egress_not_apple	v4	bl.mailspike.net	2242	1	127.0.0.2:1
+relay_cloudflare_egress_not_apple	v4	bl.spamcop.net	2242	1	127.0.0.2:1
+relay_cloudflare_egress_not_apple	v4	dnsbl.dronebl.org	2242	12	127.0.0.17:1; 127.0.0.19:2; 127.0.0.8:8; 127.0.0.9:1
+relay_cloudflare_egress_not_apple	v4	dnsbl.spfbl.net	2242	549	127.0.0.4:444; 127.0.0.5:105
+relay_cloudflare_egress_not_apple	v4	psbl.surriel.com	2242	0	
+relay_cloudflare_egress_not_apple	v4	spam.spamrats.com	2242	1	127.0.0.38:1
+relay_cloudflare_egress_not_apple	v6	bl.0spam.org	500	0	
+relay_cloudflare_egress_not_apple	v6	bl.mailspike.net	500	0	
+relay_cloudflare_egress_not_apple	v6	dnsbl.dronebl.org	500	0	
+relay_cloudflare_egress_not_apple	v6	dnsbl.spfbl.net	500	28	127.0.0.4:28
+vendor_control_starlink	v4	all.s5h.net	3691	71	127.0.0.2:71
+vendor_control_starlink	v4	bl.0spam.org	3691	0	
+vendor_control_starlink	v4	bl.mailspike.net	3691	15	127.0.0.2:15
+vendor_control_starlink	v4	bl.spamcop.net	3691	0	
+vendor_control_starlink	v4	dnsbl.dronebl.org	3691	84	127.0.0.13:52; 127.0.0.17:7; 127.0.0.3:1; 127.0.0.6:9; 127.0.0.8:1; 127.0.0.9:14
+vendor_control_starlink	v4	dnsbl.spfbl.net	3691	3690	127.0.0.4:3690
+vendor_control_starlink	v4	psbl.surriel.com	3691	0	
+vendor_control_starlink	v4	spam.spamrats.com	3691	0	
+vendor_control_starlink	v6	bl.0spam.org	233	0	
+vendor_control_starlink	v6	bl.mailspike.net	233	0	
+vendor_control_starlink	v6	dnsbl.dronebl.org	233	1	127.0.0.3:1
+vendor_control_starlink	v6	dnsbl.spfbl.net	233	185	127.0.0.4:185
+vendor_relay_chrome_ip_protection	v4	all.s5h.net	182	0	
+vendor_relay_chrome_ip_protection	v4	bl.0spam.org	182	0	
+vendor_relay_chrome_ip_protection	v4	bl.mailspike.net	182	0	
+vendor_relay_chrome_ip_protection	v4	bl.spamcop.net	182	0	
+vendor_relay_chrome_ip_protection	v4	dnsbl.dronebl.org	182	0	
+vendor_relay_chrome_ip_protection	v4	dnsbl.spfbl.net	182	56	127.0.0.4:56
+vendor_relay_chrome_ip_protection	v4	psbl.surriel.com	182	0	
+vendor_relay_chrome_ip_protection	v4	spam.spamrats.com	182	0	
+vendor_relay_chrome_ip_protection	v6	bl.0spam.org	482	0	
+vendor_relay_chrome_ip_protection	v6	bl.mailspike.net	482	0	
+vendor_relay_chrome_ip_protection	v6	dnsbl.dronebl.org	482	0	
+vendor_relay_chrome_ip_protection	v6	dnsbl.spfbl.net	482	0	
+vendor_relay_google_vpn	v4	all.s5h.net	142	0	
+vendor_relay_google_vpn	v4	bl.0spam.org	142	0	
+vendor_relay_google_vpn	v4	bl.mailspike.net	142	0	
+vendor_relay_google_vpn	v4	bl.spamcop.net	142	0	
+vendor_relay_google_vpn	v4	dnsbl.dronebl.org	142	0	
+vendor_relay_google_vpn	v4	dnsbl.spfbl.net	142	42	127.0.0.4:42
+vendor_relay_google_vpn	v4	psbl.surriel.com	142	0	
+vendor_relay_google_vpn	v4	spam.spamrats.com	142	0	
+vendor_relay_google_vpn	v6	bl.0spam.org	500	0	
+vendor_relay_google_vpn	v6	bl.mailspike.net	500	0	
+vendor_relay_google_vpn	v6	dnsbl.dronebl.org	500	0	
+vendor_relay_google_vpn	v6	dnsbl.spfbl.net	500	0	
+vendor_swg_cisco_umbrella_sig	v4	all.s5h.net	768	0	
+vendor_swg_cisco_umbrella_sig	v4	bl.0spam.org	768	0	
+vendor_swg_cisco_umbrella_sig	v4	bl.mailspike.net	768	0	
+vendor_swg_cisco_umbrella_sig	v4	bl.spamcop.net	768	0	
+vendor_swg_cisco_umbrella_sig	v4	dnsbl.dronebl.org	768	0	
+vendor_swg_cisco_umbrella_sig	v4	dnsbl.spfbl.net	768	173	127.0.0.4:173
+vendor_swg_cisco_umbrella_sig	v4	psbl.surriel.com	768	0	
+vendor_swg_cisco_umbrella_sig	v4	spam.spamrats.com	768	0	
+vendor_swg_fortisase	v4	all.s5h.net	221	0	
+vendor_swg_fortisase	v4	bl.0spam.org	221	0	
+vendor_swg_fortisase	v4	bl.mailspike.net	221	0	
+vendor_swg_fortisase	v4	bl.spamcop.net	221	0	
+vendor_swg_fortisase	v4	dnsbl.dronebl.org	221	0	
+vendor_swg_fortisase	v4	dnsbl.spfbl.net	221	8	127.0.0.4:8
+vendor_swg_fortisase	v4	psbl.surriel.com	221	0	
+vendor_swg_fortisase	v4	spam.spamrats.com	221	0	
+vendor_swg_ms_global_secure_access	v4	all.s5h.net	288	0	
+vendor_swg_ms_global_secure_access	v4	bl.0spam.org	288	0	
+vendor_swg_ms_global_secure_access	v4	bl.mailspike.net	288	0	
+vendor_swg_ms_global_secure_access	v4	bl.spamcop.net	288	0	
+vendor_swg_ms_global_secure_access	v4	dnsbl.dronebl.org	288	0	
+vendor_swg_ms_global_secure_access	v4	dnsbl.spfbl.net	288	8	127.0.0.4:8
+vendor_swg_ms_global_secure_access	v4	psbl.surriel.com	288	0	
+vendor_swg_ms_global_secure_access	v4	spam.spamrats.com	288	0	
+vendor_swg_netskope_shared	v4	all.s5h.net	259	0	
+vendor_swg_netskope_shared	v4	bl.0spam.org	259	0	
+vendor_swg_netskope_shared	v4	bl.mailspike.net	259	0	
+vendor_swg_netskope_shared	v4	bl.spamcop.net	259	0	
+vendor_swg_netskope_shared	v4	dnsbl.dronebl.org	259	0	
+vendor_swg_netskope_shared	v4	dnsbl.spfbl.net	259	88	127.0.0.4:88
+vendor_swg_netskope_shared	v4	psbl.surriel.com	259	0	
+vendor_swg_netskope_shared	v4	spam.spamrats.com	259	0	
+vendor_swg_zscaler	v4	all.s5h.net	1215	2	127.0.0.2:2
+vendor_swg_zscaler	v4	bl.0spam.org	1215	0	
+vendor_swg_zscaler	v4	bl.mailspike.net	1215	0	
+vendor_swg_zscaler	v4	bl.spamcop.net	1215	0	
+vendor_swg_zscaler	v4	dnsbl.dronebl.org	1215	1	127.0.0.9:1
+vendor_swg_zscaler	v4	dnsbl.spfbl.net	1215	35	127.0.0.4:31; 127.0.0.5:4
+vendor_swg_zscaler	v4	psbl.surriel.com	1215	0	
+vendor_swg_zscaler	v4	spam.spamrats.com	1215	0	
+vendor_swg_zscaler	v6	bl.0spam.org	62	0	
+vendor_swg_zscaler	v6	bl.mailspike.net	62	0	
+vendor_swg_zscaler	v6	dnsbl.dronebl.org	62	0	
+vendor_swg_zscaler	v6	dnsbl.spfbl.net	62	0	
+vendor_tor_exits_bulk	v4	all.s5h.net	1319	1294	127.0.0.2:1294
+vendor_tor_exits_bulk	v4	bl.0spam.org	1319	12	127.0.0.1:12
+vendor_tor_exits_bulk	v4	bl.mailspike.net	1319	182	127.0.0.10:70; 127.0.0.11:8; 127.0.0.2:125
+vendor_tor_exits_bulk	v4	bl.spamcop.net	1319	467	127.0.0.2:467
+vendor_tor_exits_bulk	v4	dnsbl.dronebl.org	1319	468	127.0.0.13:1; 127.0.0.16:1; 127.0.0.6:3; 127.0.0.8:449; 127.0.0.9:14
+vendor_tor_exits_bulk	v4	dnsbl.spfbl.net	1319	499	127.0.0.3:8; 127.0.0.4:416; 127.0.0.5:75
+vendor_tor_exits_bulk	v4	psbl.surriel.com	1319	2	127.0.0.2:2
+vendor_tor_exits_bulk	v4	spam.spamrats.com	1319	624	127.0.0.38:624
+vendor_vpn_airvpn	v4	all.s5h.net	1020	1	127.0.0.2:1
+vendor_vpn_airvpn	v4	bl.0spam.org	1020	0	
+vendor_vpn_airvpn	v4	bl.mailspike.net	1020	0	
+vendor_vpn_airvpn	v4	bl.spamcop.net	1020	0	
+vendor_vpn_airvpn	v4	dnsbl.dronebl.org	1020	12	127.0.0.19:1; 127.0.0.3:11
+vendor_vpn_airvpn	v4	dnsbl.spfbl.net	1020	211	127.0.0.4:105; 127.0.0.5:106
+vendor_vpn_airvpn	v4	psbl.surriel.com	1020	0	
+vendor_vpn_airvpn	v4	spam.spamrats.com	1020	163	127.0.0.38:163
+vendor_vpn_airvpn	v6	bl.0spam.org	500	0	
+vendor_vpn_airvpn	v6	bl.mailspike.net	500	0	
+vendor_vpn_airvpn	v6	dnsbl.dronebl.org	500	0	
+vendor_vpn_airvpn	v6	dnsbl.spfbl.net	500	85	127.0.0.4:85
+vendor_vpn_cyberghost	v4	all.s5h.net	190	24	127.0.0.2:24
+vendor_vpn_cyberghost	v4	bl.0spam.org	190	0	
+vendor_vpn_cyberghost	v4	bl.mailspike.net	190	2	127.0.0.2:2
+vendor_vpn_cyberghost	v4	bl.spamcop.net	190	0	
+vendor_vpn_cyberghost	v4	dnsbl.dronebl.org	190	10	127.0.0.13:2; 127.0.0.17:2; 127.0.0.19:1; 127.0.0.3:3; 127.0.0.9:2
+vendor_vpn_cyberghost	v4	dnsbl.spfbl.net	190	88	127.0.0.4:55; 127.0.0.5:33
+vendor_vpn_cyberghost	v4	psbl.surriel.com	190	0	
+vendor_vpn_cyberghost	v4	spam.spamrats.com	190	65	127.0.0.38:65
+vendor_vpn_expressvpn	v4	all.s5h.net	542	14	127.0.0.2:14
+vendor_vpn_expressvpn	v4	bl.0spam.org	542	1	127.0.0.1:1
+vendor_vpn_expressvpn	v4	bl.mailspike.net	542	7	127.0.0.2:7
+vendor_vpn_expressvpn	v4	bl.spamcop.net	542	0	
+vendor_vpn_expressvpn	v4	dnsbl.dronebl.org	542	10	127.0.0.17:1; 127.0.0.19:2; 127.0.0.3:4; 127.0.0.8:3
+vendor_vpn_expressvpn	v4	dnsbl.spfbl.net	542	230	127.0.0.4:206; 127.0.0.5:24
+vendor_vpn_expressvpn	v4	psbl.surriel.com	542	0	
+vendor_vpn_expressvpn	v4	spam.spamrats.com	542	146	127.0.0.38:146
+vendor_vpn_fastestvpn	v4	all.s5h.net	67	25	127.0.0.2:25
+vendor_vpn_fastestvpn	v4	bl.0spam.org	67	0	
+vendor_vpn_fastestvpn	v4	bl.mailspike.net	67	5	127.0.0.2:5
+vendor_vpn_fastestvpn	v4	bl.spamcop.net	67	0	
+vendor_vpn_fastestvpn	v4	dnsbl.dronebl.org	67	40	127.0.0.3:11; 127.0.0.6:5; 127.0.0.8:22; 127.0.0.9:2
+vendor_vpn_fastestvpn	v4	dnsbl.spfbl.net	67	31	127.0.0.4:18; 127.0.0.5:13
+vendor_vpn_fastestvpn	v4	psbl.surriel.com	67	4	127.0.0.2:4
+vendor_vpn_fastestvpn	v4	spam.spamrats.com	67	18	127.0.0.38:18
+vendor_vpn_hidemyass	v4	all.s5h.net	688	4	127.0.0.2:4
+vendor_vpn_hidemyass	v4	bl.0spam.org	688	0	
+vendor_vpn_hidemyass	v4	bl.mailspike.net	688	0	
+vendor_vpn_hidemyass	v4	bl.spamcop.net	688	0	
+vendor_vpn_hidemyass	v4	dnsbl.dronebl.org	688	0	
+vendor_vpn_hidemyass	v4	dnsbl.spfbl.net	688	407	127.0.0.4:362; 127.0.0.5:45
+vendor_vpn_hidemyass	v4	psbl.surriel.com	688	0	
+vendor_vpn_hidemyass	v4	spam.spamrats.com	688	62	127.0.0.38:62
+vendor_vpn_ipvanish	v4	all.s5h.net	167	0	
+vendor_vpn_ipvanish	v4	bl.0spam.org	167	0	
+vendor_vpn_ipvanish	v4	bl.mailspike.net	167	0	
+vendor_vpn_ipvanish	v4	bl.spamcop.net	167	0	
+vendor_vpn_ipvanish	v4	dnsbl.dronebl.org	167	2	127.0.0.3:2
+vendor_vpn_ipvanish	v4	dnsbl.spfbl.net	167	96	127.0.0.4:89; 127.0.0.5:7
+vendor_vpn_ipvanish	v4	psbl.surriel.com	167	0	
+vendor_vpn_ipvanish	v4	spam.spamrats.com	167	15	127.0.0.38:15
+vendor_vpn_ivpn	v4	all.s5h.net	89	1	127.0.0.2:1
+vendor_vpn_ivpn	v4	bl.0spam.org	89	0	
+vendor_vpn_ivpn	v4	bl.mailspike.net	89	0	
+vendor_vpn_ivpn	v4	bl.spamcop.net	89	0	
+vendor_vpn_ivpn	v4	dnsbl.dronebl.org	89	3	127.0.0.8:2; 127.0.0.9:1
+vendor_vpn_ivpn	v4	dnsbl.spfbl.net	89	16	127.0.0.4:5; 127.0.0.5:11
+vendor_vpn_ivpn	v4	psbl.surriel.com	89	0	
+vendor_vpn_ivpn	v4	spam.spamrats.com	89	7	127.0.0.38:7
+vendor_vpn_mullvad	v4	all.s5h.net	582	0	
+vendor_vpn_mullvad	v4	bl.0spam.org	582	0	
+vendor_vpn_mullvad	v4	bl.mailspike.net	582	0	
+vendor_vpn_mullvad	v4	bl.spamcop.net	582	0	
+vendor_vpn_mullvad	v4	dnsbl.dronebl.org	582	0	
+vendor_vpn_mullvad	v4	dnsbl.spfbl.net	582	218	127.0.0.4:202; 127.0.0.5:16
+vendor_vpn_mullvad	v4	psbl.surriel.com	582	0	
+vendor_vpn_mullvad	v4	spam.spamrats.com	582	82	127.0.0.38:82
+vendor_vpn_mullvad	v6	bl.0spam.org	500	0	
+vendor_vpn_mullvad	v6	bl.mailspike.net	500	0	
+vendor_vpn_mullvad	v6	dnsbl.dronebl.org	500	0	
+vendor_vpn_mullvad	v6	dnsbl.spfbl.net	500	87	127.0.0.4:87
+vendor_vpn_nordvpn	v4	all.s5h.net	776	0	
+vendor_vpn_nordvpn	v4	bl.0spam.org	776	0	
+vendor_vpn_nordvpn	v4	bl.mailspike.net	776	0	
+vendor_vpn_nordvpn	v4	bl.spamcop.net	776	0	
+vendor_vpn_nordvpn	v4	dnsbl.dronebl.org	776	11	127.0.0.19:5; 127.0.0.3:5; 127.0.0.6:1
+vendor_vpn_nordvpn	v4	dnsbl.spfbl.net	776	518	127.0.0.4:430; 127.0.0.5:88
+vendor_vpn_nordvpn	v4	psbl.surriel.com	776	0	
+vendor_vpn_nordvpn	v4	spam.spamrats.com	776	82	127.0.0.38:82
+vendor_vpn_ovpn	v4	all.s5h.net	96	0	
+vendor_vpn_ovpn	v4	bl.0spam.org	96	0	
+vendor_vpn_ovpn	v4	bl.mailspike.net	96	0	
+vendor_vpn_ovpn	v4	bl.spamcop.net	96	0	
+vendor_vpn_ovpn	v4	dnsbl.dronebl.org	96	0	
+vendor_vpn_ovpn	v4	dnsbl.spfbl.net	96	11	127.0.0.4:4; 127.0.0.5:7
+vendor_vpn_ovpn	v4	psbl.surriel.com	96	0	
+vendor_vpn_ovpn	v4	spam.spamrats.com	96	13	127.0.0.38:13
+vendor_vpn_pia	v4	all.s5h.net	1616	76	127.0.0.2:76
+vendor_vpn_pia	v4	bl.0spam.org	1616	0	
+vendor_vpn_pia	v4	bl.mailspike.net	1616	0	
+vendor_vpn_pia	v4	bl.spamcop.net	1616	0	
+vendor_vpn_pia	v4	dnsbl.dronebl.org	1616	34	127.0.0.19:3; 127.0.0.3:1; 127.0.0.6:5; 127.0.0.7:1; 127.0.0.8:6; 127.0.0.9:18
+vendor_vpn_pia	v4	dnsbl.spfbl.net	1616	693	127.0.0.4:574; 127.0.0.5:119
+vendor_vpn_pia	v4	psbl.surriel.com	1616	0	
+vendor_vpn_pia	v4	spam.spamrats.com	1616	225	127.0.0.38:225
+vendor_vpn_privado	v4	all.s5h.net	164	1	127.0.0.2:1
+vendor_vpn_privado	v4	bl.0spam.org	164	0	
+vendor_vpn_privado	v4	bl.mailspike.net	164	0	
+vendor_vpn_privado	v4	bl.spamcop.net	164	0	
+vendor_vpn_privado	v4	dnsbl.dronebl.org	164	2	127.0.0.3:1; 127.0.0.9:1
+vendor_vpn_privado	v4	dnsbl.spfbl.net	164	44	127.0.0.4:44
+vendor_vpn_privado	v4	psbl.surriel.com	164	0	
+vendor_vpn_privado	v4	spam.spamrats.com	164	22	127.0.0.38:22
+vendor_vpn_privatevpn	v4	all.s5h.net	150	9	127.0.0.2:9
+vendor_vpn_privatevpn	v4	bl.0spam.org	150	0	
+vendor_vpn_privatevpn	v4	bl.mailspike.net	150	0	
+vendor_vpn_privatevpn	v4	bl.spamcop.net	150	1	127.0.0.2:1
+vendor_vpn_privatevpn	v4	dnsbl.dronebl.org	150	1	127.0.0.8:1
+vendor_vpn_privatevpn	v4	dnsbl.spfbl.net	150	88	127.0.0.4:70; 127.0.0.5:18
+vendor_vpn_privatevpn	v4	psbl.surriel.com	150	0	
+vendor_vpn_privatevpn	v4	spam.spamrats.com	150	7	127.0.0.38:7
+vendor_vpn_protonvpn	v4	all.s5h.net	1453	37	127.0.0.2:37
+vendor_vpn_protonvpn	v4	bl.0spam.org	1453	0	
+vendor_vpn_protonvpn	v4	bl.mailspike.net	1453	4	127.0.0.2:4
+vendor_vpn_protonvpn	v4	bl.spamcop.net	1453	0	
+vendor_vpn_protonvpn	v4	dnsbl.dronebl.org	1453	88	127.0.0.13:2; 127.0.0.3:2; 127.0.0.6:2; 127.0.0.8:79; 127.0.0.9:3
+vendor_vpn_protonvpn	v4	dnsbl.spfbl.net	1453	924	127.0.0.4:872; 127.0.0.5:52
+vendor_vpn_protonvpn	v4	psbl.surriel.com	1453	0	
+vendor_vpn_protonvpn	v4	spam.spamrats.com	1453	178	127.0.0.38:178
+vendor_vpn_protonvpn	v6	bl.0spam.org	500	0	
+vendor_vpn_protonvpn	v6	bl.mailspike.net	500	0	
+vendor_vpn_protonvpn	v6	dnsbl.dronebl.org	500	0	
+vendor_vpn_protonvpn	v6	dnsbl.spfbl.net	500	88	127.0.0.4:88
+vendor_vpn_purevpn	v4	all.s5h.net	687	88	127.0.0.2:88
+vendor_vpn_purevpn	v4	bl.0spam.org	687	0	
+vendor_vpn_purevpn	v4	bl.mailspike.net	687	123	127.0.0.2:123
+vendor_vpn_purevpn	v4	bl.spamcop.net	687	0	
+vendor_vpn_purevpn	v4	dnsbl.dronebl.org	687	14	127.0.0.13:4; 127.0.0.17:3; 127.0.0.3:5; 127.0.0.9:2
+vendor_vpn_purevpn	v4	dnsbl.spfbl.net	687	296	127.0.0.4:196; 127.0.0.5:100
+vendor_vpn_purevpn	v4	psbl.surriel.com	687	0	
+vendor_vpn_purevpn	v4	spam.spamrats.com	687	123	127.0.0.38:123
+vendor_vpn_slickvpn	v4	all.s5h.net	26	0	
+vendor_vpn_slickvpn	v4	bl.0spam.org	26	0	
+vendor_vpn_slickvpn	v4	bl.mailspike.net	26	0	
+vendor_vpn_slickvpn	v4	bl.spamcop.net	26	0	
+vendor_vpn_slickvpn	v4	dnsbl.dronebl.org	26	1	127.0.0.3:1
+vendor_vpn_slickvpn	v4	dnsbl.spfbl.net	26	8	127.0.0.4:3; 127.0.0.5:5
+vendor_vpn_slickvpn	v4	psbl.surriel.com	26	0	
+vendor_vpn_slickvpn	v4	spam.spamrats.com	26	1	127.0.0.38:1
+vendor_vpn_surfshark	v4	all.s5h.net	1200	2	127.0.0.2:2
+vendor_vpn_surfshark	v4	bl.0spam.org	1200	1	127.0.0.1:1
+vendor_vpn_surfshark	v4	bl.mailspike.net	1200	0	
+vendor_vpn_surfshark	v4	bl.spamcop.net	1200	0	
+vendor_vpn_surfshark	v4	dnsbl.dronebl.org	1200	477	127.0.0.19:477
+vendor_vpn_surfshark	v4	dnsbl.spfbl.net	1200	711	127.0.0.4:618; 127.0.0.5:93
+vendor_vpn_surfshark	v4	psbl.surriel.com	1200	0	
+vendor_vpn_surfshark	v4	spam.spamrats.com	1200	210	127.0.0.38:210
+vendor_vpn_torguard	v4	all.s5h.net	419	72	127.0.0.2:72
+vendor_vpn_torguard	v4	bl.0spam.org	419	0	
+vendor_vpn_torguard	v4	bl.mailspike.net	419	0	
+vendor_vpn_torguard	v4	bl.spamcop.net	419	0	
+vendor_vpn_torguard	v4	dnsbl.dronebl.org	419	79	127.0.0.13:4; 127.0.0.19:2; 127.0.0.3:3; 127.0.0.6:5; 127.0.0.8:45; 127.0.0.9:20
+vendor_vpn_torguard	v4	dnsbl.spfbl.net	419	155	127.0.0.4:61; 127.0.0.5:94
+vendor_vpn_torguard	v4	psbl.surriel.com	419	0	
+vendor_vpn_torguard	v4	spam.spamrats.com	419	40	127.0.0.38:40
+vendor_vpn_vpn_unlimited	v4	all.s5h.net	305	32	127.0.0.2:32
+vendor_vpn_vpn_unlimited	v4	bl.0spam.org	305	0	
+vendor_vpn_vpn_unlimited	v4	bl.mailspike.net	305	0	
+vendor_vpn_vpn_unlimited	v4	bl.spamcop.net	305	0	
+vendor_vpn_vpn_unlimited	v4	dnsbl.dronebl.org	305	29	127.0.0.13:6; 127.0.0.15:1; 127.0.0.17:1; 127.0.0.19:9; 127.0.0.3:1; 127.0.0.6:1; 127.0.0.9:10
+vendor_vpn_vpn_unlimited	v4	dnsbl.spfbl.net	305	96	127.0.0.4:69; 127.0.0.5:27
+vendor_vpn_vpn_unlimited	v4	psbl.surriel.com	305	0	
+vendor_vpn_vpn_unlimited	v4	spam.spamrats.com	305	4	127.0.0.38:4
+vendor_vpn_vpnsecure	v4	all.s5h.net	59	0	
+vendor_vpn_vpnsecure	v4	bl.0spam.org	59	0	
+vendor_vpn_vpnsecure	v4	bl.mailspike.net	59	0	
+vendor_vpn_vpnsecure	v4	bl.spamcop.net	59	0	
+vendor_vpn_vpnsecure	v4	dnsbl.dronebl.org	59	0	
+vendor_vpn_vpnsecure	v4	dnsbl.spfbl.net	59	12	127.0.0.4:6; 127.0.0.5:6
+vendor_vpn_vpnsecure	v4	psbl.surriel.com	59	0	
+vendor_vpn_vpnsecure	v4	spam.spamrats.com	59	3	127.0.0.38:3
+vendor_vpn_vyprvpn	v4	all.s5h.net	86	0	
+vendor_vpn_vyprvpn	v4	bl.0spam.org	86	0	
+vendor_vpn_vyprvpn	v4	bl.mailspike.net	86	0	
+vendor_vpn_vyprvpn	v4	bl.spamcop.net	86	0	
+vendor_vpn_vyprvpn	v4	dnsbl.dronebl.org	86	0	
+vendor_vpn_vyprvpn	v4	dnsbl.spfbl.net	86	82	127.0.0.4:82
+vendor_vpn_vyprvpn	v4	psbl.surriel.com	86	0	
+vendor_vpn_vyprvpn	v4	spam.spamrats.com	86	1	127.0.0.38:1
+vendor_vpn_windscribe	v4	all.s5h.net	1098	6	127.0.0.2:6
+vendor_vpn_windscribe	v4	bl.0spam.org	1098	0	
+vendor_vpn_windscribe	v4	bl.mailspike.net	1098	5	127.0.0.2:5
+vendor_vpn_windscribe	v4	bl.spamcop.net	1098	0	
+vendor_vpn_windscribe	v4	dnsbl.dronebl.org	1098	17	127.0.0.19:6; 127.0.0.3:3; 127.0.0.6:3; 127.0.0.9:5
+vendor_vpn_windscribe	v4	dnsbl.spfbl.net	1098	383	127.0.0.4:314; 127.0.0.5:69
+vendor_vpn_windscribe	v4	psbl.surriel.com	1098	0	
+vendor_vpn_windscribe	v4	spam.spamrats.com	1098	190	127.0.0.38:190

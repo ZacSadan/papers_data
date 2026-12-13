@@ -1,0 +1,6 @@
+sfs_toxic	https://www.stopforumspam.com/downloads/toxic_ip_cidr.txt
+spamhaus_drop	https://www.spamhaus.org/drop/drop.txt
+spamhaus_edrop	https://www.spamhaus.org/drop/edrop.txt
+blocklist_de_all	https://lists.blocklist.de/lists/all.txt
+et_compromised	https://rules.emergingthreats.net/blockrules/compromised-ips.txt
+firehol_level4	https://iplists.firehol.org/files/firehol_level4.netset

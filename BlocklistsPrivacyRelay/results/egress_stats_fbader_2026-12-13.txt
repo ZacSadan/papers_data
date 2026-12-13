@@ -1,0 +1,9 @@
+Apple CSV: 285210 rows | v4 41845 prefixes, 105,758 addresses | v6 243365 prefixes, ~190,927 /48-equivalents
+hroost mirror: 13994 rows | v4 3412 prefixes, 105,758 addresses | v6 10582 prefixes, ~190,927 /48-equivalents
+Cloudflare local-ip-ranges: 152549 rows | v4 66035 prefixes, 579,342 addresses | v6 86514 prefixes, ~308,005 /48-equivalents
+Cloudflare ips-v4: 15 rows | v4 15 prefixes, 1,524,736 addresses | v6 0 prefixes, ~0 /48-equivalents
+Apple countries: 235 | cities: 15921
+Top Apple v4 /8 blocks: [('104.0.0.0/8', 19834), ('172.0.0.0/8', 14006), ('146.0.0.0/8', 5385), ('140.0.0.0/8', 2620)]
+Apple v4 collapsed == hroost v4 collapsed: True
+Apple v4 prefixes inside Cloudflare ips-v4: 0 / 41845
+Apple v4 prefixes inside Cloudflare local-ip-ranges: 19834 / 41845

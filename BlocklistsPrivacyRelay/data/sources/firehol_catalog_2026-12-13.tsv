@@ -1,0 +1,150 @@
+file	category	maintainer	source_url	source_date	entries
+abuseipdb_1d.ipset	abuse	AbuseIPDB / borestad	https://raw.githubusercontent.com/borestad/blocklist-abuseipdb/main/abuseipdb-s100-1d.ipv4	Sat Dec 12 04:41:51 UTC 2026	89241 unique IPs
+abuseipdb_30d.ipset	abuse	AbuseIPDB / borestad	https://raw.githubusercontent.com/borestad/blocklist-abuseipdb/main/abuseipdb-s100-30d.ipv4	Sat Dec 12 04:41:55 UTC 2026	181057 unique IPs
+blocklist_de.ipset	attacks	Blocklist.de	http://lists.blocklist.de/lists/all.txt	Sat Dec 12 07:12:02 UTC 2026	25513 unique IPs
+blocklist_de_apache.ipset	attacks	Blocklist.de	http://lists.blocklist.de/lists/apache.txt	Sat Dec 12 07:12:05 UTC 2026	9532 unique IPs
+blocklist_de_bots.ipset	attacks	Blocklist.de	http://lists.blocklist.de/lists/bots.txt	Sat Dec 12 07:12:08 UTC 2026	3880 unique IPs
+blocklist_de_bruteforce.ipset	attacks	Blocklist.de	http://lists.blocklist.de/lists/bruteforcelogin.txt	Sat Dec 12 07:12:10 UTC 2026	1230 unique IPs
+blocklist_de_ftp.ipset	attacks	Blocklist.de	http://lists.blocklist.de/lists/ftp.txt	Sat Dec 12 07:12:07 UTC 2026	385 unique IPs
+blocklist_de_imap.ipset	attacks	Blocklist.de	http://lists.blocklist.de/lists/imap.txt	Sat Dec 12 07:12:06 UTC 2026	5936 unique IPs
+blocklist_de_mail.ipset	attacks	Blocklist.de	http://lists.blocklist.de/lists/mail.txt	Sat Dec 12 07:18:05 UTC 2026	14760 unique IPs
+blocklist_de_sip.ipset	attacks	Blocklist.de	http://lists.blocklist.de/lists/sip.txt	Sat Dec 12 07:12:07 UTC 2026	263 unique IPs
+blocklist_de_ssh.ipset	attacks	Blocklist.de	http://lists.blocklist.de/lists/ssh.txt	Sat Dec 12 07:06:03 UTC 2026	4393 unique IPs
+blocklist_de_strongips.ipset	attacks	Blocklist.de	http://lists.blocklist.de/lists/strongips.txt	Sat Dec 12 07:06:08 UTC 2026	275 unique IPs
+blocklist_net_ua.ipset	abuse	blocklist.net.ua	https://blocklist.net.ua/blocklist.csv	Sat Dec 12 07:19:52 UTC 2026	199056 unique IPs
+botscout.ipset	abuse	BotScout.com	http://botscout.com/last_caught_cache.htm	Sat Dec 12 07:21:30 UTC 2026	25 unique IPs
+botscout_1d.ipset	abuse	BotScout.com	http://botscout.com/last_caught_cache.htm	Sat Dec 12 07:21:30 UTC 2026	181 unique IPs
+botscout_30d.ipset	abuse	BotScout.com	http://botscout.com/last_caught_cache.htm	Sat Dec 12 07:21:30 UTC 2026	3190 unique IPs
+botscout_7d.ipset	abuse	BotScout.com	http://botscout.com/last_caught_cache.htm	Sat Dec 12 07:21:30 UTC 2026	776 unique IPs
+botvrij_dst.ipset	attacks	botvrij.eu	http://www.botvrij.eu/data/ioclist.ip-dst.raw	Thu Apr  3 07:40:15 UTC 2025	134 unique IPs
+botvrij_src.ipset	attacks	botvrij.eu	http://www.botvrij.eu/data/ioclist.ip-src.raw	Sun Dec  8 13:28:12 UTC 2024	0 unique IPs
+bruteforceblocker.ipset	attacks	danger.rulez.sk	http://danger.rulez.sk/projects/bruteforceblocker/blist.php	Sat Dec 12 04:41:01 UTC 2026	1779 unique IPs
+c2_tracker.ipset	malware	montysecurity	https://raw.githubusercontent.com/montysecurity/C2-Tracker/main/data/all.txt	Mon Apr  6 18:32:39 UTC 2026	2470 unique IPs
+ciarmy.ipset	reputation	Collective Intelligence Network Security	http://cinsscore.com/list/ci-badguys.txt	Sat Dec 12 07:04:01 UTC 2026	15000 unique IPs
+cidr_report_bogons.netset	unroutable	CIDR-Report.org	http://www.cidr-report.org/bogons/freespace-prefix.txt	Thu Dec  5 04:05:43 UTC 2024	18 subnets, 588514808 unique IPs
+cleantalk.ipset	abuse	CleanTalk		Thu Jul 24 10:16:39 UTC 2025	494 unique IPs
+cleantalk_1d.ipset	abuse	CleanTalk		Thu Jul 24 10:16:39 UTC 2025	1900 unique IPs
+cleantalk_30d.ipset	abuse	CleanTalk		Thu Jul 24 10:16:39 UTC 2025	37919 unique IPs
+cleantalk_7d.ipset	abuse	CleanTalk		Thu Jul 24 10:16:39 UTC 2025	9233 unique IPs
+cleantalk_new_1d.ipset	abuse	CleanTalk	https://cleantalk.org/blacklists/submited_today	Thu Jul 24 10:16:37 UTC 2025	754 unique IPs
+cleantalk_new_30d.ipset	abuse	CleanTalk	https://cleantalk.org/blacklists/submited_today	Thu Jul 24 10:16:37 UTC 2025	15416 unique IPs
+cleantalk_new_7d.ipset	abuse	CleanTalk	https://cleantalk.org/blacklists/submited_today	Thu Jul 24 10:16:37 UTC 2025	3989 unique IPs
+cybercrime.ipset	malware	CyberCrime	http://cybercrime-tracker.net/fuckerz.php	Sat Dec 12 07:21:42 UTC 2026	552 unique IPs
+cybercure.ipset	attacks	CyberCure	http://api.cybercure.ai/feed/get_ips	Tue Apr 14 14:49:44 UTC 2026	90594 unique IPs
+dm_tor.ipset	anonymizers	dan.me.uk	https://www.dan.me.uk/torlist/	Sat Dec 12 07:01:21 UTC 2026	7409 unique IPs
+dshield.netset	attacks	DShield.org	https://feeds.dshield.org/block.txt	Fri Dec 11 16:44:41 UTC 2026	20 subnets, 5120 unique IPs
+dshield_1d.netset	attacks	DShield.org	https://feeds.dshield.org/block.txt	Sat Dec 12 01:59:48 UTC 2026	21 subnets, 5632 unique IPs
+dshield_30d.netset	attacks	DShield.org	https://feeds.dshield.org/block.txt	Thu Dec 10 17:44:44 UTC 2026	71 subnets, 18944 unique IPs
+dshield_7d.netset	attacks	DShield.org	https://feeds.dshield.org/block.txt	Thu Dec 10 17:44:44 UTC 2026	48 subnets, 13056 unique IPs
+et_block.netset	attacks	Emerging Threats	http://rules.emergingthreats.net/fwrules/emerging-Block-IPs.txt	Fri Dec 11 05:30:02 UTC 2026	1499 subnets, 15125253 unique IPs
+et_compromised.ipset	attacks	Emerging Threats	http://rules.emergingthreats.net/blockrules/compromised-ips.txt	Fri Dec 11 21:30:09 UTC 2026	1801 unique IPs
+et_dshield.netset	attacks	Emerging Threats	http://rules.emergingthreats.net/fwrules/emerging-PIX-DSHIELD.rules	Fri Dec 11 05:30:02 UTC 2026	19 subnets, 5120 unique IPs
+et_spamhaus.netset	attacks	Emerging Threats	http://rules.emergingthreats.net/fwrules/emerging-PIX-DROP.rules	Fri Dec 11 05:30:01 UTC 2026	1478 subnets, 15120896 unique IPs
+et_tor.ipset	anonymizers	Emerging Threats	http://rules.emergingthreats.net/blockrules/emerging-tor.rules	Fri Dec 11 21:30:09 UTC 2026	7480 unique IPs
+feodo.ipset	malware	Abuse.ch	https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.txt	Thu Mar 12 07:15:03 UTC 2026	1 unique IPs
+feodo_badips.ipset	malware	Abuse.ch	https://feodotracker.abuse.ch/downloads/ipblocklist.txt	Sat Mar  7 21:15:07 UTC 2026	5 unique IPs
+firehol_abusers_1d.netset	abuse	FireHOL		Sat Dec 12 07:21:30 UTC 2026	3178 subnets, 3246 unique IPs
+firehol_abusers_30d.netset	abuse	FireHOL		Sat Dec 12 06:45:24 UTC 2026	171686 subnets, 182685 unique IPs
+firehol_anonymous.netset	anonymizers	FireHOL		Sat Dec 12 07:20:03 UTC 2026	2654319 subnets, 3622584 unique IPs
+firehol_level1.netset	attacks	FireHOL		Fri Dec 11 20:55:03 UTC 2026	3923 subnets, 611252545 unique IPs
+firehol_level2.netset	attacks	FireHOL		Sat Dec 12 07:21:33 UTC 2026	17334 subnets, 32331 unique IPs
+firehol_level3.netset	attacks	FireHOL		Sat Dec 12 07:04:01 UTC 2026	13587 subnets, 34362 unique IPs
+firehol_level4.netset	attacks	FireHOL		Sat Dec 12 07:21:42 UTC 2026	161869 subnets, 9286686 unique IPs
+firehol_proxies.netset	anonymizers	FireHOL		Sat Dec 12 07:20:03 UTC 2026	2652405 subnets, 3613738 unique IPs
+firehol_webclient.netset	malware	FireHOL		Sat Dec 12 07:21:42 UTC 2026	549 subnets, 552 unique IPs
+firehol_webserver.netset	attacks	FireHOL		Mon Nov  9 10:31:00 UTC 2026	894 subnets, 60597 unique IPs
+gpf_comics.ipset	abuse	GPF Comics	https://www.gpf-comics.com/dnsbl/export.php	Sat Dec 12 04:42:06 UTC 2026	954 unique IPs
+graphiclineweb.netset	abuse	GraphiclineWeb	https://graphiclineweb.wordpress.com/tech-notes/ip-blacklist/	Wed Jun  6 10:28:08 UTC 2018	2579 subnets, 330527 unique IPs
+greensnow.ipset	attacks	GreenSnow.co	http://blocklist.greensnow.co/greensnow.txt	Sat Dec 12 07:21:33 UTC 2026	2358 unique IPs
+iblocklist_abuse_palevo.netset	malware	iBlocklist.com	http://list.iblocklist.com/?list=erqajhwrxiuvjxqrrwfj&fileformat=p2p&archiveformat=gz	Wed Jun  6 05:20:02 UTC 2018	12 subnets, 12 unique IPs
+iblocklist_abuse_spyeye.netset	malware	iBlocklist.com	http://list.iblocklist.com/?list=zvjxsfuvdhoxktpeiokq&fileformat=p2p&archiveformat=gz	Wed Jun  6 15:40:04 UTC 2018	83 subnets, 84 unique IPs
+iblocklist_abuse_zeus.netset	malware	iBlocklist.com	http://list.iblocklist.com/?list=ynkdjqsjyfmilsgbogqf&fileformat=p2p&archiveformat=gz	Wed Jun  6 15:45:03 UTC 2018	209 subnets, 212 unique IPs
+iblocklist_ciarmy_malicious.netset	reputation	iBlocklist.com	http://list.iblocklist.com/?list=npkuuhuxcsllnhoamkvm&fileformat=p2p&archiveformat=gz	Fri Dec 11 13:07:03 UTC 2026	12742 subnets, 15000 unique IPs
+iblocklist_cidr_report_bogons.netset	unroutable	iBlocklist.com	http://list.iblocklist.com/?list=lujdnbasfaaixitgmxpp&fileformat=p2p&archiveformat=gz	Fri Dec  6 11:02:03 UTC 2024	18 subnets, 588514808 unique IPs
+iblocklist_cruzit_web_attacks.netset	attacks	iBlocklist.com	http://list.iblocklist.com/?list=czvaehmjpsnwwttrdoyl&fileformat=p2p&archiveformat=gz	Sat Sep 23 14:39:15 UTC 2023	14096 subnets, 14397 unique IPs
+iblocklist_isp_aol.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=toboaiysofkflwgrttmb&fileformat=p2p&archiveformat=gz	Wed Jun  6 06:32:02 UTC 2018	16 subnets, 6627584 unique IPs
+iblocklist_isp_att.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=grbtkzijgrowvobvessf&fileformat=p2p&archiveformat=gz	Wed Jun  6 22:01:48 UTC 2018	35 subnets, 55845128 unique IPs
+iblocklist_isp_cablevision.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=dwwbsmzirrykdlvpqozb&fileformat=p2p&archiveformat=gz	Wed Jun  6 06:00:48 UTC 2018	11 subnets, 1787136 unique IPs
+iblocklist_isp_charter.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=htnzojgossawhpkbulqw&fileformat=p2p&archiveformat=gz	Wed Jun  6 23:49:01 UTC 2018	21 subnets, 6138112 unique IPs
+iblocklist_isp_comcast.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=rsgyxvuklicibautguia&fileformat=p2p&archiveformat=gz	Wed Jun  6 05:48:58 UTC 2018	33 subnets, 45121536 unique IPs
+iblocklist_isp_embarq.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=twdblifaysaqtypevvdp&fileformat=p2p&archiveformat=gz	Wed Jun  6 06:41:08 UTC 2018	14 subnets, 2703360 unique IPs
+iblocklist_isp_qwest.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=jezlifrpefawuoawnfez&fileformat=p2p&archiveformat=gz	Thu Jun  7 00:12:48 UTC 2018	73 subnets, 15777552 unique IPs
+iblocklist_isp_sprint.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=hngtqrhhuadlceqxbrob&fileformat=p2p&archiveformat=gz	Wed Jun  6 09:31:06 UTC 2018	73 subnets, 6310570 unique IPs
+iblocklist_isp_suddenlink.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=psaoblrwylfrdsspfuiq&fileformat=p2p&archiveformat=gz	Thu Jun  7 00:12:50 UTC 2018	3 subnets, 458752 unique IPs
+iblocklist_isp_twc.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=aqtsnttnqmcucwrjmohd&fileformat=p2p&archiveformat=gz	Wed Jun  6 19:49:01 UTC 2018	56 subnets, 15015936 unique IPs
+iblocklist_isp_verizon.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=cdmdbprvldivlqsaqjol&fileformat=p2p&archiveformat=gz	Wed Jun  6 14:11:44 UTC 2018	22 subnets, 18087936 unique IPs
+iblocklist_malc0de.netset	malware	iBlocklist.com	http://list.iblocklist.com/?list=pbqcylkejciyhmwttify&fileformat=p2p&archiveformat=gz	Wed Dec 18 08:58:01 UTC 2019	21 subnets, 21 unique IPs
+iblocklist_onion_router.netset	anonymizers	iBlocklist.com	http://list.iblocklist.com/?list=togdoptykrlolpddwbvz&fileformat=p2p&archiveformat=gz	Fri Dec 11 08:35:05 UTC 2026	659 subnets, 1316 unique IPs
+iblocklist_org_activision.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=gfnxlhxsijzrcuxwzebb&fileformat=p2p&archiveformat=gz	Wed Jun  6 09:50:14 UTC 2018	49 subnets, 4902 unique IPs
+iblocklist_org_apple.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=aphcqvpxuqgrkgufjruj&fileformat=p2p&archiveformat=gz	Wed Jun  6 02:16:51 UTC 2018	1 subnets, 16777216 unique IPs
+iblocklist_org_blizzard.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=ercbntshuthyykfkmhxc&fileformat=p2p&archiveformat=gz	Thu Jun  7 00:12:45 UTC 2018	8 subnets, 16795139 unique IPs
+iblocklist_org_crowd_control.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=eveiyhgmusglurfmjyag&fileformat=p2p&archiveformat=gz	Wed Jun  6 05:22:18 UTC 2018	2 subnets, 768 unique IPs
+iblocklist_org_electronic_arts.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=ejqebpcdmffinaetsvxj&fileformat=p2p&archiveformat=gz	Wed Jun  6 09:29:42 UTC 2018	42 subnets, 69720 unique IPs
+iblocklist_org_joost.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=alxugfmeszbhpxqfdits&fileformat=p2p&archiveformat=gz	Wed Jun  6 13:16:56 UTC 2018	4 subnets, 16779456 unique IPs
+iblocklist_org_linden_lab.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=qnjdimxnaupjmpqolxcv&fileformat=p2p&archiveformat=gz	Wed Jun  6 23:00:17 UTC 2018	11 subnets, 23600 unique IPs
+iblocklist_org_logmein.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=tgbankumtwtrzllndbmb&fileformat=p2p&archiveformat=gz	Wed Jun  6 10:25:03 UTC 2018	13 subnets, 16781568 unique IPs
+iblocklist_org_ncsoft.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=mwjuwmebrnzyyxpbezxu&fileformat=p2p&archiveformat=gz	Wed Jun  6 23:31:07 UTC 2018	5 subnets, 12560 unique IPs
+iblocklist_org_nintendo.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=pevkykuhgaegqyayzbnr&fileformat=p2p&archiveformat=gz	Wed Jun  6 10:55:00 UTC 2018	45 subnets, 3927 unique IPs
+iblocklist_org_pandora.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=aevzidimyvwybzkletsg&fileformat=p2p&archiveformat=gz	Wed Jun  6 03:12:26 UTC 2018	1 subnets, 2048 unique IPs
+iblocklist_org_pirate_bay.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=nzldzlpkgrcncdomnttb&fileformat=p2p&archiveformat=gz	Wed Jun  6 05:38:05 UTC 2018	5 subnets, 323 unique IPs
+iblocklist_org_punkbuster.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=zvwwndvzulqcltsicwdg&fileformat=p2p&archiveformat=gz	Wed Jun  6 20:11:58 UTC 2018	1 subnets, 1 unique IPs
+iblocklist_org_riot_games.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=sdlvfabdjvrdttfjotcy&fileformat=p2p&archiveformat=gz	Wed Jun  6 09:39:01 UTC 2018	6 subnets, 1792 unique IPs
+iblocklist_org_sony_online.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=tukpvrvlubsputmkmiwg&fileformat=p2p&archiveformat=gz	Wed Jun  6 02:16:53 UTC 2018	7 subnets, 24616 unique IPs
+iblocklist_org_square_enix.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=odyaqontcydnodrlyina&fileformat=p2p&archiveformat=gz	Wed Jun  6 08:40:17 UTC 2018	2 subnets, 4112 unique IPs
+iblocklist_org_steam.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=cnxkgiklecdaihzukrud&fileformat=p2p&archiveformat=gz	Wed Jun  6 09:51:46 UTC 2018	53 subnets, 596448 unique IPs
+iblocklist_org_ubisoft.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=etmcrglomupyxtaebzht&fileformat=p2p&archiveformat=gz	Wed Jun  6 13:11:44 UTC 2018	10 subnets, 5308 unique IPs
+iblocklist_org_xfire.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=ppqqnyihmcrryraaqsjo&fileformat=p2p&archiveformat=gz	Mon Feb 11 02:44:48 UTC 2019	3 subnets, 3328 unique IPs
+iblocklist_pedophiles.netset	reputation	iBlocklist.com	http://list.iblocklist.com/?list=dufcxgnbjsdwmwctgfuj&fileformat=p2p&archiveformat=gz	Wed Jun  6 06:49:19 UTC 2018	29188 subnets, 847889 unique IPs
+iblocklist_spamhaus_drop.netset	attacks	iBlocklist.com	http://list.iblocklist.com/?list=zbdlwrqkabxbcppvrnos&fileformat=p2p&archiveformat=gz	Sat Aug 20 00:07:02 UTC 2022	900 subnets, 17338368 unique IPs
+iblocklist_yoyo_adservers.netset	organizations	iBlocklist.com	http://list.iblocklist.com/?list=zhogegszwduurnvsyhdf&fileformat=p2p&archiveformat=gz	Sun Dec  6 10:26:03 UTC 2026	6668 subnets, 8669 unique IPs
+ipsum.ipset	attacks	stamparm	https://raw.githubusercontent.com/stamparm/ipsum/master/levels/1.txt	Sat Dec 12 04:41:38 UTC 2026	154717 unique IPs
+ipsum_2.ipset	attacks	stamparm	https://raw.githubusercontent.com/stamparm/ipsum/master/levels/2.txt	Sat Dec 12 04:41:42 UTC 2026	40044 unique IPs
+ipsum_3.ipset	attacks	stamparm	https://raw.githubusercontent.com/stamparm/ipsum/master/levels/3.txt	Sat Dec 12 04:41:43 UTC 2026	17816 unique IPs
+ipsum_4.ipset	attacks	stamparm	https://raw.githubusercontent.com/stamparm/ipsum/master/levels/4.txt	Sat Dec 12 07:21:40 UTC 2026	8070 unique IPs
+ipsum_5.ipset	attacks	stamparm	https://raw.githubusercontent.com/stamparm/ipsum/master/levels/5.txt	Sat Dec 12 04:41:45 UTC 2026	3175 unique IPs
+ipsum_6.ipset	attacks	stamparm	https://raw.githubusercontent.com/stamparm/ipsum/master/levels/6.txt	Sat Dec 12 04:41:47 UTC 2026	1086 unique IPs
+ipsum_7.ipset	attacks	stamparm	https://raw.githubusercontent.com/stamparm/ipsum/master/levels/7.txt	Sat Dec 12 04:41:48 UTC 2026	268 unique IPs
+ipsum_8.ipset	attacks	stamparm	https://raw.githubusercontent.com/stamparm/ipsum/master/levels/8.txt	Sat Dec 12 04:41:50 UTC 2026	42 unique IPs
+maltrail_scanners.ipset	attacks	stamparm	https://raw.githubusercontent.com/stamparm/maltrail/master/trails/static/mass_scanner.txt	Mon Mar 30 17:36:46 UTC 2026	16854 unique IPs
+myip.ipset	abuse	MyIP.ms	http://www.myip.ms/files/blacklist/csf/latest_blacklist.txt	Mon Nov  9 10:31:00 UTC 2026	1099 unique IPs
+php_commenters.ipset	spam	ProjectHoneypot.org	http://www.projecthoneypot.org/list_of_ips.php?t=c&rss=1	Wed Dec  9 22:24:25 UTC 2026	50 unique IPs
+php_commenters_1d.ipset	spam	ProjectHoneypot.org	http://www.projecthoneypot.org/list_of_ips.php?t=c&rss=1	Fri Dec 11 00:20:58 UTC 2026	50 unique IPs
+php_commenters_30d.ipset	spam	ProjectHoneypot.org	http://www.projecthoneypot.org/list_of_ips.php?t=c&rss=1	Fri Dec 11 00:20:58 UTC 2026	663 unique IPs
+php_commenters_7d.ipset	spam	ProjectHoneypot.org	http://www.projecthoneypot.org/list_of_ips.php?t=c&rss=1	Fri Dec 11 23:00:59 UTC 2026	63 unique IPs
+php_dictionary.ipset	spam	ProjectHoneypot.org	http://www.projecthoneypot.org/list_of_ips.php?t=d&rss=1	Wed Nov 25 23:44:30 UTC 2026	49 unique IPs
+php_dictionary_1d.ipset	spam	ProjectHoneypot.org	http://www.projecthoneypot.org/list_of_ips.php?t=d&rss=1	Wed Nov 25 23:44:30 UTC 2026	49 unique IPs
+php_dictionary_30d.ipset	spam	ProjectHoneypot.org	http://www.projecthoneypot.org/list_of_ips.php?t=d&rss=1	Sat Dec 12 04:40:54 UTC 2026	461 unique IPs
+php_dictionary_7d.ipset	spam	ProjectHoneypot.org	http://www.projecthoneypot.org/list_of_ips.php?t=d&rss=1	Tue Dec  1 06:44:29 UTC 2026	49 unique IPs
+php_harvesters.ipset	spam	ProjectHoneypot.org	http://www.projecthoneypot.org/list_of_ips.php?t=h&rss=1	Wed Dec  9 22:24:23 UTC 2026	50 unique IPs
+php_harvesters_1d.ipset	spam	ProjectHoneypot.org	http://www.projecthoneypot.org/list_of_ips.php?t=h&rss=1	Fri Dec 11 00:20:54 UTC 2026	50 unique IPs
+php_harvesters_30d.ipset	spam	ProjectHoneypot.org	http://www.projecthoneypot.org/list_of_ips.php?t=h&rss=1	Fri Dec 11 00:20:54 UTC 2026	203 unique IPs
+php_harvesters_7d.ipset	spam	ProjectHoneypot.org	http://www.projecthoneypot.org/list_of_ips.php?t=h&rss=1	Wed Dec  9 22:24:23 UTC 2026	51 unique IPs
+php_spammers.ipset	spam	ProjectHoneypot.org	http://www.projecthoneypot.org/list_of_ips.php?t=s&rss=1	Wed Nov 25 23:44:26 UTC 2026	49 unique IPs
+php_spammers_1d.ipset	spam	ProjectHoneypot.org	http://www.projecthoneypot.org/list_of_ips.php?t=s&rss=1	Wed Nov 25 23:44:26 UTC 2026	49 unique IPs
+php_spammers_30d.ipset	spam	ProjectHoneypot.org	http://www.projecthoneypot.org/list_of_ips.php?t=s&rss=1	Fri Dec 11 17:24:22 UTC 2026	563 unique IPs
+php_spammers_7d.ipset	spam	ProjectHoneypot.org	http://www.projecthoneypot.org/list_of_ips.php?t=s&rss=1	Tue Dec  1 17:44:21 UTC 2026	49 unique IPs
+sblam.ipset	abuse	sblam.com	http://sblam.com/blacklist.txt	Thu Nov 19 03:59:03 UTC 2026	1192 unique IPs
+socks_proxy.ipset	anonymizers	Free Proxy List	http://www.socks-proxy.net/	Sat Dec 12 07:20:03 UTC 2026	302 unique IPs
+socks_proxy_1d.ipset	anonymizers	Free Proxy List	http://www.socks-proxy.net/	Sat Dec 12 07:20:03 UTC 2026	1550 unique IPs
+socks_proxy_30d.ipset	anonymizers	Free Proxy List	http://www.socks-proxy.net/	Sat Dec 12 07:20:03 UTC 2026	4121 unique IPs
+socks_proxy_7d.ipset	anonymizers	Free Proxy List	http://www.socks-proxy.net/	Sat Dec 12 07:20:03 UTC 2026	2851 unique IPs
+spamhaus_drop.netset	reputation	Spamhaus.org	http://www.spamhaus.org/drop/drop.txt	Thu Dec 10 10:19:41 UTC 2026	1478 subnets, 15120896 unique IPs
+spamhaus_edrop.netset	reputation	Spamhaus.org	http://www.spamhaus.org/drop/edrop.txt	Tue Apr  9 07:29:05 UTC 2024	336 subnets, 731392 unique IPs
+sslproxies.ipset	anonymizers	Free Proxy List	http://www.sslproxies.org/	Sat Dec 12 07:20:03 UTC 2026	102 unique IPs
+sslproxies_1d.ipset	anonymizers	Free Proxy List	http://www.sslproxies.org/	Sat Dec 12 07:20:03 UTC 2026	400 unique IPs
+sslproxies_30d.ipset	anonymizers	Free Proxy List	http://www.sslproxies.org/	Sat Dec 12 07:20:03 UTC 2026	2426 unique IPs
+sslproxies_7d.ipset	anonymizers	Free Proxy List	http://www.sslproxies.org/	Sat Dec 12 07:20:03 UTC 2026	1159 unique IPs
+stopforumspam.ipset	abuse	StopForumSpam.com	http://www.stopforumspam.com/downloads/bannedips.zip	Sat Dec 12 06:45:24 UTC 2026	165538 unique IPs
+stopforumspam_180d.ipset	abuse	StopForumSpam.com	http://www.stopforumspam.com/downloads/listed_ip_180.zip	Sat Dec 12 06:40:27 UTC 2026	282710 unique IPs
+stopforumspam_1d.ipset	abuse	StopForumSpam.com	http://www.stopforumspam.com/downloads/listed_ip_1.zip	Sat Dec 12 06:50:20 UTC 2026	2177 unique IPs
+stopforumspam_30d.ipset	abuse	StopForumSpam.com	http://www.stopforumspam.com/downloads/listed_ip_30.zip	Fri Dec 11 08:40:21 UTC 2026	50009 unique IPs
+stopforumspam_365d.ipset	abuse	StopForumSpam.com	http://www.stopforumspam.com/downloads/listed_ip_365.zip	Fri Dec 11 08:40:36 UTC 2026	496825 unique IPs
+stopforumspam_7d.ipset	abuse	StopForumSpam.com	http://www.stopforumspam.com/downloads/listed_ip_7.zip	Sat Dec 12 00:57:21 UTC 2026	11317 unique IPs
+stopforumspam_90d.ipset	abuse	StopForumSpam.com	http://www.stopforumspam.com/downloads/listed_ip_90.zip	Fri Dec 11 21:40:23 UTC 2026	166584 unique IPs
+stopforumspam_toxic.netset	abuse	StopForumSpam.com	http://www.stopforumspam.com/downloads/toxic_ip_cidr.txt	Fri Aug 14 13:53:09 UTC 2026	35 subnets, 59500 unique IPs
+tor_exits.ipset	anonymizers	TorProject.org	https://check.torproject.org/exit-addresses	Sat Dec 12 06:47:58 UTC 2026	1309 unique IPs
+tor_exits_1d.ipset	anonymizers	TorProject.org	https://check.torproject.org/exit-addresses	Sat Dec 12 03:48:24 UTC 2026	1318 unique IPs
+tor_exits_30d.ipset	anonymizers	TorProject.org	https://check.torproject.org/exit-addresses	Sat Dec 12 06:47:58 UTC 2026	1499 unique IPs
+tor_exits_7d.ipset	anonymizers	TorProject.org	https://check.torproject.org/exit-addresses	Sat Dec 12 03:48:24 UTC 2026	1351 unique IPs
+vxvault.ipset	malware	VxVault	http://vxvault.net/ViriList.php?s=0&m=100	Thu Dec  3 15:37:35 UTC 2026	68 unique IPs
+yoyo_adservers.ipset	organizations	Yoyo.org	http://pgl.yoyo.org/adservers/iplist.php?ipformat=plain&showintro=0&mimetype=plaintext	Fri Dec 11 23:00:20 UTC 2026	8667 unique IPs

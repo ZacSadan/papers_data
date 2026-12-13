@@ -1,0 +1,60 @@
+# Curated vendor -> ASN map (2026-12-13). Source of names: iptoasn.com ip2asn-combined (public).
+# category: relay_cdn = carries a consumer privacy relay hop (Apple / Cloudflare / Fastly / Akamai);
+#   swg = secure web gateway / SASE (enterprise users share egress); vpn = consumer VPN; browser_proxy = proxy browser;
+#   tor = Tor exit operators; control_cgnat = shared but not privacy.
+# confidence: high = ASN name is the vendor; check = needs a public source before citing.
+# ASN space is an UPPER BOUND of egress (also holds the vendor's other services). Prefer published egress lists.
+vendor	category	asn	asn_name	confidence
+apple_icloud	relay_cdn	714	APPLE-ENGINEERING - Apple Inc.	high (Apple's own space, not the relay egress)
+cloudflare	relay_cdn	13335	CLOUDFLARENET	high
+fastly	relay_cdn	54113	FASTLY	high
+akamai	relay_cdn	36183	AKAMAI-AS (Apple relay egress partner)	check
+akamai	relay_cdn	20940	AKAMAI-ASN1	high
+zscaler	swg	62044	ZSCALER-EMEA Zscaler Switzerland GmbH	high
+zscaler	swg	53813	ZSCALER-INC	high
+zscaler	swg	53444	ZSCALER-SJC	high
+zscaler	swg	22616	ZSCALER-SJC1	high
+zscaler	swg	218503	STACKIT-ZSCALER INTAC Services GmbH	check
+cisco_umbrella	swg	36692	CISCO-UMBRELLA - Cisco OpenDNS, LLC	high
+cisco_scansafe	swg	25605	SCANSAFE - Cisco OpenDNS, LLC	high
+netskope	swg	55256	NETSKOPE	high
+forcepoint	swg	44444	Forcepoint-Cloud-AS	high
+forcepoint	swg	13448	WEBSENSE - Forcepoint, LLC	high
+forcepoint	swg	42465	FORCEPOINT-ANYCAST-AS	high
+menlo	swg	62654	MENLO-SECURITY	high
+iboss	swg	396253	IBOSS-8-ASN	high
+iboss	swg	137922	IBOSS-AS-AP	high
+iboss	swg	202276	ibossripe IBOSS, INC	high
+palo_alto_prisma	swg	54538	PAN0001 - PALO ALTO NETWORKS	check (Prisma Access egress is mostly in cloud providers' space)
+palo_alto_prisma	swg	396421	PAN0002 - PALO ALTO NETWORKS	check
+palo_alto_prisma	swg	64280	PALO-ALTO-NETWORKS	check
+cato	swg	13150	CATON CATO NETWORKS LTD	high
+cato	swg	138627	CATONETWORKSINC-AS-AP	high
+versa	swg	400318	VERSA-01	high
+versa	swg	198365	versa-eu-asn-01	high
+skyhigh	swg	14600	SKYHIGH-SECURITY	high
+checkpoint_perimeter81	swg	213176	Perimeter-81 Check Point	high
+checkpoint_perimeter81	swg	398391	PERIMETER-81-LLC	high
+symantec_broadcom_wss	swg	26282	SYMANTEC-US - Avago Technologies	check
+proton_vpn	vpn	62371	PROTON Proton AG	high
+proton_vpn	vpn	209103	ProtonVPN Proton AG	high
+proton_vpn	vpn	199218	ProtonVPN-2 Proton AG	high
+proton_vpn	vpn	208172	PV-HOSTED Proton AG	high
+mullvad	vpn	39351	ESAB-AS 31173 Services AB	high (Mullvad's operator)
+mullvad	vpn	49399	ESAB-2-AS 31173 Services AB	high
+mullvad	vpn	214813	ESAB-END-USERS-AS 31173 Services AB	high
+mullvad	vpn	216025	MULLVAD-AS Mullvad VPN AB	high
+ivpn	vpn	203619	ivpn IVPN Limited	high
+windscribe	vpn	397540	WINDSCRIBE	high
+nordvpn_packethub	vpn	207137	PacketHub S.A.	check (reported NordVPN infrastructure)
+nordvpn_packethub	vpn	136787	PacketHub S.A.	check
+nordvpn_packethub	vpn	147049	PacketHub S.A.	check
+nordvpn_packethub	vpn	141039	PacketHub S.A.	check
+nordvpn_packethub	vpn	272096	PACKETHUB S.A.	check
+opera	browser_proxy	39832	NO-OPERA Opera Norway AS	high
+opera	browser_proxy	21837	OPERASOFTWARE Opera Software Americas	high
+opera	browser_proxy	198992	PL-OPERA Opera Software International	high
+opera	browser_proxy	136189	OPERA-AS-AP	high
+tor_operators	tor	396507	EMERALD-ONION	high
+tor_operators	tor	208323	APPLIEDPRIVACY-AS Foundation for Applied Privacy	high
+starlink	control_cgnat	14593	SPACEX-STARLINK	high

@@ -1,0 +1,36 @@
+set	kind	sources	v4_entries	v6_entries
+control_starlink	official	https://geoip.starlinkisp.net/feed.csv@now	6071	7879
+mirror_disposable_apple_private_relay	mirror	https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/apple-private-relay.txt@now	41908	243365
+mirror_disposable_mullvad	mirror	https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/mullvad.txt@now	569	562
+mirror_disposable_tor	mirror	https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/tor.txt@now	1527	0
+mirror_disposable_zscaler	mirror	https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/zscaler.txt@now	146	53
+relay_chrome_ip_protection	wayback	https://www.gstatic.com/ipprotection/geofeed@20251022172226	42220	14375
+relay_google_vpn	official	https://www.gstatic.com/g1vpn/geofeed@now	15498	15498
+swg_cisco_umbrella_sig	documented	Cisco KB 224803 (Umbrella SIG egress)	3	0
+swg_fortisase	official	https://portal.prod.fortisase.com/api/v1/public/egress/ips@now	458	0
+swg_ms_global_secure_access	documented	https://learn.microsoft.com/en-us/entra/global-secure-access/reference-points-of-presence	2	0
+swg_netskope_shared	documented	https://docs.netskope.com/en/newedge-ip-ranges-for-allowlisting	5	0
+swg_zscaler	official	https://config.zscaler.com/api/zscaler.net/cenr/json@now | https://config.zscaler.com/api/zscalertwo.net/cenr/json@now | https://config.zscaler.com/api/zscalerthree.net/cenr/json@now | https://config.zscaler.com/api/zscloud.net/cenr/json@now | https://config.zscaler.com/api/zscalerbeta.net/cenr/json@now | https://config.zscaler.com/api/zscalergov.net/cenr/json@now	1687	638
+tor_exits_bulk	wayback	https://check.torproject.org/torbulkexitlist@20261210103001	1319	0
+vpn_airvpn	mirror	https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/airvpn.txt@now	1020	1020
+vpn_cyberghost	mirror	https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/cyberghost.txt@now	3233	0
+vpn_expressvpn	mirror	https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/expressvpn.txt@now	542	0
+vpn_fastestvpn	mirror	https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/fastestvpn.txt@now	67	0
+vpn_hidemyass	mirror	https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/hidemyass.txt@now	688	0
+vpn_ipvanish	mirror	https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/ipvanish.txt@now	2099	0
+vpn_ivpn	mirror	https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/ivpn.txt@now	89	0
+vpn_mullvad	wayback	https://api.mullvad.net/www/relays/all/@20261206121101	582	559
+vpn_nordvpn	mirror	https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/nordvpn.txt@now	7238	0
+vpn_ovpn	mirror	https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/ovpn.txt@now	96	0
+vpn_pia	official	https://serverlist.piaservers.net/vpninfo/servers/v6@now	1616	0
+vpn_privado	mirror	https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/privado.txt@now	164	0
+vpn_privatevpn	mirror	https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/privatevpn.txt@now	150	0
+vpn_protonvpn	mirror	https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/protonvpn.txt@now	1453	585
+vpn_purevpn	mirror	https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/purevpn.txt@now	687	0
+vpn_slickvpn	mirror	https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/slickvpn.txt@now	26	0
+vpn_surfshark	mirror	https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/surfshark.txt@now	1200	0
+vpn_torguard	mirror	https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/torguard.txt@now	419	0
+vpn_vpn_unlimited	mirror	https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/vpn-unlimited.txt@now	305	0
+vpn_vpnsecure	mirror	https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/vpnsecure.txt@now	59	0
+vpn_vyprvpn	mirror	https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/vyprvpn.txt@now	86	0
+vpn_windscribe	mirror	https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/windscribe.txt@now	1098	0
