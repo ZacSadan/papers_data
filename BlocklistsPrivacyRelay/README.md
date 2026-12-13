@@ -17,7 +17,7 @@ The study crosses 63 shared-egress address sets with 144 public IP lists. The se
 | `data/dnsbl_2026-12-13/targets.tsv` | The addresses queried on 8 DNS blocklists (one random address per /24 of each set; every address for sets under 2,000 addresses). |
 | `data/dnsbl_2026-12-13/counts_by_set_zone.tsv` | Per set, address family and zone: addresses queried, addresses listed, and the return codes. |
 | `data/sfs_api_counts_2026-12-13.tsv` | StopForumSpam API lookups, per set: addresses queried, addresses with reports, report-frequency median / p90 / max, and addresses with confidence ≥ 50. Targets: every Apple, WARP and Google VPN address on StopForumSpam's downloadable lists, plus random samples of 600 Starlink and 200 Tor addresses. |
-| `results/` | Every table behind the paper: the list × set matrix (`cross_2026-12-13.tsv`), union summaries, robustness and bootstrap intervals, revision analyses (before/after joining, leavers, regression, city pools), DNSBL estimates and validation, firewall-package feeds, monthly Internet Archive series, the list inventory, and `fig_data.md` (the numbers behind each figure). |
+| `results/` | Every table behind the paper: the list × set matrix (`cross_2026-12-13.tsv`), union summaries, robustness and bootstrap intervals, revision analyses (before/after joining, leavers, regression, city pools; round 2: exposure by list type, StopForumSpam confidence thresholds, cohorts, routing history, full regression with clustering variants, merged union in `revision2_2026-12-13.md`), raw counts behind Tables 2–3 (`table_counts_2026-12-13.md`), the DROP listing dates of two Cloudflare ranges from a daily public mirror (`drop_mirror_dates_2026-12-13.md`), DNSBL estimates and validation, firewall-package feeds, monthly Internet Archive series, the list inventory, and `fig_data.md` (the numbers behind each figure). |
 
 ## What is not here, and why
 
@@ -49,6 +49,9 @@ python -I code/summarize_cross.py data/public data/public/relays/<date> results/
 python -I code/deep_findings.py data/public data/public/relays/<date> results/cross_<date>.tsv results/deep_findings_<date>.md
 python -I code/robustness.py data/public data/public/relays/<date> <apple_city_csv.gz> results/robustness_<date>.md
 python -I code/revision_analyses.py data/public data/public/relays/<date> <apple_city_csv.gz> results/revision_<date>.md
+python -I code/revision2_analyses.py data/public data/public/relays/<date> <apple_city_csv.gz> results/revision2_<date>.md   # queries RIPEstat
+python -I code/table_counts.py data/public data/public/relays/<date> results/table_counts_<date>.md
+python -I code/drop_mirror_dates.py https://github.com/GForceIndustries/mikrotik-spamhaus-drop-ips spamhaus-drop-ips-v4.rsc data/public/feeds/git_cache results/drop_mirror_dates_<date>.md 172.70.206.0/23 172.70.214.0/23
 python -I code/wayback_monthly_analysis.py data/public data/public/relays/<date> data/public/feeds/wayback_monthly results/wayback_monthly_<date>.md
 python -I code/firewall_feeds.py <banip.feeds> <pfblockerng_feeds.json> data/public/relays/<date> <download_dir> results/firewall_feeds_<date>.md
 ```

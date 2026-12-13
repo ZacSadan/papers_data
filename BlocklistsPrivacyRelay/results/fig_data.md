@@ -8,37 +8,37 @@ Weighted by the set's addresses per sampled /24; 95% CI: bootstrap over /24 bloc
 |---|---|---|---|---|---|
 | Consumer privacy relays | iCloud Private Relay | 8 | 641 | 1.0% | 0.3-1.9% |
 | Consumer privacy relays | Cloudflare WARP / Zero Trust | 30 | 2242 | 1.4% | 0.9-1.9% |
-| Consumer privacy relays | VPN by Google | 0 | 142 | 0.0% | 0.0-0.0% |
-| Consumer privacy relays | Chrome IP Protection | 0 | 182 | 0.0% | 0.0-0.0% |
+| Consumer privacy relays | VPN by Google | 0 | 142 | 0.0% | 0.0-2.6% |
+| Consumer privacy relays | Chrome IP Protection | 0 | 182 | 0.0% | 0.0-2.0% |
 | Enterprise gateways (SWG / SASE) | Zscaler | 2 | 1215 | 0.2% | 0.0-0.4% |
-| Enterprise gateways (SWG / SASE) | Cisco Umbrella SIG | 0 | 768 | 0.0% | 0.0-0.0% |
-| Enterprise gateways (SWG / SASE) | Netskope | 0 | 259 | 0.0% | 0.0-0.0% |
-| Enterprise gateways (SWG / SASE) | Microsoft GSA | 0 | 288 | 0.0% | 0.0-0.0% |
-| Enterprise gateways (SWG / SASE) | FortiSASE | 0 | 221 | 0.0% | 0.0-0.0% |
+| Enterprise gateways (SWG / SASE) | Cisco Umbrella SIG | 0 | 768 | 0.0% | 0.0-0.5% |
+| Enterprise gateways (SWG / SASE) | Netskope | 0 | 259 | 0.0% | 0.0-1.4% |
+| Enterprise gateways (SWG / SASE) | Microsoft GSA | 0 | 288 | 0.0% | 0.0-1.3% |
+| Enterprise gateways (SWG / SASE) | FortiSASE | 0 | 221 | 0.0% | 0.0-1.7% |
 | Controls | Starlink (CGNAT) | 151 | 3691 | 4.1% | 3.4-4.7% |
-| Controls | Tor exits | 1317 | 1319 | 99.8% | 99.4-100.0% |
-| Commercial VPN servers | FastestVPN | 49 | 67 | 73.1% | 61.5-82.3% |
+| Controls | Tor exits | 1317 | 1319 | 99.8% | 99.8-99.8% |
+| Commercial VPN servers | FastestVPN | 49 | 67 | 73.1% | 73.1-73.1% |
 | Commercial VPN servers | CyberGhost | 90 | 190 | 50.9% | 41.7-59.6% |
-| Commercial VPN servers | Surfshark | 573 | 1200 | 47.8% | 44.9-50.6% |
-| Commercial VPN servers | PureVPN | 283 | 687 | 41.2% | 37.6-44.9% |
-| Commercial VPN servers | TorGuard | 154 | 419 | 36.8% | 32.3-41.5% |
-| Commercial VPN servers | ExpressVPN | 159 | 542 | 29.3% | 25.7-33.3% |
-| Commercial VPN servers | VPN Unlimited | 61 | 305 | 20.0% | 15.9-24.8% |
-| Commercial VPN servers | ProtonVPN | 274 | 1453 | 18.9% | 16.9-21.0% |
-| Commercial VPN servers | Windscribe | 207 | 1098 | 18.9% | 16.6-21.3% |
-| Commercial VPN servers | PIA | 289 | 1616 | 17.9% | 16.1-19.8% |
-| Commercial VPN servers | AirVPN | 164 | 1020 | 16.1% | 14.0-18.5% |
-| Commercial VPN servers | Privado | 24 | 164 | 14.6% | 10.0-20.9% |
-| Commercial VPN servers | Mullvad | 82 | 582 | 14.1% | 11.5-17.2% |
-| Commercial VPN servers | OVPN | 13 | 96 | 13.5% | 8.1-21.8% |
-| Commercial VPN servers | IVPN | 10 | 89 | 11.2% | 6.2-19.5% |
-| Commercial VPN servers | PrivateVPN | 16 | 150 | 10.7% | 6.7-16.6% |
+| Commercial VPN servers | Surfshark | 573 | 1200 | 47.8% | 47.8-47.8% |
+| Commercial VPN servers | PureVPN | 283 | 687 | 41.2% | 41.2-41.2% |
+| Commercial VPN servers | TorGuard | 154 | 419 | 36.8% | 36.8-36.8% |
+| Commercial VPN servers | ExpressVPN | 159 | 542 | 29.3% | 29.3-29.3% |
+| Commercial VPN servers | VPN Unlimited | 61 | 305 | 20.0% | 20.0-20.0% |
+| Commercial VPN servers | ProtonVPN | 274 | 1453 | 18.9% | 18.9-18.9% |
+| Commercial VPN servers | Windscribe | 207 | 1098 | 18.9% | 18.9-18.9% |
+| Commercial VPN servers | PIA | 289 | 1616 | 17.9% | 17.9-17.9% |
+| Commercial VPN servers | AirVPN | 164 | 1020 | 16.1% | 16.1-16.1% |
+| Commercial VPN servers | Privado | 24 | 164 | 14.6% | 14.6-14.6% |
+| Commercial VPN servers | Mullvad | 82 | 582 | 14.1% | 14.1-14.1% |
+| Commercial VPN servers | OVPN | 13 | 96 | 13.5% | 13.5-13.5% |
+| Commercial VPN servers | IVPN | 10 | 89 | 11.2% | 11.2-11.2% |
+| Commercial VPN servers | PrivateVPN | 16 | 150 | 10.7% | 10.7-10.7% |
 | Commercial VPN servers | IPVanish | 15 | 167 | 10.3% | 4.9-16.7% |
-| Commercial VPN servers | HideMyAss | 66 | 688 | 9.6% | 7.6-12.0% |
-| Commercial VPN servers | SlickVPN | 2 | 26 | 7.7% | 2.1-24.1% |
+| Commercial VPN servers | HideMyAss | 66 | 688 | 9.6% | 9.6-9.6% |
+| Commercial VPN servers | SlickVPN | 2 | 26 | 7.7% | 7.7-7.7% |
 | Commercial VPN servers | NordVPN | 91 | 776 | 7.3% | 5.3-9.4% |
-| Commercial VPN servers | VPNSecure | 3 | 59 | 5.1% | 1.7-13.9% |
-| Commercial VPN servers | VyprVPN | 1 | 86 | 1.2% | 0.2-6.3% |
+| Commercial VPN servers | VPNSecure | 3 | 59 | 5.1% | 5.1-5.1% |
+| Commercial VPN servers | VyprVPN | 1 | 86 | 1.2% | 1.2-1.2% |
 
 Commercial VPN sets: 22; median share 15.4%; range 1.2-73.1%
 

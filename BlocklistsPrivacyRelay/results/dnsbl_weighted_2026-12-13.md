@@ -1,18 +1,18 @@
 # DNSBL listed share: unweighted vs address-weighted (2026-12-13)
 
-Sample: `data/public/dnsbl_sample_2026-12-13` (one random IPv4 per /24; every address for sets < 2,000). Listed = abuse answer on any of 8 zones (SPFBL .4/.5 are policy, not counted). Weighted = each sampled /24 weighted by the set's addresses in it (per-address estimate); 95% CI = 2,000 bootstrap resamples of /24 blocks (seed 20261213). Census sets have no interval. Code: `code/dnsbl_weighted.py`.
+Sample: `data/public/dnsbl_sample_2026-12-13` (one random IPv4 per /24; every address for sets < 2,000). Listed = abuse answer on any of 8 zones (SPFBL .4/.5 are policy, not counted). Weighted = each sampled /24 weighted by the set's addresses in it (per-address estimate); Interval = 2,000 bootstrap resamples of the sampled /24 blocks (seed 20261213), a robustness interval across blocks; with no hits, the exact 95% upper bound 1 - 0.025^(1/k) for k sampled /24s. Census sets are complete enumerations: observed share, no interval. Code: `code/dnsbl_weighted.py`.
 
-| Set | IPv4 addresses | Sampled | Hits | Unweighted | Weighted (95% CI) | Weighted without s5h |
+| Set | IPv4 addresses | Sampled | Hits | Unweighted | Weighted (interval) | Weighted without s5h |
 |---|---|---|---|---|---|---|
 | relay_apple_icloud | 105,758 | 641 | 8 | 1.25% | 0.99% (0.25–1.89) | 0.00% |
 | relay_cloudflare_egress_not_apple | 559,508 | 2,242 | 30 | 1.34% | 1.36% (0.91–1.86) | 0.59% |
 | vendor_control_starlink | 944,564 | 3,691 | 151 | 4.09% | 4.08% (3.45–4.72) | 2.62% |
-| vendor_relay_chrome_ip_protection | 42,223 | 182 | 0 | 0.00% | 0.00% (0.00–0.00) | 0.00% |
-| vendor_relay_google_vpn | 28,995 | 142 | 0 | 0.00% | 0.00% (0.00–0.00) | 0.00% |
-| vendor_swg_cisco_umbrella_sig | 196,608 | 768 | 0 | 0.00% | 0.00% (0.00–0.00) | 0.00% |
-| vendor_swg_fortisase | 37,323 | 221 | 0 | 0.00% | 0.00% (0.00–0.00) | 0.00% |
-| vendor_swg_ms_global_secure_access | 73,728 | 288 | 0 | 0.00% | 0.00% (0.00–0.00) | 0.00% |
-| vendor_swg_netskope_shared | 66,304 | 259 | 0 | 0.00% | 0.00% (0.00–0.00) | 0.00% |
+| vendor_relay_chrome_ip_protection | 42,223 | 182 | 0 | 0.00% | 0.00% (0.00–2.01) | 0.00% |
+| vendor_relay_google_vpn | 28,995 | 142 | 0 | 0.00% | 0.00% (0.00–2.56) | 0.00% |
+| vendor_swg_cisco_umbrella_sig | 196,608 | 768 | 0 | 0.00% | 0.00% (0.00–0.48) | 0.00% |
+| vendor_swg_fortisase | 37,323 | 221 | 0 | 0.00% | 0.00% (0.00–1.66) | 0.00% |
+| vendor_swg_ms_global_secure_access | 73,728 | 288 | 0 | 0.00% | 0.00% (0.00–1.27) | 0.00% |
+| vendor_swg_netskope_shared | 66,304 | 259 | 0 | 0.00% | 0.00% (0.00–1.41) | 0.00% |
 | vendor_swg_zscaler | 311,040 | 1,215 | 2 | 0.16% | 0.16% (0.00–0.41) | 0.08% |
 | vendor_tor_exits_bulk | 1,319 | 1,319 | 1317 | 99.85% | 99.85% (census) | 76.35% |
 | vendor_vpn_airvpn | 1,020 | 1,020 | 164 | 16.08% | 16.08% (census) | 15.98% |

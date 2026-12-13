@@ -73,8 +73,11 @@ def main():
         unw = y.mean() if len(y) else 0.0
         est = (wt * y).sum() / wt.sum() if len(y) else 0.0
         est2 = (wt * y2).sum() / wt.sum() if len(y) else 0.0
-        if census or y.sum() == 0:
-            lo = hi = est
+        if census:
+            lo = hi = est  # complete enumeration: the observed share, no interval
+        elif y.sum() == 0:
+            # no hits among k sampled /24s: exact (Clopper-Pearson) 95% upper bound on the share of /24s
+            lo, hi = 0.0, 1 - 0.025 ** (1 / len(y))
         else:
             idx = rng.integers(0, len(y), size=(2000, len(y)))
             bs = (wt[idx] * y[idx]).sum(1) / wt[idx].sum(1)
@@ -88,9 +91,11 @@ def main():
          "Sample: `data/public/dnsbl_sample_2026-12-13` (one random IPv4 per /24; every address for sets < 2,000). "
          "Listed = abuse answer on any of 8 zones (SPFBL .4/.5 are policy, not counted). "
          "Weighted = each sampled /24 weighted by the set's addresses in it (per-address estimate); "
-         "95% CI = 2,000 bootstrap resamples of /24 blocks (seed 20261213). Census sets have no interval. "
+         "Interval = 2,000 bootstrap resamples of the sampled /24 blocks (seed 20261213), a robustness interval "
+         "across blocks; with no hits, the exact 95% upper bound 1 - 0.025^(1/k) for k sampled /24s. "
+         "Census sets are complete enumerations: observed share, no interval. "
          "Code: `code/dnsbl_weighted.py`.", "",
-         "| Set | IPv4 addresses | Sampled | Hits | Unweighted | Weighted (95% CI) | Weighted without s5h |",
+         "| Set | IPv4 addresses | Sampled | Hits | Unweighted | Weighted (interval) | Weighted without s5h |",
          "|---|---|---|---|---|---|---|"]
     for s, n, k, h, u, e, lo, hi, e2, c in rows:
         ci = "census" if c else f"{lo*100:.2f}–{hi*100:.2f}"

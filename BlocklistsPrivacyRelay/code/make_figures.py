@@ -130,7 +130,7 @@ def load_weighted(tsv):
         for r in csv.DictReader(f, delimiter="\t"):
             k, n = int(r["hits"]), int(r["sampled"])
             if r["census"] == "True":
-                lo, hi = wilson(k, n)  # census of a small set: Wilson on the full set
+                lo = hi = float(r["weighted"])  # complete enumeration: observed share, no interval
             else:
                 lo, hi = float(r["lo"]), float(r["hi"])
             out[r["set"]] = (float(r["weighted"]), lo, hi, k, n)

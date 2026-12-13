@@ -280,6 +280,23 @@ def main():
             L.append(f"| {a}–{b if b < 10 ** 9 else '∞'} | {len(ks):,} | {h / n:.2%} | "
                      f"{sum(hit[k] / tot[k] >= 0.05 for k in ks):,} | {sum(hit[k] / tot[k] >= 0.2 for k in ks):,} |")
 
+    # A5b: from addresses to sessions (illustration; assumes each session draws an exit uniformly and
+    # independently from its city pool; real selection is not uniform and exits persist across sessions)
+    keys = list(tot)
+    sz = np.array([tot[k] for k in keys], float)
+    sh = np.array([hit[k] / tot[k] for k in keys])
+    L += ["", "## A5b. From listed addresses to sessions (illustration)", "",
+          "Assumption: every session draws its exit uniformly and independently from the user's city pool. "
+          "Real selection is not uniform and an exit is kept for a while, so read this as an order of magnitude. "
+          "Pool weight: equal per pool, or by addresses (if Apple sizes pools by demand, a proxy for users).", "",
+          f"One session: {sh.mean():.2%} (pools equal), {(sh * sz).sum() / sz.sum():.2%} (address-weighted) "
+          f"= about 1 in {1 / ((sh * sz).sum() / sz.sum()):.0f}.", "",
+          "| Independent exits drawn | P(≥ 1 listed exit), pools equal | address-weighted | pools where P ≥ 50% |",
+          "|---|---|---|---|"]
+    for n in (1, 10, 30, 100, 365):
+        p = 1 - (1 - sh) ** n
+        L.append(f"| {n} | {p.mean():.1%} | {(p * sz).sum() / sz.sum():.1%} | {(p >= 0.5).mean():.1%} |")
+
     # A3-iii regression
     print("regression ...", flush=True)
     m = inpool
