@@ -1,0 +1,710 @@
+old_id	old_name	old_path	TARGET_block_subtree	TARGET_all_of	TARGET_except	AVOID_PRE_exact_ids(+TARGET_all_of)	AVOID_POST_exact_ids(+TARGET_all_of)	weak_evidence_ids	pages_claude	pages_codex
+1	Automotive	Automotive	1			1|10|11|12|13|14|15|16|17|18|19|2|20|21|22|23|24|25|26|27|28|29|3|30|31|32|33|34|35|36|37|38|39|4|40|41|5|6|7|8|9	1|10|11|12|13|14|15|16|17|18|19|2|20|21|22|23|24|25|26|27|28|29|3|30|31|32|33|34|35|36|37|38|39|4|40|41|5|6|7|8|9		39	38
+2	Auto Body Styles	Automotive > Auto Body Styles	2			10|11|12|13|14|15|2|3|4|5|6|7|8|9	10|11|12|13|14|15|2|3|4|5|6|7|8|9		17	17
+3	Commercial Trucks	Automotive > Auto Body Styles > Commercial Trucks	3			3	3		0	0
+4	Sedan	Automotive > Auto Body Styles > Sedan	4			4	4		2	2
+5	Station Wagon	Automotive > Auto Body Styles > Station Wagon	5			5	5		0	0
+6	SUV	Automotive > Auto Body Styles > SUV	6			6	6		8	4
+7	Van	Automotive > Auto Body Styles > Van	7			7	7		1	1
+8	Convertible	Automotive > Auto Body Styles > Convertible	8			8	8		0	0
+9	Coupe	Automotive > Auto Body Styles > Coupe	9			9	9		1	1
+10	Crossover	Automotive > Auto Body Styles > Crossover	10			10	10		0	3
+11	Hatchback	Automotive > Auto Body Styles > Hatchback	11			11	11		2	2
+12	Microcar	Automotive > Auto Body Styles > Microcar	12			12	12		0	0
+13	Minivan	Automotive > Auto Body Styles > Minivan	13			13	13		0	0
+14	Off-Road Vehicles	Automotive > Auto Body Styles > Off-Road Vehicles	14			14	14		2	1
+15	Pickup Trucks	Automotive > Auto Body Styles > Pickup Trucks	15			15	15		5	5
+16	Auto Type	Automotive > Auto Type	16			16|17|18|19|20|21|22|23|24	16|17|18|19|20|21|22|23|24		27	26
+17	Budget Cars	Automotive > Auto Type > Budget Cars	17			17	17		0	0
+18	Certified Pre-Owned Cars	Automotive > Auto Type > Certified Pre-Owned Cars	18			18	18		0	0
+19	Classic Cars	Automotive > Auto Type > Classic Cars	19			19	19		4	4
+20	Concept Cars	Automotive > Auto Type > Concept Cars	20			20	20		1	2
+21	Driverless Cars	Automotive > Auto Type > Driverless Cars	21			21	21		2	2
+22	Green Vehicles	Automotive > Auto Type > Green Vehicles	22			22	22		17	15
+23	Luxury Cars	Automotive > Auto Type > Luxury Cars	23			23	23		4	5
+24	Performance Cars	Automotive > Auto Type > Performance Cars	24			24	24		2	6
+25	Car Culture	Automotive > Car Culture	25			25	25		2	3
+26	Dash Cam Videos	Automotive > Dash Cam Videos	26			26	26		0	0
+27	Motorcycles	Automotive > Motorcycles	27			27	27		0	1
+28	Road-Side Assistance	Automotive > Road-Side Assistance	28			28	28		0	0
+29	Scooters	Automotive > Scooters	29			29	29		0	2
+30	Auto Buying and Selling	Automotive > Auto Buying and Selling	30			30	30		6	10
+31	Auto Insurance	Automotive > Auto Insurance	31			31	31		0	0
+32	Auto Parts	Automotive > Auto Parts	32			32	32		1	1
+33	Auto Recalls	Automotive > Auto Recalls	33			33	33		0	0
+34	Auto Repair	Automotive > Auto Repair	34			34	34		0	1
+35	Auto Safety	Automotive > Auto Safety	35			35	35		4	2
+36	Auto Shows	Automotive > Auto Shows	36			36	36		0	1
+37	Auto Technology	Automotive > Auto Technology	37			37|38|39|40	37|38|39|40		3	5
+38	Auto Infotainment Technologies	Automotive > Auto Technology > Auto Infotainment Technologies	38			38	38		1	1
+39	Auto Navigation Systems	Automotive > Auto Technology > Auto Navigation Systems	39			39	39		0	0
+40	Auto Safety Technologies	Automotive > Auto Technology > Auto Safety Technologies	40			40	40		1	1
+41	Auto Rentals	Automotive > Auto Rentals	41			41	41		0	0
+42	Books and Literature	Books and Literature	42			42|43|46|48|49	42|43|46|48|49		46	52
+43	Art and Photography Books	Books and Literature > Art and Photography Books	43			43	43		1	1
+44	Biographies	Books and Literature > Biographies		42&44					9	10
+45	Children's Literature	Books and Literature > Children's Literature		42&645					0	0
+46	Comics and Graphic Novels	Books and Literature > Comics and Graphic Novels	46			46	46		3	3
+47	Cookbooks	Books and Literature > Cookbooks		42&216					0	0
+48	Fiction	Books and Literature > Fiction	48			48	48		20	23
+49	Poetry	Books and Literature > Poetry	49			49	49		1	1
+50	Travel Books	Books and Literature > Travel Books		42&653					0	0
+51	Young Adult Literature	Books and Literature > Young Adult Literature		42&51					2	5
+52	Business and Finance	Business and Finance	52			100|101|102|103|104|105|106|107|108|109|110|111|112|113|114|115|116|117|118|119|120|121|122|52|53|54|55|56|57|58|59|60|61|62|63|64|65|66|67|68|69|70|71|72|73|74|75|76|77|78|79|80|81|82|83|84|85|86|87|88|89|90|91|92|93|94|95|96|97|98|99	100|101|102|103|104|105|106|107|108|109|110|111|112|113|114|115|116|117|118|119|120|121|122|52|53|54|55|56|57|58|59|60|61|62|63|64|65|66|67|68|69|70|71|72|73|74|75|76|77|78|79|80|81|82|83|84|85|86|87|88|89|90|91|92|93|94|95|96|97|98|99	278	203	198
+53	Business	Business and Finance > Business	53			53|54|55|56|57|58|59|60|61|62|63|64|65|66|67|68|69|70|71|72|73|74|75|76|77|78|79	53|54|55|56|57|58|59|60|61|62|63|64|65|66|67|68|69|70|71|72|73|74|75|76|77|78|79	278	27	77
+54	Business Accounting & Finance	Business and Finance > Business > Business Accounting & Finance	54			54	54		0	4
+55	Human Resources	Business and Finance > Business > Human Resources	55			55	55		12	28
+56	Large Business	Business and Finance > Business > Large Business	56			56	56		1	0
+57	Logistics	Business and Finance > Business > Logistics	57			57	57		0	1
+58	Marketing and Advertising	Business and Finance > Business > Marketing and Advertising	58			58	58		1	6
+59	Sales	Business and Finance > Business > Sales	59			59	59		0	6
+60	Small and Medium-sized Business	Business and Finance > Business > Small and Medium-sized Business	60			60	60		0	0
+61	Startups	Business and Finance > Business > Startups	61			61	61		1	4
+62	Business Administration	Business and Finance > Business > Business Administration	62			62	62		0	0
+63	Business Banking & Finance	Business and Finance > Business > Business Banking & Finance	63			63|64|65|66|67|68|69|70|71	63|64|65|66|67|68|69|70|71		2	6
+64	Angel Investment	Business and Finance > Business > Business Banking & Finance > Angel Investment	64			64	64		0	0
+65	Bankruptcy	Business and Finance > Business > Business Banking & Finance > Bankruptcy	65			65	65		2	3
+66	Business Loans	Business and Finance > Business > Business Banking & Finance > Business Loans	66			66	66		0	0
+67	Debt Factoring & Invoice Discounting	Business and Finance > Business > Business Banking & Finance > Debt Factoring & Invoice Discounting	67			67	67		0	0
+68	Mergers and Acquisitions	Business and Finance > Business > Business Banking & Finance > Mergers and Acquisitions	68			68	68		0	2
+69	Private Equity	Business and Finance > Business > Business Banking & Finance > Private Equity	69			69	69		0	0
+70	Sale & Lease Back	Business and Finance > Business > Business Banking & Finance > Sale & Lease Back	70			70	70		0	0
+71	Venture Capital	Business and Finance > Business > Business Banking & Finance > Venture Capital	71			71	71		0	0
+72	Business I.T.	Business and Finance > Business > Business I.T.	72			72	72		0	1
+73	Business Operations	Business and Finance > Business > Business Operations	73			73	73		0	2
+74	Consumer Issues	Business and Finance > Business > Consumer Issues	74			74|75	74|75		6	10
+75	Recalls	Business and Finance > Business > Consumer Issues > Recalls	75			75	75		0	1
+76	Executive Leadership & Management	Business and Finance > Business > Executive Leadership & Management	76			76	76		4	9
+77	Government Business	Business and Finance > Business > Government Business	77			77	77		0	2
+78	Green Solutions	Business and Finance > Business > Green Solutions	78			78	78	278	1	4
+79	Business Utilities	Business and Finance > Business > Business Utilities	79			79	79		0	0
+80	Economy	Business and Finance > Economy	80			80|81|82|83|84|85|86|87|88|89	80|81|82|83|84|85|86|87|88|89	114	41	34
+81	Commodities	Business and Finance > Economy > Commodities	81			81	81		0	0
+82	Currencies	Business and Finance > Economy > Currencies	82			82	82		0	0
+83	Financial Crisis	Business and Finance > Economy > Financial Crisis	83			83	83		0	0
+84	Financial Reform	Business and Finance > Economy > Financial Reform	84			84	84		0	0
+85	Financial Regulation	Business and Finance > Economy > Financial Regulation	85			85	85		2	3
+86	Gasoline Prices	Business and Finance > Economy > Gasoline Prices	86			86	86		0	0
+87	Housing Market	Business and Finance > Economy > Housing Market	87			87	87		7	5
+88	Interest Rates	Business and Finance > Economy > Interest Rates	88			88	88		7	5
+89	Job Market	Business and Finance > Economy > Job Market	89			89	89		15	15
+90	Industries	Business and Finance > Industries	90			100|101|102|103|104|105|106|107|108|109|110|111|112|113|114|115|116|117|118|119|120|121|122|90|91|92|93|94|95|96|97|98|99	100|101|102|103|104|105|106|107|108|109|110|111|112|113|114|115|116|117|118|119|120|121|122|90|91|92|93|94|95|96|97|98|99		152	125
+91	Advertising Industry	Business and Finance > Industries > Advertising Industry	91			91	91		1	0
+92	Education industry	Business and Finance > Industries > Education industry	92			92	92		0	5
+93	Entertainment Industry	Business and Finance > Industries > Entertainment Industry	93			93	93		13	12
+94	Environmental Services Industry	Business and Finance > Industries > Environmental Services Industry	94			94	94		0	0
+95	Financial Industry	Business and Finance > Industries > Financial Industry	95			95	95		3	2
+96	Food Industry	Business and Finance > Industries > Food Industry	96			96	96		4	2
+97	Healthcare Industry	Business and Finance > Industries > Healthcare Industry	97			97	97		14	7
+98	Hospitality Industry	Business and Finance > Industries > Hospitality Industry	98			98	98		3	4
+99	Information Services Industry	Business and Finance > Industries > Information Services Industry	99			99	99		0	0
+100	Legal Services Industry	Business and Finance > Industries > Legal Services Industry	100			100	100		12	13
+101	Logistics and Transportation Industry	Business and Finance > Industries > Logistics and Transportation Industry	101			101	101		3	3
+102	Agriculture	Business and Finance > Industries > Agriculture	102			102	102		3	1
+103	Management Consulting Industry	Business and Finance > Industries > Management Consulting Industry	103			103	103		0	0
+104	Manufacturing Industry	Business and Finance > Industries > Manufacturing Industry	104			104	104		4	5
+105	Mechanical and Industrial Engineering Industry	Business and Finance > Industries > Mechanical and Industrial Engineering Industry	105			105	105		0	0
+106	Media Industry	Business and Finance > Industries > Media Industry	106			106	106		8	11
+107	Metals Industry	Business and Finance > Industries > Metals Industry	107			107	107		0	0
+108	Non-Profit Organizations	Business and Finance > Industries > Non-Profit Organizations	108			108	108		7	8
+109	Pharmaceutical Industry	Business and Finance > Industries > Pharmaceutical Industry	109			109	109		2	3
+110	Power and Energy Industry	Business and Finance > Industries > Power and Energy Industry	110			110	110		5	5
+111	Publishing Industry	Business and Finance > Industries > Publishing Industry	111			111	111		4	1
+112	Real Estate Industry	Business and Finance > Industries > Real Estate Industry	112			112	112		0	5
+113	Apparel Industry	Business and Finance > Industries > Apparel Industry	113			113	113		2	3
+114	Retail Industry	Business and Finance > Industries > Retail Industry	114			114	114		13	11
+115	Technology Industry	Business and Finance > Industries > Technology Industry	115			115	115		15	13
+116	Telecommunications Industry	Business and Finance > Industries > Telecommunications Industry	116			116	116		2	0
+117	Automotive Industry	Business and Finance > Industries > Automotive Industry	117			117	117		5	3
+118	Aviation Industry	Business and Finance > Industries > Aviation Industry	118			118	118		8	5
+119	Biotech and Biomedical Industry	Business and Finance > Industries > Biotech and Biomedical Industry	119			119	119		1	2
+120	Civil Engineering Industry	Business and Finance > Industries > Civil Engineering Industry	120			120	120		0	1
+121	Construction Industry	Business and Finance > Industries > Construction Industry	121			121	121		0	1
+122	Defense Industry	Business and Finance > Industries > Defense Industry	122			122	122		24	6
+123	Careers	Careers	123			123|124|125|126|127|128|129|130|131	123|124|125|126|127|128|129|130|131		19	22
+124	Apprenticeships	Careers > Apprenticeships	124			124	124		1	0
+125	Career Advice	Careers > Career Advice	125			125	125		8	4
+126	Career Planning	Careers > Career Planning	126			126	126		0	2
+127	Job Search	Careers > Job Search	127			127|128|129	127|128|129		2	3
+128	Job Fairs	Careers > Job Search > Job Fairs	128			128	128		0	0
+129	Resume Writing and Advice	Careers > Job Search > Resume Writing and Advice	129			129	129		0	0
+130	Remote Working	Careers > Remote Working	130			130	130		2	3
+131	Vocational Training	Careers > Vocational Training	131			131	131		6	11
+132	Education	Education	132			132|133|134|135|136|137|138|139|140|141|142|143|144|145|146|147|148|149	132|133|134|135|136|137|138|139|140|141|142|143|144|145|146|147|148|149		28	35
+133	Adult Education	Education > Adult Education	133			133	133		0	0
+134	Private School	Education > Private School	134			134	134		0	0
+135	Secondary Education	Education > Secondary Education	135			135	135		7	3
+136	Special Education	Education > Special Education	136			136	136		1	3
+137	College Education	Education > College Education	137			137|138|139|140|141	137|138|139|140|141		15	15
+138	College Planning	Education > College Education > College Planning	138			138	138		1	2
+139	Postgraduate Education	Education > College Education > Postgraduate Education	139			139|140	139|140		1	2
+140	Professional School	Education > College Education > Postgraduate Education > Professional School	140			140	140		1	1
+141	Undergraduate Education	Education > College Education > Undergraduate Education	141			141	141		0	3
+142	Early Childhood Education	Education > Early Childhood Education	142			142	142		0	0
+143	Educational Assessment	Education > Educational Assessment	143			143|144	143|144		2	3
+144	Standardized Testing	Education > Educational Assessment > Standardized Testing	144			144	144		1	3
+145	Homeschooling	Education > Homeschooling	145			145	145		0	0
+146	Homework and Study	Education > Homework and Study	146			146	146		0	1
+147	Language Learning	Education > Language Learning	147			147	147		0	0
+148	Online Education	Education > Online Education	148			148	148		2	5
+149	Primary Education	Education > Primary Education	149			149	149		3	3
+150	Events and Attractions	Events and Attractions	150|157|161|163|8VZQHL|524			150|151|153|154|155|157|158|159|160|161|162|163|164|165|166|167|168|169|170|171|172|173|177|178|179|180|181|185|201|202|203|204|205|206|207|208|209|338|339|340|341|342|343|344|345|346|347|348|349|350|351|352|353|354|355|356|357|358|359|360|361|362|363|364|365|366|367|368|369|377|378|524|8VZQHL	150|151|153|154|155|157|158|159|160|161|162|163|164|165|166|167|168|169|170|171|172|173|177|178|179|180|181|185|201|202|203|204|205|206|207|208|209|338|339|340|341|342|343|344|345|346|347|348|349|350|351|352|353|354|355|356|357|358|359|360|361|362|363|364|365|366|367|368|369|377|378|524|8VZQHL		95	132
+151	Amusement and Theme Parks	Events and Attractions > Amusement and Theme Parks	151			151	151		0	0
+152	Fashion Events	Events and Attractions > Fashion Events		8VZQHL&552					0	0
+153	Historic Site and Landmark Tours	Events and Attractions > Historic Site and Landmark Tours	153			153	153		0	1
+154	Malls & Shopping Centers	Events and Attractions > Malls & Shopping Centers	154			154	154		0	0
+155	Museums & Galleries	Events and Attractions > Museums & Galleries	155			155	155		11	12
+156	Musicals	Events and Attractions > Musicals		156&177|156&8VZQHL					1	1
+157	National & Civic Holidays	Events and Attractions > National & Civic Holidays	157			157	157		25	40
+158	Nightclubs	Events and Attractions > Nightclubs	158			158	158		1	0
+159	Outdoor Activities	Events and Attractions > Outdoor Activities	159			159	159		1	2
+160	Parks & Nature	Events and Attractions > Parks & Nature	160			160	160		3	6
+161	Party Supplies and Decorations	Events and Attractions > Party Supplies and Decorations	161			161	161		0	2
+162	Awards Shows	Events and Attractions > Awards Shows	162			162	162		4	6
+163	Personal Celebrations & Life Events	Events and Attractions > Personal Celebrations & Life Events	163			163|164|165|166|167|168|169|170|171|172|173	163|164|165|166|167|168|169|170|171|172|173		5	3
+164	Anniversary	Events and Attractions > Personal Celebrations & Life Events > Anniversary	164			164	164		0	0
+165	Wedding	Events and Attractions > Personal Celebrations & Life Events > Wedding	165			165	165		3	2
+166	Baby Shower	Events and Attractions > Personal Celebrations & Life Events > Baby Shower	166			166	166		0	0
+167	Bachelor Party	Events and Attractions > Personal Celebrations & Life Events > Bachelor Party	167			167	167		0	0
+168	Bachelorette Party	Events and Attractions > Personal Celebrations & Life Events > Bachelorette Party	168			168	168		0	0
+169	Birth	Events and Attractions > Personal Celebrations & Life Events > Birth	169			169	169		1	1
+170	Birthday	Events and Attractions > Personal Celebrations & Life Events > Birthday	170			170	170		0	0
+171	Funeral	Events and Attractions > Personal Celebrations & Life Events > Funeral	171			171	171		1	0
+172	Graduation	Events and Attractions > Personal Celebrations & Life Events > Graduation	172			172	172		0	0
+173	Prom	Events and Attractions > Personal Celebrations & Life Events > Prom	173			173	173		0	0
+174	Political Event	Events and Attractions > Political Event		8VZQHL&386					0	0
+175	Religious Events	Events and Attractions > Religious Events		8VZQHL&453					0	0
+176	Sporting Events	Events and Attractions > Sporting Events		8VZQHL&483					0	0
+177	Theater Venues and Events	Events and Attractions > Theater Venues and Events	177			177	177		0	1
+178	Zoos & Aquariums	Events and Attractions > Zoos & Aquariums	178			178	178		1	1
+179	Bars & Restaurants	Events and Attractions > Bars & Restaurants	179			179	179		5	1
+180	Business Expos & Conferences	Events and Attractions > Business Expos & Conferences	180			180	180		1	1
+181	Casinos & Gambling	Events and Attractions > Casinos & Gambling	181|524			181|524	181|524		21	31
+182	Cinemas and Events	Events and Attractions > Cinemas and Events		8VZQHL&324					3	5
+183	Comedy Events	Events and Attractions > Comedy Events		8VZQHL&646					0	0
+184	Concerts & Music Events	Events and Attractions > Concerts & Music Events		8VZQHL&338		338|339|340|341|342|343|344|345|346|347|348|349|350|351|352|353|354|355|356|357|358|359|360|361|362|363|364|365|366|367|368|369|377|378	338|339|340|341|342|343|344|345|346|347|348|349|350|351|352|353|354|355|356|357|358|359|360|361|362|363|364|365|366|367|368|369|377|378	349|363	10	10
+185	Fan Conventions	Events and Attractions > Fan Conventions	185			185	185		0	0
+186	Family and Relationships	Family and Relationships	186			186|187|188|189|190|191|192|193|194|195|196|197|198|199|200	186|187|188|189|190|191|192|193|194|195|196|197|198|199|200		63	53
+187	Bereavement	Family and Relationships > Bereavement	187			187	187		3	5
+188	Dating	Family and Relationships > Dating	188			188	188		6	3
+189	Divorce	Family and Relationships > Divorce	189			189	189		0	0
+190	Eldercare	Family and Relationships > Eldercare	190			190	190		3	0
+191	Marriage and Civil Unions	Family and Relationships > Marriage and Civil Unions	191			191	191		3	2
+192	Parenting	Family and Relationships > Parenting	192			192|193|194|195|196|197|198|199	192|193|194|195|196|197|198|199		40	32
+193	Adoption and Fostering	Family and Relationships > Parenting > Adoption and Fostering	193			193	193		1	0
+194	Daycare and Pre-School	Family and Relationships > Parenting > Daycare and Pre-School	194			194	194		0	0
+195	Internet Safety	Family and Relationships > Parenting > Internet Safety	195			195	195		11	6
+196	Parenting Babies and Toddlers	Family and Relationships > Parenting > Parenting Babies and Toddlers	196			196	196		5	10
+197	Parenting Children Aged 4-11	Family and Relationships > Parenting > Parenting Children Aged 4-11	197			197	197		5	2
+198	Parenting Teens	Family and Relationships > Parenting > Parenting Teens	198			198	198		8	5
+199	Special Needs Kids	Family and Relationships > Parenting > Special Needs Kids	199			199	199		0	0
+200	Single Life	Family and Relationships > Single Life	200			200	200		5	2
+201	Fine Art	Fine Art	201			201|202|203|204|205|206|207|208|209	201|202|203|204|205|206|207|208|209		18	13
+202	Costume	Fine Art > Costume	202			202	202		2	0
+203	Dance	Fine Art > Dance	203			203	203		1	0
+204	Design	Fine Art > Design	204			204	204		1	0
+205	Digital Arts	Fine Art > Digital Arts	205			205	205		0	0
+206	Fine Art Photography	Fine Art > Fine Art Photography	206			206	206		2	2
+207	Modern Art	Fine Art > Modern Art	207			207	207		9	0
+208	Opera	Fine Art > Opera	208			208	208		0	0
+209	Theater	Fine Art > Theater	209			209	209		3	0
+210	Food & Drink	Food & Drink	210			210|211|212|213|214|215|216|217|218|219|220|221|222	210|211|212|213|214|215|216|217|218|219|220|221|222		69	52
+211	Alcoholic Beverages	Food & Drink > Alcoholic Beverages	211			211	211		17	3
+212	Vegan Diets	Food & Drink > Vegan Diets	212			212	212		4	4
+213	Vegetarian Diets	Food & Drink > Vegetarian Diets	213			213	213		1	1
+214	World Cuisines	Food & Drink > World Cuisines	214			214	214		9	12
+215	Barbecues and Grilling	Food & Drink > Barbecues and Grilling	215			215	215		0	1
+216	Cooking	Food & Drink > Cooking	216			216	216		31	25
+217	Desserts and Baking	Food & Drink > Desserts and Baking	217			217	217		7	7
+218	Dining Out	Food & Drink > Dining Out	218			218	218		13	11
+219	Food Allergies	Food & Drink > Food Allergies	219			219	219		0	0
+220	Food Movements	Food & Drink > Food Movements	220			220	220		0	0
+221	Healthy Cooking and Eating	Food & Drink > Healthy Cooking and Eating	221			221	221		3	2
+222	Non-Alcoholic Beverages	Food & Drink > Non-Alcoholic Beverages	222			222	222		3	2
+223	Healthy Living	Healthy Living	223			223|224|225|226|227|228|229|230|231|232|233|234|235|236|237|238	223|224|225|226|227|228|229|230|231|232|233|234|235|236|237|238		68	48
+224	Children's Health	Healthy Living > Children's Health	224			224	224		4	3
+225	Fitness and Exercise	Healthy Living > Fitness and Exercise	225			225|226|227	225|226|227		22	24
+226	Participant Sports	Healthy Living > Fitness and Exercise > Participant Sports	226			226	226		0	2
+227	Running and Jogging	Healthy Living > Fitness and Exercise > Running and Jogging	227			227	227		18	20
+228	Men's Health	Healthy Living > Men's Health	228			228	228		2	1
+229	Nutrition	Healthy Living > Nutrition	229			229	229		4	3
+230	Senior Health	Healthy Living > Senior Health	230			230	230		3	4
+231	Weight Loss	Healthy Living > Weight Loss	231			231	231		7	5
+232	Wellness	Healthy Living > Wellness	232			232|233|234|235|236|237	232|233|234|235|236|237		24	8
+233	Alternative Medicine	Healthy Living > Wellness > Alternative Medicine	233			233|234|235	233|234|235		3	4
+234	Herbs and Supplements	Healthy Living > Wellness > Alternative Medicine > Herbs and Supplements	234			234	234		3	4
+235	Holistic Health	Healthy Living > Wellness > Alternative Medicine > Holistic Health	235			235	235		0	0
+236	Physical Therapy	Healthy Living > Wellness > Physical Therapy	236			236	236		0	0
+237	Smoking Cessation	Healthy Living > Wellness > Smoking Cessation	237			237	237		12	0
+238	Women's Health	Healthy Living > Women's Health	238			238	238		9	2
+239	Hobbies & Interests	Hobbies & Interests	239			239|240|241|242|243|244|245|246|247|248|249|250|251|252|253|254|255|256|257|258|259|260|261|262|263|264|265|266|267|268|269|270|271|272|273	239|240|241|242|243|244|245|246|247|248|249|250|251|252|253|254|255|256|257|258|259|260|261|262|263|264|265|266|267|268|269|270|271|272|273	335	34	40
+240	Antiquing and Antiques	Hobbies & Interests > Antiquing and Antiques	240			240	240	EZWB7V	2	4
+241	Magic and Illusion	Hobbies & Interests > Magic and Illusion	241			241	241		0	0
+242	Model Toys	Hobbies & Interests > Model Toys	242			242	242		2	3
+243	Musical Instruments	Hobbies & Interests > Musical Instruments	243			243	243		1	0
+244	Paranormal Phenomena	Hobbies & Interests > Paranormal Phenomena	244			244	244		1	1
+245	Radio Control	Hobbies & Interests > Radio Control	245			245	245		0	0
+246	Sci-fi and Fantasy	Hobbies & Interests > Sci-fi and Fantasy	246			246	246	335	8	0
+247	Workshops and Classes	Hobbies & Interests > Workshops and Classes	247			247	247		0	0
+248	Arts and Crafts	Hobbies & Interests > Arts and Crafts	248			248|249|250|251|252|253|254|255|256|257	248|249|250|251|252|253|254|255|256|257		15	26
+249	Beadwork	Hobbies & Interests > Arts and Crafts > Beadwork	249			249	249		0	0
+250	Candle and Soap Making	Hobbies & Interests > Arts and Crafts > Candle and Soap Making	250			250	250		0	0
+251	Drawing and Sketching	Hobbies & Interests > Arts and Crafts > Drawing and Sketching	251			251	251		0	0
+252	Jewelry Making	Hobbies & Interests > Arts and Crafts > Jewelry Making	252			252	252		0	0
+253	Needlework	Hobbies & Interests > Arts and Crafts > Needlework	253			253	253		0	0
+254	Painting	Hobbies & Interests > Arts and Crafts > Painting	254			254	254		1	1
+255	Photography	Hobbies & Interests > Arts and Crafts > Photography	255			255	255		10	22
+256	Scrapbooking	Hobbies & Interests > Arts and Crafts > Scrapbooking	256			256	256		0	0
+257	Woodworking	Hobbies & Interests > Arts and Crafts > Woodworking	257			257	257		0	0
+258	Beekeeping	Hobbies & Interests > Beekeeping	258			258	258		0	0
+259	Birdwatching	Hobbies & Interests > Birdwatching	259			259	259		1	1
+260	Cigars	Hobbies & Interests > Cigars	260			260	260		0	0
+261	Collecting	Hobbies & Interests > Collecting	261			261|262|263	261|262|263		3	3
+262	Comic Books	Hobbies & Interests > Collecting > Comic Books	262			262	262		0	0
+263	Stamps and Coins	Hobbies & Interests > Collecting > Stamps and Coins	263			263	263		0	0
+264	Content Production	Hobbies & Interests > Content Production	264			264|265|266|267|268	264|265|266|267|268		3	0
+265	Audio Production	Hobbies & Interests > Content Production > Audio Production	265			265	265		0	0
+266	Freelance Writing	Hobbies & Interests > Content Production > Freelance Writing	266			266	266		0	0
+267	Screenwriting	Hobbies & Interests > Content Production > Screenwriting	267			267	267		0	0
+268	Video Production	Hobbies & Interests > Content Production > Video Production	268			268	268		2	0
+269	Games and Puzzles	Hobbies & Interests > Games and Puzzles	269			269|270|271|272	269|270|271|272		1	0
+270	Board Games and Puzzles	Hobbies & Interests > Games and Puzzles > Board Games and Puzzles	270			270	270		1	0
+271	Card Games	Hobbies & Interests > Games and Puzzles > Card Games	271			271	271		0	0
+272	Roleplaying Games	Hobbies & Interests > Games and Puzzles > Roleplaying Games	272			272	272		0	0
+273	Genealogy and Ancestry	Hobbies & Interests > Genealogy and Ancestry	273			273	273		0	0
+274	Home & Garden	Home & Garden	274			274|275|276|277|278|279|280|281|282|283|284|285	274|275|276|277|278|279|280|281|282|283|284|285		24	33
+275	Gardening	Home & Garden > Gardening	275			275	275		11	13
+276	Remodeling & Construction	Home & Garden > Remodeling & Construction	276			276	276		0	0
+277	Smart Home	Home & Garden > Smart Home	277			277	277		0	0
+278	Home Appliances	Home & Garden > Home Appliances	278			278	278		4	5
+279	Home Entertaining	Home & Garden > Home Entertaining	279			279	279		3	4
+280	Home Improvement	Home & Garden > Home Improvement	280			280	280		1	3
+281	Home Security	Home & Garden > Home Security	281			281	281		0	0
+282	Indoor Environmental Quality	Home & Garden > Indoor Environmental Quality	282			282	282		0	0
+283	Interior Decorating	Home & Garden > Interior Decorating	283			283	283		3	6
+284	Landscaping	Home & Garden > Landscaping	284			284	284		2	5
+285	Outdoor Decorating	Home & Garden > Outdoor Decorating	285			285	285		0	0
+286	Medical Health	Medical Health	286			286|287|288|289|290|291|292|293|294|295|296|297|298|299|300|301|302|303|304|305|306|307|308|309|310|311|312|313|314|315|316|317|318|319|320|321|322|323	286|287|288|289|290|291|292|293|294|295|296|297|298|299|300|301|302|303|304|305|306|307|308|309|310|311|312|313|314|315|316|317|318|319|320|321|322|323		135	69
+287	Diseases and Conditions	Medical Health > Diseases and Conditions	287			287|288|289|290|291|292|293|294|295|296|297|298|299|300|301|302|303|304|305|306|307|308|309|310|311|312|313|314|315|316|317|318	287|288|289|290|291|292|293|294|295|296|297|298|299|300|301|302|303|304|305|306|307|308|309|310|311|312|313|314|315|316|317|318		119	59
+288	Allergies	Medical Health > Diseases and Conditions > Allergies	288			288	288		1	1
+289	Ear, Nose and Throat Conditions	Medical Health > Diseases and Conditions > Ear, Nose and Throat Conditions	289			289	289		0	0
+290	Endocrine and Metabolic Diseases	Medical Health > Diseases and Conditions > Endocrine and Metabolic Diseases	290			290|291|292|293	290|291|292|293		2	2
+291	Hormonal Disorders	Medical Health > Diseases and Conditions > Endocrine and Metabolic Diseases > Hormonal Disorders	291			291	291		0	0
+292	Menopause	Medical Health > Diseases and Conditions > Endocrine and Metabolic Diseases > Menopause	292			292	292		2	2
+293	Thyroid Disorders	Medical Health > Diseases and Conditions > Endocrine and Metabolic Diseases > Thyroid Disorders	293			293	293		0	0
+294	Eye and Vision Conditions	Medical Health > Diseases and Conditions > Eye and Vision Conditions	294			294	294		0	0
+295	Foot Health	Medical Health > Diseases and Conditions > Foot Health	295			295	295		0	0
+296	Heart and Cardiovascular Diseases	Medical Health > Diseases and Conditions > Heart and Cardiovascular Diseases	296			296	296		2	4
+297	Infectious Diseases	Medical Health > Diseases and Conditions > Infectious Diseases	297			297	297		14	3
+298	Injuries	Medical Health > Diseases and Conditions > Injuries	298			298|299	298|299		1	3
+299	First Aid	Medical Health > Diseases and Conditions > Injuries > First Aid	299			299	299		0	0
+300	Lung and Respiratory Health	Medical Health > Diseases and Conditions > Lung and Respiratory Health	300			300	300		3	0
+301	Mental Health	Medical Health > Diseases and Conditions > Mental Health	301			301	301	232	21	15
+302	Reproductive Health	Medical Health > Diseases and Conditions > Reproductive Health	302			302|303|304|305	302|303|304|305		23	5
+303	Birth Control	Medical Health > Diseases and Conditions > Reproductive Health > Birth Control	303			303	303		3	1
+304	Infertility	Medical Health > Diseases and Conditions > Reproductive Health > Infertility	304			304	304		2	2
+305	Pregnancy	Medical Health > Diseases and Conditions > Reproductive Health > Pregnancy	305			305	305		2	2
+306	Blood Disorders	Medical Health > Diseases and Conditions > Blood Disorders	306			306	306		0	0
+307	Sexual Health	Medical Health > Diseases and Conditions > Sexual Health	307			307|308	307|308		19	7
+308	Sexual Conditions	Medical Health > Diseases and Conditions > Sexual Health > Sexual Conditions	308			308	308		1	0
+309	Skin and Dermatology	Medical Health > Diseases and Conditions > Skin and Dermatology	309			309	309		1	1
+310	Sleep Disorders	Medical Health > Diseases and Conditions > Sleep Disorders	310			310	310		1	1
+311	Substance Abuse	Medical Health > Diseases and Conditions > Substance Abuse	311			311	311		17	0
+312	Bone and Joint Conditions	Medical Health > Diseases and Conditions > Bone and Joint Conditions	312			312	312		2	3
+313	Brain and Nervous System Disorders	Medical Health > Diseases and Conditions > Brain and Nervous System Disorders	313			313	313		11	9
+314	Cancer	Medical Health > Diseases and Conditions > Cancer	314			314	314		6	6
+315	Cold and Flu	Medical Health > Diseases and Conditions > Cold and Flu	315			315	315		3	2
+316	Dental Health	Medical Health > Diseases and Conditions > Dental Health	316			316	316		3	3
+317	Diabetes	Medical Health > Diseases and Conditions > Diabetes	317			317	317		1	1
+318	Digestive Disorders	Medical Health > Diseases and Conditions > Digestive Disorders	318			318	318		1	0
+319	Medical Tests	Medical Health > Medical Tests	319			319	319		3	5
+320	Pharmaceutical Drugs	Medical Health > Pharmaceutical Drugs	320			320	320		14	11
+321	Surgery	Medical Health > Surgery	321			321	321		5	2
+322	Vaccines	Medical Health > Vaccines	322			322	322		6	5
+323	Cosmetic Medical Services	Medical Health > Cosmetic Medical Services	323			323	323		3	2
+324	Movies	Movies	20L2OV|324			20L2OV|324	20L2OV|324		59	52
+325	Action and Adventure Movies	Movies > Action and Adventure Movies		20L2OV&325|324&325					6	0
+326	Romance Movies	Movies > Romance Movies		20L2OV&326|324&326					0	0
+327	Science Fiction Movies	Movies > Science Fiction Movies		20L2OV&652|324&652					9	11
+328	Special Interest Movies	Movies > Indie and Arthouse Movies		20L2OV&643|324&643					0	0
+329	Animation Movies	Movies > Animation Movies		20L2OV&641|324&641					3	4
+330	Comedy Movies	Movies > Comedy Movies		20L2OV&646|324&646					0	0
+331	Crime and Mystery Movies	Movies > Crime and Mystery Movies		20L2OV&331|324&331|20L2OV&KHPC5A|324&KHPC5A					0	0
+332	Documentary Movies	Movies > Documentary Movies		20L2OV&332|324&332					5	6
+333	Drama Movies	Movies > Drama Movies		20L2OV&647|324&647					10	6
+334	Family and Children Movies	Movies > Family and Children Movies		20L2OV&645|324&645					0	0
+335	Fantasy Movies	Movies > Fantasy Movies		20L2OV&335|324&335					4	5
+336	Horror Movies	Movies > Horror Movies		20L2OV&336|324&336					4	5
+337	World Movies	Movies > World Movies				20L2OV|324	20L2OV|324	162|647	8	3
+338	Music and Audio	Music and Audio	338|370|371|376	7OCXIZ&1013|7OCXIZ&1020|7OCXIZ&1020&52		338|339|340|341|342|343|344|345|346|347|348|349|350|351|352|353|354|355|356|357|358|359|360|361|362|363|364|365|366|367|368|369|370|371|376|377|378	338|339|340|341|342|343|344|345|346|347|348|349|350|351|352|353|354|355|356|357|358|359|360|361|362|363|364|365|366|367|368|369|370|371|376|377|378		60	53
+339	Adult Contemporary Music	Music and Audio > Adult Contemporary Music	339			339|340|341	339|340|341		0	0
+340	Soft AC Music	Music and Audio > Adult Contemporary Music > Soft AC Music	340			340	340		0	0
+341	Urban AC Music	Music and Audio > Adult Contemporary Music > Urban AC Music	341			341	341		0	0
+342	Adult Album Alternative	Music and Audio > Adult Album Alternative	342			342	342		0	0
+343	Alternative Music	Music and Audio > Alternative Music	343			338|339|340|341|342|343|344|345|346|347|348|349|350|351|352|353|354|355|356|357|358|359|360|361|362|363|364|365|366|367|368|369|377|378	343	365	8	7
+344	Children's Music	Music and Audio > Children's Music	344			344	344		0	0
+345	Classic Hits	Music and Audio > Classic Hits	345			345	345		0	0
+346	Classical Music	Music and Audio > Classical Music	346			346	346		0	0
+347	College Radio	Music and Audio > College Radio	347			347	347		0	0
+348	Comedy (Music and Audio)	Music and Audio > Comedy (Music and Audio)	348			348	348		0	0
+349	Contemporary Hits/Pop/Top 40	Music and Audio > Contemporary Hits/Pop/Top 40	349			349	349		13	6
+350	Country Music	Music and Audio > Country Music	350			350	350		1	1
+351	Dance and Electronic Music	Music and Audio > Dance and Electronic Music	351			351	351		10	9
+352	World/International Music	Music and Audio > World/International Music	352			352	352		2	1
+353	Songwriters/Folk	Music and Audio > Songwriters/Folk	353			353	353		3	2
+354	Gospel Music	Music and Audio > Gospel Music	354			354	354		0	0
+355	Hip Hop Music	Music and Audio > Hip Hop Music	355			355	355		8	6
+356	Inspirational/New Age Music	Music and Audio > Inspirational/New Age Music	356			356	356		0	0
+357	Jazz	Music and Audio > Jazz	357			357	357		0	0
+358	Oldies/Adult Standards	Music and Audio > Oldies/Adult Standards	358			358	358		0	0
+359	Reggae	Music and Audio > Reggae	359			359	359		0	0
+360	Blues	Music and Audio > Blues	360			360	360		0	0
+361	Religious (Music and Audio)	Music and Audio > Religious (Music and Audio)	361			361	361		1	1
+362	R&B/Soul/Funk	Music and Audio > R&B/Soul/Funk	362			362	362		4	4
+363	Rock Music	Music and Audio > Rock Music	363			363|364|365|366|367|368	363|364|365|366|367|368	343	11	11
+364	Album-oriented Rock	Music and Audio > Rock Music > Album-oriented Rock	364			364	364		0	0
+365	Alternative Rock	Music and Audio > Rock Music > Alternative Rock	365			365	365		3	2
+366	Classic Rock	Music and Audio > Rock Music > Classic Rock	366			366	366		0	3
+367	Hard Rock	Music and Audio > Rock Music > Hard Rock	367			367	367		0	0
+368	Soft Rock	Music and Audio > Rock Music > Soft Rock	368			368	368		0	0
+369	Soundtracks, TV and Showtunes	Music and Audio > Soundtracks, TV and Showtunes	369			369	369		0	7
+370	Sports Radio	Music and Audio > Sports Radio	370			370	370		0	0
+371	Talk Radio	Music and Audio > Talk Radio	371|376	7OCXIZ&1013|7OCXIZ&1020|7OCXIZ&1020&52		371|376	371|376		0	0
+372	Business News Radio	Music and Audio > Talk Radio > Business News Radio		7OCXIZ&1020&52					0	0
+373	Educational Radio	Music and Audio > Talk Radio > Educational Radio		7OCXIZ&1013					0	0
+374	News Radio	Music and Audio > Talk Radio > News Radio		7OCXIZ&1020					0	0
+375	News/Talk Radio	Music and Audio > Talk Radio > News/Talk Radio		371&1020|7OCXIZ&1020					0	0
+376	Public Radio	Music and Audio > Talk Radio > Public Radio	376			376	376		0	0
+377	Urban Contemporary Music	Music and Audio > Urban Contemporary Music	377			377	377		0	0
+378	Variety (Music and Audio)	Music and Audio > Variety (Music and Audio)	378			378	378		0	1
+379	News and Politics	News and Politics	380|383|386|389|390			1020|380|381|383|386|387|388|389|390|8YPBBL|BEZLLC	380|381|383|386|387|388|389|390|618|8YPBBL|I4GWl6|XtODT3		459	159
+380	Crime	News and Politics > Crime	380			380	380		122	32
+381	Disasters	News and Politics > Disasters	381			381	381		25	3
+382	International News	News and Politics > International News				380|381|383|386|387|388|389|390|8YPBBL	387|389	80|8FD8nI	141	4
+383	Law	News and Politics > Law	383			383	383		90	42
+384	Local News	News and Politics > Local News				380|381|383|389|390		122	34	0
+385	National News	News and Politics > National News				380|381|383|389|390		311|394	41	0
+386	Politics	News and Politics > Politics	386|389			386|387|388|389|8YPBBL	386|387|388|389|8YPBBL		258	96
+387	Elections	News and Politics > Politics > Elections	387			387	387		31	9
+388	Political Issues	News and Politics > Politics > Political Issues		388&Z7rJBM|388&89|388&HxqYV1		388	388		96	61
+389	War and Conflicts	News and Politics > Politics > War and Conflicts	389			389	389		78	21
+390	Weather	News and Politics > Weather	390			390	390		20	6
+391	Personal Finance	Personal Finance	391			391|392|393|394|395|396|397|398|399|400|401|402|403|404|405|406|407|408|409|410|411|412|413|414|415|416|417|418|419|420|421	391|392|393|394|395|396|397|398|399|400|401|402|403|404|405|406|407|408|409|410|411|412|413|414|415|416|417|418|419|420|421		49	45
+392	Consumer Banking	Personal Finance > Consumer Banking	392			392	392		2	1
+393	Financial Assistance	Personal Finance > Financial Assistance	393			393|394|395	393|394|395		9	8
+394	Government Support and Welfare	Personal Finance > Financial Assistance > Government Support and Welfare	394			394	394		8	7
+395	Student Financial Aid	Personal Finance > Financial Assistance > Student Financial Aid	395			395	395		1	1
+396	Financial Planning	Personal Finance > Financial Planning	396			396	396		5	6
+397	Frugal Living	Personal Finance > Frugal Living	397			397	397		3	2
+398	Insurance	Personal Finance > Insurance	398			398|399|400|401|402|403|404	398|399|400|401|402|403|404		5	6
+399	Health Insurance	Personal Finance > Insurance > Health Insurance	399			399	399		1	3
+400	Home Insurance	Personal Finance > Insurance > Home Insurance	400			400	400		1	0
+401	Life Insurance	Personal Finance > Insurance > Life Insurance	401			401	401		0	0
+402	Motor Insurance	Personal Finance > Insurance > Motor Insurance	402			402	402		0	0
+403	Pet Insurance	Personal Finance > Insurance > Pet Insurance	403			403	403		0	0
+404	Travel Insurance	Personal Finance > Insurance > Travel Insurance	404			404	404		1	1
+405	Personal Debt	Personal Finance > Personal Debt	405			405|406|407|408|409	405|406|407|408|409		20	19
+406	Credit Cards	Personal Finance > Personal Debt > Credit Cards	406			406	406		11	11
+407	Home Financing	Personal Finance > Personal Debt > Home Financing	407			407	407		8	8
+408	Personal Loans	Personal Finance > Personal Debt > Personal Loans	408			408	408		0	0
+409	Student Loans	Personal Finance > Personal Debt > Student Loans	409			409	409		0	0
+410	Personal Investing	Personal Finance > Personal Investing	410			410|411|412|413|414	410|411|412|413|414		4	6
+411	Hedge Funds	Personal Finance > Personal Investing > Hedge Funds	411			411	411		0	0
+412	Mutual Funds	Personal Finance > Personal Investing > Mutual Funds	412			412	412		0	0
+413	Options	Personal Finance > Personal Investing > Options	413			413	413		0	0
+414	Stocks and Bonds	Personal Finance > Personal Investing > Stocks and Bonds	414			414	414		2	3
+415	Personal Taxes	Personal Finance > Personal Taxes	415			415	415		4	3
+416	Retirement Planning	Personal Finance > Retirement Planning	416			416	416		4	4
+417	Home Utilities	Personal Finance > Home Utilities	417			417|418|419|420|421	417|418|419|420|421		3	2
+418	Gas and Electric	Personal Finance > Home Utilities > Gas and Electric	418			418	418		1	1
+419	Internet Service Providers	Personal Finance > Home Utilities > Internet Service Providers	419			419	419		1	0
+420	Phone Services	Personal Finance > Home Utilities > Phone Services	420			420	420		0	0
+421	Water Services	Personal Finance > Home Utilities > Water Services	421			421	421		1	0
+422	Pets	Pets	422			422|423|424|425|426|427|428|429|430|431	422|423|424|425|426|427|428|429|430|431		42	41
+423	Birds	Pets > Birds	423			423	423		0	0
+424	Cats	Pets > Cats	424			424	424		20	20
+425	Dogs	Pets > Dogs	425			425	425		22	21
+426	Fish and Aquariums	Pets > Fish and Aquariums	426			426	426		0	0
+427	Large Animals	Pets > Large Animals	427			427	427		0	0
+428	Pet Adoptions	Pets > Pet Adoptions	428			428	428		6	0
+429	Reptiles	Pets > Reptiles	429			429	429		1	1
+430	Veterinary Medicine	Pets > Veterinary Medicine	430			430	430		7	0
+431	Pet Supplies	Pets > Pet Supplies	431			431	431		7	0
+432	Pop Culture	Pop Culture	432			432|433|434|435|436|437|438|439|440	432|433|434|435|436|437|438|439|440		71	67
+433	Celebrity Deaths	Pop Culture > Celebrity Deaths	433			433	433		8	7
+434	Celebrity Families	Pop Culture > Celebrity Families	434			434	434	432	14	14
+435	Celebrity Homes	Pop Culture > Celebrity Homes	435			435	435		2	2
+436	Celebrity Pregnancy	Pop Culture > Celebrity Pregnancy	436			436	436		4	4
+437	Celebrity Relationships	Pop Culture > Celebrity Relationships	437			437	437		8	10
+438	Celebrity Scandal	Pop Culture > Celebrity Scandal	438			438	438	432	11	6
+439	Celebrity Style	Pop Culture > Celebrity Style	439			439	439		7	9
+440	Humor and Satire	Pop Culture > Humor and Satire	440			440	440		14	13
+441	Real Estate	Real Estate	441			441|442|443|444|445|446|447|448|449|450|451|452	441|442|443|444|445|446|447|448|449|450|451|452		14	9
+442	Apartments	Real Estate > Apartments	442			442	442		0	1
+443	Retail Property	Real Estate > Retail Property	443			443	443		0	0
+444	Vacation Properties	Real Estate > Vacation Properties	444			444	444		1	1
+445	Developmental Sites	Real Estate > Developmental Sites	445			445	445		1	1
+446	Hotel Properties	Real Estate > Hotel Properties	446			446	446		0	0
+447	Houses	Real Estate > Houses	447			447	447		0	1
+448	Industrial Property	Real Estate > Industrial Property	448			448	448		0	0
+449	Land and Farms	Real Estate > Land and Farms	449			449	449		0	0
+450	Office Property	Real Estate > Office Property	450			450	450		1	1
+451	Real Estate Buying and Selling	Real Estate > Real Estate Buying and Selling	451			451	451	148	6	0
+452	Real Estate Renting and Leasing	Real Estate > Real Estate Renting and Leasing	452			452	452		5	6
+453	Religion & Spirituality	Religion & Spirituality	453			453|454|455|456|457|458|459|460|461|462|463	453|454|455|456|457|458|459|460|461|462|463		10	5
+454	Agnosticism	Religion & Spirituality > Agnosticism	454			454	454		0	0
+455	Spirituality	Religion & Spirituality > Spirituality	455			455	455		0	0
+456	Astrology	Religion & Spirituality > Astrology	456			456	456		0	0
+457	Atheism	Religion & Spirituality > Atheism	457			457	457		0	0
+458	Buddhism	Religion & Spirituality > Buddhism	458			458	458		0	0
+459	Christianity	Religion & Spirituality > Christianity	459			459	459		7	4
+460	Hinduism	Religion & Spirituality > Hinduism	460			460	460		0	0
+461	Islam	Religion & Spirituality > Islam	461			461	461		2	1
+462	Judaism	Religion & Spirituality > Judaism	462			462	462		0	0
+463	Sikhism	Religion & Spirituality > Sikhism	463			463	463		0	0
+464	Science	Science	464		390	390|464|465|466|467|468|469|470|471|472	390|464|465|466|467|468|469|470|471|472		63	63
+465	Biological Sciences	Science > Biological Sciences	465			465	465		7	12
+466	Chemistry	Science > Chemistry	466			466	466		0	0
+467	Environment	Science > Environment	467			467	467		25	18
+468	Genetics	Science > Genetics	468			468	468		3	4
+469	Geography	Science > Geography	469			469	469		0	2
+470	Geology	Science > Geology	470			470	470		3	4
+471	Physics	Science > Physics	471			471	471		4	4
+472	Space and Astronomy	Science > Space and Astronomy	472			472	472		23	25
+473	Shopping	Shopping	473		161	1019|161|473|474|475|476|477|478|479|480|481|482	473|474|475|476|477|478|479|480|481|482		92	114
+474	Coupons and Discounts	Shopping > Coupons and Discounts	474			474	474		5	76
+475	Flower Shopping	Shopping > Flower Shopping	475			475	475		0	0
+476	Gifts and Greetings Cards	Shopping > Gifts and Greetings Cards	476			476	476		10	14
+477	Grocery Shopping	Shopping > Grocery Shopping	477			477	477		4	3
+478	Holiday Shopping	Shopping > Holiday Shopping	478			478	478	278	24	21
+479	Household Supplies	Shopping > Household Supplies	479			479	479		3	3
+480	Lotteries and Scratchcards	Shopping > Lotteries and Scratchcards	480			480	480		0	0
+481	Sales and Promotions	Shopping > Sales and Promotions	481			481	481		61	8
+482	Children's Games and Toys	Shopping > Children's Games and Toys	482			482	482		3	3
+483	Sports	Sports	483			483|484|485|486|487|488|489|490|491|492|493|494|495|496|497|498|499|500|501|502|503|504|505|506|507|508|509|510|511|512|513|514|515|516|517|518|519|520|521|522|523|524|525|526|527|528|529|530|531|532|533|534|535|536|537|538|539|540|541|542|543|544|545|546|547|548|549|550|551	483|484|485|486|487|488|489|490|491|492|493|494|495|496|497|498|499|500|501|502|503|504|505|506|507|508|509|510|511|512|513|514|515|516|517|518|519|520|521|522|523|524|525|526|527|528|529|530|531|532|533|534|535|536|537|538|539|540|541|542|543|544|545|546|547|548|549|550|551		106	83
+484	American Football	Sports > American Football	484			484	484		37	34
+485	Boxing	Sports > Boxing	485			485	485		4	3
+486	Cheerleading	Sports > Cheerleading	486			486	486		0	0
+487	College Sports	Sports > College Sports	487			487|488|489|490	487|488|489|490		8	8
+488	College Football	Sports > College Sports > College Football	488			488	488		4	4
+489	College Basketball	Sports > College Sports > College Basketball	489			489	489		4	4
+490	College Baseball	Sports > College Sports > College Baseball	490			490	490		0	0
+491	Cricket	Sports > Cricket	491			491	491		8	7
+492	Cycling	Sports > Cycling	492			492	492		2	4
+493	Darts	Sports > Darts	493			493	493		0	0
+494	Disabled Sports	Sports > Disabled Sports	494			494	494		1	0
+495	Diving	Sports > Diving	495			495	495		0	0
+496	Equine Sports	Sports > Equine Sports	496			496	496		0	1
+497	Horse Racing	Sports > Equine Sports > Horse Racing	497			497	497		2	2
+498	Extreme Sports	Sports > Extreme Sports	498			498|499|500|501|502|503|504|505|506	498|499|500|501|502|503|504|505|506		2	2
+499	Canoeing and Kayaking	Sports > Extreme Sports > Canoeing and Kayaking	499			499	499		0	1
+500	Climbing	Sports > Extreme Sports > Climbing	500			500	500		0	0
+501	Paintball	Sports > Extreme Sports > Paintball	501			501	501		0	0
+502	Scuba Diving	Sports > Extreme Sports > Scuba Diving	502			502	502		0	0
+503	Skateboarding	Sports > Extreme Sports > Skateboarding	503			503	503		0	0
+504	Snowboarding	Sports > Extreme Sports > Snowboarding	504			504	504		0	0
+505	Surfing and Bodyboarding	Sports > Extreme Sports > Surfing and Bodyboarding	505			505	505		1	0
+506	Waterskiing and Wakeboarding	Sports > Extreme Sports > Waterskiing and Wakeboarding	506			506	506		0	0
+507	Australian Rules Football	Sports > Australian Rules Football	507			507	507		0	0
+508	Fantasy Sports	Sports > Fantasy Sports	508			508	508		0	0
+509	Field Hockey	Sports > Field Hockey	509			509	509		0	0
+510	Figure Skating	Sports > Figure Skating	510			510	510		0	0
+511	Fishing Sports	Sports > Fishing Sports	511			511	511		0	0
+512	Golf	Sports > Golf	512			512	512		2	1
+513	Gymnastics	Sports > Gymnastics	513			513	513		0	0
+514	Hunting and Shooting	Sports > Hunting and Shooting	514			514	514		0	0
+515	Ice Hockey	Sports > Ice Hockey	515			515	515		0	0
+516	Inline Skating	Sports > Inline Skating	516			516	516		0	0
+517	Lacrosse	Sports > Lacrosse	517			517	517		0	0
+518	Auto Racing	Sports > Auto Racing	518			518|519	518|519		3	3
+519	Motorcycle Sports	Sports > Auto Racing > Motorcycle Sports	519			519	519		0	0
+520	Martial Arts	Sports > Martial Arts	520			520	520		0	0
+521	Olympic Sports	Sports > Olympic Sports	521			521|522|523	521|522|523		0	0
+522	Summer Olympic Sports	Sports > Olympic Sports > Summer Olympic Sports	522			522	522		0	0
+523	Winter Olympic Sports	Sports > Olympic Sports > Winter Olympic Sports	523			523	523		0	0
+524	Poker and Professional Gambling	Sports > Poker and Professional Gambling	524			524	524		1	0
+525	Rodeo	Sports > Rodeo	525			525	525		0	0
+526	Rowing	Sports > Rowing	526			526	526		0	0
+527	Rugby	Sports > Rugby	527			527|528|529	527|528|529		0	1
+528	Rugby League	Sports > Rugby > Rugby League	528			528	528		0	0
+529	Rugby Union	Sports > Rugby > Rugby Union	529			529	529		0	0
+530	Sailing	Sports > Sailing	530			530	530		0	0
+531	Skiing	Sports > Skiing	531			531	531		3	3
+532	Snooker/Pool/Billiards	Sports > Snooker/Pool/Billiards	532			532	532		0	0
+533	Soccer	Sports > Soccer	533			533	533		19	10
+534	Badminton	Sports > Badminton	534			534	534		0	0
+535	Softball	Sports > Softball	535			535	535		0	0
+536	Squash	Sports > Squash	536			536	536		0	0
+537	Swimming	Sports > Swimming	537			537	537		0	0
+538	Table Tennis	Sports > Table Tennis	538			538	538		0	0
+539	Tennis	Sports > Tennis	539			539	539		0	0
+540	Track and Field	Sports > Track and Field	540			540	540		0	0
+541	Volleyball	Sports > Volleyball	541			541	541		0	0
+542	Walking	Sports > Walking	542			542	542		2	0
+543	Water Polo	Sports > Water Polo	543			543	543		0	0
+544	Weightlifting	Sports > Weightlifting	544			544	544		0	0
+545	Baseball	Sports > Baseball	545			545	545		0	0
+546	Wrestling	Sports > Wrestling	546			546	546		3	3
+547	Basketball	Sports > Basketball	547			547	547		5	0
+548	Beach Volleyball	Sports > Beach Volleyball	548			548	548		0	0
+549	Bodybuilding	Sports > Bodybuilding	549			549	549		0	0
+550	Bowling	Sports > Bowling	550			550	550		0	0
+551	Sports Equipment	Sports > Sports Equipment	551			551	551		4	0
+552	Style & Fashion	Style & Fashion	552			552|553|554|555|556|557|558|559|560|561|562|563|564|565|566|567|568|569|570|571|572|573|574|575|576|577|578|579|580|581|582|583|584|585|586|587|588|589|590|591|592|593|594|595	552|553|554|555|556|557|558|559|560|561|562|563|564|565|566|567|568|569|570|571|572|573|574|575|576|577|578|579|580|581|582|583|584|585|586|587|588|589|590|591|592|593|594|595		38	55
+553	Beauty	Style & Fashion > Beauty	553			553|554|555|556|557|558|559	553|554|555|556|557|558|559		4	6
+554	Hair Care	Style & Fashion > Beauty > Hair Care	554			554	554		2	4
+555	Makeup and Accessories	Style & Fashion > Beauty > Makeup and Accessories	555			555	555		1	0
+556	Nail Care	Style & Fashion > Beauty > Nail Care	556			556	556		0	0
+557	Natural and Organic Beauty	Style & Fashion > Beauty > Natural and Organic Beauty	557			557	557		0	0
+558	Perfume and Fragrance	Style & Fashion > Beauty > Perfume and Fragrance	558			558	558		0	0
+559	Skin Care	Style & Fashion > Beauty > Skin Care	559			559	559		1	1
+560	Women's Fashion	Style & Fashion > Women's Fashion	560			560|561|562|563|564|565|566|567|568|569|570|571|572|573	560|561|562|563|564|565|566|567|568|569|570|571|572|573		12	25
+561	Women's Accessories	Style & Fashion > Women's Fashion > Women's Accessories	561			561|562|563|564|565	561|562|563|564|565		1	4
+562	Women's Glasses	Style & Fashion > Women's Fashion > Women's Accessories > Women's Glasses	562			562	562		0	0
+563	Women's Handbags and Wallets	Style & Fashion > Women's Fashion > Women's Accessories > Women's Handbags and Wallets	563			563	563		0	1
+564	Women's Hats and Scarves	Style & Fashion > Women's Fashion > Women's Accessories > Women's Hats and Scarves	564			564	564		0	0
+565	Women's Jewelry and Watches	Style & Fashion > Women's Fashion > Women's Accessories > Women's Jewelry and Watches	565			565	565		1	3
+566	Women's Clothing	Style & Fashion > Women's Fashion > Women's Clothing	566			566|567|568|569|570|571|572	566|567|568|569|570|571|572		8	16
+567	Women's Business Wear	Style & Fashion > Women's Fashion > Women's Clothing > Women's Business Wear	567			567	567		0	0
+568	Women's Casual Wear	Style & Fashion > Women's Fashion > Women's Clothing > Women's Casual Wear	568			568	568		2	3
+569	Women's Formal Wear	Style & Fashion > Women's Fashion > Women's Clothing > Women's Formal Wear	569			569	569		2	5
+570	Women's Intimates and Sleepwear	Style & Fashion > Women's Fashion > Women's Clothing > Women's Intimates and Sleepwear	570			570	570		0	0
+571	Women's Outerwear	Style & Fashion > Women's Fashion > Women's Clothing > Women's Outerwear	571			571	571		3	4
+572	Women's Sportswear	Style & Fashion > Women's Fashion > Women's Clothing > Women's Sportswear	572			572	572		0	2
+573	Women's Shoes and Footwear	Style & Fashion > Women's Fashion > Women's Shoes and Footwear	573			573	573		2	9
+574	Body Art	Style & Fashion > Body Art	574			574	574		1	0
+575	Children's Clothing	Style & Fashion > Children's Clothing	575			575	575		0	2
+576	Designer Clothing	Style & Fashion > Designer Clothing	576			576	576		2	7
+577	Fashion Trends	Style & Fashion > Fashion Trends	577			577	577		8	0
+578	High Fashion	Style & Fashion > High Fashion	578			578	578		2	0
+579	Men's Fashion	Style & Fashion > Men's Fashion	579			579|580|581|582|583|584|585|586|587|588|589	579|580|581|582|583|584|585|586|587|588|589		14	25
+580	Men's Accessories	Style & Fashion > Men's Fashion > Men's Accessories	580			580|581	580|581		2	2
+581	Men's Jewelry and Watches	Style & Fashion > Men's Fashion > Men's Accessories > Men's Jewelry and Watches	581			581	581		2	2
+582	Men's Clothing	Style & Fashion > Men's Fashion > Men's Clothing	582			582|583|584|585|586|587|588	582|583|584|585|586|587|588		2	9
+583	Men's Business Wear	Style & Fashion > Men's Fashion > Men's Clothing > Men's Business Wear	583			583	583		0	1
+584	Men's Casual Wear	Style & Fashion > Men's Fashion > Men's Clothing > Men's Casual Wear	584			584	584		0	0
+585	Men's Formal Wear	Style & Fashion > Men's Fashion > Men's Clothing > Men's Formal Wear	585			585	585		0	0
+586	Men's Outerwear	Style & Fashion > Men's Fashion > Men's Clothing > Men's Outerwear	586			586	586		1	2
+587	Men's Sportswear	Style & Fashion > Men's Fashion > Men's Clothing > Men's Sportswear	587			587	587		0	3
+588	Men's Underwear and Sleepwear	Style & Fashion > Men's Fashion > Men's Clothing > Men's Underwear and Sleepwear	588			588	588		0	0
+589	Men's Shoes and Footwear	Style & Fashion > Men's Fashion > Men's Shoes and Footwear	589			589	589		2	8
+590	Personal Care	Style & Fashion > Personal Care	590			590|591|592|593|594	590|591|592|593|594		2	0
+591	Bath and Shower	Style & Fashion > Personal Care > Bath and Shower	591			591	591		0	0
+592	Deodorant and Antiperspirant	Style & Fashion > Personal Care > Deodorant and Antiperspirant	592			592	592		0	0
+593	Oral care	Style & Fashion > Personal Care > Oral care	593			593	593		0	0
+594	Shaving	Style & Fashion > Personal Care > Shaving	594			594	594		2	0
+595	Street Style	Style & Fashion > Street Style	595			595	595		0	1
+596	Technology & Computing	Technology & Computing	596			596|597|598|599|600|601|602|603|604|605|606|607|608|609|610|611|612|613|614|615|616|617|618|619|620|621|622|623|624|625|626|627|628|629|630|631|632|633|634|635|636|637|638|639|W3CW2J|WQC6HR	596|597|598|599|600|601|602|603|604|605|606|607|608|609|610|611|612|613|614|615|616|617|618|619|620|621|622|623|624|625|626|627|628|629|630|631|632|633|634|635|636|637|638|639|W3CW2J|WQC6HR		144	118
+597	Artificial Intelligence	Technology & Computing > Artificial Intelligence	597			597	597		56	50
+598	Augmented Reality	Technology & Computing > Augmented Reality	598			598	598		0	0
+599	Computing	Technology & Computing > Computing	599			599|600|601|602|603|604|605|606|607|608|609|610|611|612|613|614|615|616|617|618|619|620|621|622|623|624|625|626|627|628|629|630|631|W3CW2J|WQC6HR	599|600|601|602|603|604|605|606|607|608|609|610|611|612|613|614|615|616|617|618|619|620|621|622|623|624|625|626|627|628|629|630|631|W3CW2J|WQC6HR		72	55
+600	Computer Networking	Technology & Computing > Computing > Computer Networking	600			600	600		2	2
+601	Computer Peripherals	Technology & Computing > Computing > Computer Peripherals	601			601	601		3	4
+602	Computer Software and Applications	Technology & Computing > Computing > Computer Software and Applications	602			602|603|604|605|606|607|608|609|610|611|612|613|614|615|W3CW2J|WQC6HR	602|603|604|605|606|607|608|609|610|611|612|613|614|615|W3CW2J|WQC6HR		12	18
+603	3-D Graphics	Technology & Computing > Computing > Computer Software and Applications > 3-D Graphics	603			603	603		1	2
+604	Photo Editing Software	Technology & Computing > Computing > Computer Software and Applications > Photo Editing Software	604			604	604		3	5
+605	Shareware and Freeware	Technology & Computing > Computing > Computer Software and Applications > Shareware and Freeware	605			605	605		0	0
+606	Video Software	Technology & Computing > Computing > Computer Software and Applications > Video Software	606			606	606		0	1
+607	Web Conferencing	Technology & Computing > Computing > Computer Software and Applications > Web Conferencing	607			607	607		0	0
+608	Antivirus Software	Technology & Computing > Computing > Computer Software and Applications > Antivirus Software	608			608	608		0	0
+609	Browsers	Technology & Computing > Computing > Computer Software and Applications > Browsers	609			609	609		0	0
+610	Computer Animation	Technology & Computing > Computing > Computer Software and Applications > Computer Animation	610			610	610		0	2
+611	Databases	Technology & Computing > Computing > Computer Software and Applications > Databases	611			611	611		0	0
+612	Desktop Publishing	Technology & Computing > Computing > Computer Software and Applications > Desktop Publishing	612			612	612		0	0
+613	Digital Audio	Technology & Computing > Computing > Computer Software and Applications > Digital Audio	613			613	613		0	0
+614	Graphics Software	Technology & Computing > Computing > Computer Software and Applications > Graphics Software	614			614	614		0	0
+615	Operating Systems	Technology & Computing > Computing > Computer Software and Applications > Operating Systems	615			615	615		1	1
+616	Data Storage and Warehousing	Technology & Computing > Computing > Data Storage and Warehousing	616			616	616		3	3
+617	Desktops	Technology & Computing > Computing > Desktops	617			617	617		0	2
+618	Information and Network Security	Technology & Computing > Computing > Information and Network Security	618			618	618		30	15
+619	Internet	Technology & Computing > Computing > Internet	619			619|620|621|622|623|624|625|626|627|628|629	619|620|621|622|623|624|625|626|627|628|629		27	13
+620	Cloud Computing	Technology & Computing > Computing > Internet > Cloud Computing	620			620	620		1	2
+621	Web Development	Technology & Computing > Computing > Internet > Web Development	621			621	621		0	0
+622	Web Hosting	Technology & Computing > Computing > Internet > Web Hosting	622			622	622		0	0
+623	Email	Technology & Computing > Computing > Internet > Email	623			623	623		0	0
+624	Internet for Beginners	Technology & Computing > Computing > Internet > Internet for Beginners	624			624	624		0	0
+625	Internet of Things	Technology & Computing > Computing > Internet > Internet of Things	625			625	625		5	0
+626	IT and Internet Support	Technology & Computing > Computing > Internet > IT and Internet Support	626			626	626		1	0
+627	Search	Technology & Computing > Computing > Internet > Search	627			627	627		1	0
+628	Social Networking	Technology & Computing > Computing > Internet > Social Networking	628			628	628		15	10
+629	Web Design and HTML	Technology & Computing > Computing > Internet > Web Design and HTML	629			629	629		0	0
+630	Laptops	Technology & Computing > Computing > Laptops	630			630	630		2	3
+631	Programming Languages	Technology & Computing > Computing > Programming Languages	631			631	631		0	0
+632	Consumer Electronics	Technology & Computing > Consumer Electronics	632			632|633|634|635|636|637	632|633|634|635|636|637		21	23
+633	Cameras and Camcorders	Technology & Computing > Consumer Electronics > Cameras and Camcorders	633			633	633		7	6
+634	Home Entertainment Systems	Technology & Computing > Consumer Electronics > Home Entertainment Systems	634			634	634		0	0
+635	Smartphones	Technology & Computing > Consumer Electronics > Smartphones	635			635	635		3	4
+636	Tablets and E-readers	Technology & Computing > Consumer Electronics > Tablets and E-readers	636			636	636		0	0
+637	Wearable Technology	Technology & Computing > Consumer Electronics > Wearable Technology	637			637	637		3	4
+638	Robotics	Technology & Computing > Robotics	638			638	638		7	7
+639	Virtual Reality	Technology & Computing > Virtual Reality	639			639	639		1	1
+640	Television	Television	640|651|C2UKBG			640|651|C2UKBG	640|651|C2UKBG	106	59	53
+641	Animation TV	Television > Animation TV		640&641|C2UKBG&641					0	0
+642	Soap Opera TV	Television > Soap Opera TV		640&642|C2UKBG&642					0	5
+643	Special Interest TV	Television > Special Interest TV		640&643|C2UKBG&643					0	0
+644	Sports TV	Television > Sports TV		640&483|C2UKBG&483|Y2MK22&483					0	0
+645	Children's TV	Television > Children's TV		640&645|C2UKBG&645					1	2
+646	Comedy TV	Television > Comedy TV		640&646|C2UKBG&646					5	6
+647	Drama TV	Television > Drama TV		640&647|C2UKBG&647		640	640		19	15
+648	Factual TV	Television > Factual TV		640&648|C2UKBG&648				332	6	1
+649	Holiday TV	Television > Holiday TV		640&649|C2UKBG&649					3	7
+650	Music TV	Television > Music TV		640&338|C2UKBG&338					0	0
+651	Reality TV	Television > Reality TV	651			651	651		12	7
+652	Science Fiction TV	Television > Science Fiction TV		640&652|C2UKBG&652					6	7
+653	Travel	Travel	653			653|654|655|656|657|658|659|660|661|662|663|664|665|666|667|668|669|670|671|672|673|674|675|676|677|678|679	653|654|655|656|657|658|659|660|661|662|663|664|665|666|667|668|669|670|671|672|673|674|675|676|677|678|679		63	61
+654	Travel Accessories	Travel > Travel Accessories	654			654	654		2	2
+655	Travel Locations	Travel > Travel Locations	655			655|656|657|658|659|660|661|662	655|656|657|658|659|660|661|662		34	30
+656	Africa Travel	Travel > Travel Locations > Africa Travel	656			656	656		4	2
+657	Asia Travel	Travel > Travel Locations > Asia Travel	657			657	657		4	4
+658	Australia and Oceania Travel	Travel > Travel Locations > Australia and Oceania Travel	658			658	658		0	0
+659	Europe Travel	Travel > Travel Locations > Europe Travel	659			659	659		21	21
+660	North America Travel	Travel > Travel Locations > North America Travel	660			660	660		5	3
+661	Polar Travel	Travel > Travel Locations > Polar Travel	661			661	661		0	0
+662	South America Travel	Travel > Travel Locations > South America Travel	662			662	662		0	0
+663	Travel Preparation and Advice	Travel > Travel Preparation and Advice	663			663	663		6	0
+664	Travel Type	Travel > Travel Type	664			664|665|666|667|668|669|670|671|672|673|674|675|676|677|678|679	664|665|666|667|668|669|670|671|672|673|674|675|676|677|678|679		39	43
+665	Adventure Travel	Travel > Travel Type > Adventure Travel	665			665	665		4	2
+666	Family Travel	Travel > Travel Type > Family Travel	666			666	666		1	2
+667	Honeymoons and Getaways	Travel > Travel Type > Honeymoons and Getaways	667			667	667		2	7
+668	Hotels and Motels	Travel > Travel Type > Hotels and Motels	668			668	668		4	5
+669	Rail Travel	Travel > Travel Type > Rail Travel	669			669	669		7	5
+670	Road Trips	Travel > Travel Type > Road Trips	670			670	670		2	2
+671	Spas	Travel > Travel Type > Spas	671			671	671		1	1
+672	Air Travel	Travel > Travel Type > Air Travel	672			672	672		12	12
+673	Beach Travel	Travel > Travel Type > Beach Travel	673			673	673		3	4
+674	Bed & Breakfasts	Travel > Travel Type > Bed & Breakfasts	674			674	674		0	0
+675	Budget Travel	Travel > Travel Type > Budget Travel	675			675	675		1	4
+676	Business Travel	Travel > Travel Type > Business Travel	676			676	676		0	1
+677	Camping	Travel > Travel Type > Camping	677			677	677		0	0
+678	Cruises	Travel > Travel Type > Cruises	678			678	678		3	3
+679	Day Trips	Travel > Travel Type > Day Trips	679			679	679		0	0
+680	Video Gaming	Video Gaming	680			680|681|682|683|684|685|686|687|688|689|690|691|692|693|694|695|696|697|698|II436J|MQ2XML|VK7KD0|VWGKS7|ZJG29S	680|681|682|683|684|685|686|687|688|689|690|691|692|693|694|695|696|697|698|II436J|MQ2XML|VK7KD0|VWGKS7|ZJG29S		76	80
+681	Console Games	Video Gaming > Console Games	681			681	681		25	18
+682	eSports	Video Gaming > eSports	682			682	682		0	0
+683	Mobile Games	Video Gaming > Mobile Games	683			683	683		1	1
+684	PC Games	Video Gaming > PC Games	684			684	684		29	15
+685	Video Game Genres	Video Gaming > Video Game Genres	685			685|686|687|688|689|690|691|692|693|694|695|696|697|698|II436J|MQ2XML|VK7KD0|VWGKS7|ZJG29S	685|686|687|688|689|690|691|692|693|694|695|696|697|698|II436J|MQ2XML|VK7KD0|VWGKS7|ZJG29S		43	48
+686	Action Video Games	Video Gaming > Video Game Genres > Action Video Games	686			686	686		4	3
+687	Role-Playing Video Games	Video Gaming > Video Game Genres > Role-Playing Video Games	687			687	687		8	9
+688	Simulation Video Games	Video Gaming > Video Game Genres > Simulation Video Games	688			688	688		3	4
+689	Sports Video Games	Video Gaming > Video Game Genres > Sports Video Games	689			689	689		3	3
+690	Strategy Video Games	Video Gaming > Video Game Genres > Strategy Video Games	690			690	690		5	5
+691	Action-Adventure Video Games	Video Gaming > Video Game Genres > Action-Adventure Video Games	691			691	691		18	24
+692	Adventure Video Games	Video Gaming > Video Game Genres > Adventure Video Games	692			692	692		0	0
+693	Casual Games	Video Gaming > Video Game Genres > Casual Games	693			693	693		0	0
+694	Educational Video Games	Video Gaming > Video Game Genres > Educational Video Games	694			694	694		0	0
+695	Exercise and Fitness Video Games	Video Gaming > Video Game Genres > Exercise and Fitness Video Games	695			695	695		0	0
+696	MMOs	Video Gaming > Video Game Genres > MMOs	696			696	696		3	3
+697	Music and Party Video Games	Video Gaming > Video Game Genres > Music and Party Video Games	697			697	697		0	0
+698	Puzzle Video Games	Video Gaming > Video Game Genres > Puzzle Video Games	698			698	698		1	1
+6i4dB6	Spam or Harmful Content	Sensitive Topics	6i4dB6			6i4dB6	6i4dB6		1	13
+8FD8nI	Terrorism	Sensitive Topics	8FD8nI			8FD8nI	8FD8nI		5	1
+HxqYV1	Hate speech & acts of aggression	Sensitive Topics	HxqYV1			HxqYV1	HxqYV1		13	6
+I4GWl6	Death, Injury, or Military Conflict	Sensitive Topics	I4GWl6			389|I4GWl6	389|I4GWl6		64	48
+Rm3SiT	Adult & Explicit Sexual Content	Sensitive Topics	Rm3SiT			Rm3SiT	Rm3SiT		16	7
+XtODT3	Crime & Harmful acts to individuals and Society and Human Right Violations	Sensitive Topics		XtODT3&380|XtODT3&383		380|I4GWl6|KHPC5A|XtODT3	380|XtODT3		108	32
+Z7rJBM	Sensitive Social Issues	Sensitive Topics	Z7rJBM			301|302|383|89|Z7rJBM	Z7rJBM	438	44	37
+avbNf2	Arms & Ammunition	Sensitive Topics	avbNf2			avbNf2	avbNf2		11	5
+j9PaO9	Obscenity and Profanity	Sensitive Topics	j9PaO9			j9PaO9	j9PaO9		1	7
+mm3UXx	Online piracy	Sensitive Topics	mm3UXx			mm3UXx	mm3UXx		15	2
+pg0WhF	Illegal Drugs/Tobacco/eCigarettes/ Vaping/Alcohol	Sensitive Topics	pg0WhF			211|pg0WhF	pg0WhF		43	4
