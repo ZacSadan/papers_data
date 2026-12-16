@@ -1,0 +1,1474 @@
+v6,asn,as_name,cc,tests,pct_lt_1400_equiv,top_mss
+true,55836,Reliance Jio Infocomm Limited,IN,244198,79.8,"{
+  ""top_mss"": [{
+    ""value"": ""1288"",
+    ""count"": ""113319""
+  }, {
+    ""value"": ""1358"",
+    ""count"": ""40994""
+  }, {
+    ""value"": ""1428"",
+    ""count"": ""25850""
+  }, {
+    ""value"": ""1228"",
+    ""count"": ""17402""
+  }]
+}"
+true,45609,Bharti Airtel Ltd. AS for GPRS Service,IN,85799,56.9,"{
+  ""top_mss"": [{
+    ""value"": ""1388"",
+    ""count"": ""32535""
+  }, {
+    ""value"": ""1286"",
+    ""count"": ""26098""
+  }, {
+    ""value"": ""1288"",
+    ""count"": ""12881""
+  }, {
+    ""value"": ""1378"",
+    ""count"": ""3336""
+  }]
+}"
+false,7922,"Comcast Cable Communications, LLC",US,83806,2.4,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""45581""
+  }, {
+    ""value"": ""1448"",
+    ""count"": ""25562""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""6277""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""3357""
+  }]
+}"
+false,9829,National Internet Backbone,IN,73635,9.3,"{
+  ""top_mss"": [{
+    ""value"": ""1408"",
+    ""count"": ""26512""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""17525""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""6477""
+  }, {
+    ""value"": ""1452"",
+    ""count"": ""4015""
+  }]
+}"
+false,55836,Reliance Jio Infocomm Limited,IN,69359,64.4,"{
+  ""top_mss"": [{
+    ""value"": ""1268"",
+    ""count"": ""14883""
+  }, {
+    ""value"": ""1448"",
+    ""count"": ""13911""
+  }, {
+    ""value"": ""1358"",
+    ""count"": ""8161""
+  }, {
+    ""value"": ""1288"",
+    ""count"": ""7599""
+  }]
+}"
+true,7922,"Comcast Cable Communications, LLC",US,65606,3.5,"{
+  ""top_mss"": [{
+    ""value"": ""1428"",
+    ""count"": ""30360""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""25766""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""3798""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""3326""
+  }]
+}"
+true,21928,"T-Mobile USA, Inc.",US,57562,82.6,"{
+  ""top_mss"": [{
+    ""value"": ""1384"",
+    ""count"": ""21646""
+  }, {
+    ""value"": ""1368"",
+    ""count"": ""14309""
+  }, {
+    ""value"": ""1364"",
+    ""count"": ""9290""
+  }, {
+    ""value"": ""1396"",
+    ""count"": ""8944""
+  }]
+}"
+false,24560,"Bharti Airtel Ltd., Telemedia Services",IN,51584,2.2,"{
+  ""top_mss"": [{
+    ""value"": ""1440"",
+    ""count"": ""16141""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""7333""
+  }, {
+    ""value"": ""1452"",
+    ""count"": ""6163""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""5436""
+  }]
+}"
+false,7713,PT Telekomunikasi Indonesia,ID,43452,8.8,"{
+  ""top_mss"": [{
+    ""value"": ""1400"",
+    ""count"": ""8926""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""8914""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""6469""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""4569""
+  }]
+}"
+true,7018,"AT&T Services, Inc.",US,40928,1.2,"{
+  ""top_mss"": [{
+    ""value"": ""1428"",
+    ""count"": ""22552""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""11975""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""3653""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""2158""
+  }]
+}"
+true,3320,Deutsche Telekom AG,DE,39873,17.1,"{
+  ""top_mss"": [{
+    ""value"": ""1420"",
+    ""count"": ""15704""
+  }, {
+    ""value"": ""1432"",
+    ""count"": ""8732""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""3366""
+  }, {
+    ""value"": ""1428"",
+    ""count"": ""2937""
+  }]
+}"
+true,24560,"Bharti Airtel Ltd., Telemedia Services",IN,38296,1.5,"{
+  ""top_mss"": [{
+    ""value"": ""1400"",
+    ""count"": ""14096""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""6870""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""6111""
+  }, {
+    ""value"": ""1412"",
+    ""count"": ""4379""
+  }]
+}"
+true,6167,Cellco Partnership DBA Verizon Wireless,US,37490,99.8,"{
+  ""top_mss"": [{
+    ""value"": ""1356"",
+    ""count"": ""31566""
+  }, {
+    ""value"": ""1368"",
+    ""count"": ""5574""
+  }, {
+    ""value"": ""1186"",
+    ""count"": ""111""
+  }, {
+    ""value"": ""1268"",
+    ""count"": ""59""
+  }]
+}"
+false,5089,Virgin Media Limited,GB,35704,2.1,"{
+  ""top_mss"": [{
+    ""value"": ""1448"",
+    ""count"": ""21056""
+  }, {
+    ""value"": ""1460"",
+    ""count"": ""11810""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""1138""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""617""
+  }]
+}"
+false,45609,Bharti Airtel Ltd. AS for GPRS Service,IN,34729,68.8,"{
+  ""top_mss"": [{
+    ""value"": ""1306"",
+    ""count"": ""11129""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""8713""
+  }, {
+    ""value"": ""1288"",
+    ""count"": ""8694""
+  }, {
+    ""value"": ""1300"",
+    ""count"": ""1753""
+  }]
+}"
+false,7018,"AT&T Services, Inc.",US,33823,6.3,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""15525""
+  }, {
+    ""value"": ""1448"",
+    ""count"": ""11430""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""2595""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""1677""
+  }]
+}"
+true,2856,British Telecommunications PLC,GB,25531,24.4,"{
+  ""top_mss"": [{
+    ""value"": ""1420"",
+    ""count"": ""10668""
+  }, {
+    ""value"": ""1432"",
+    ""count"": ""5409""
+  }, {
+    ""value"": ""1330"",
+    ""count"": ""5151""
+  }, {
+    ""value"": ""1416"",
+    ""count"": ""1565""
+  }]
+}"
+true,3209,Vodafone GmbH,DE,25437,1.2,"{
+  ""top_mss"": [{
+    ""value"": ""1428"",
+    ""count"": ""13562""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""6789""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""2228""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""1159""
+  }]
+}"
+true,2516,KDDI CORPORATION,JP,24656,40.8,"{
+  ""top_mss"": [{
+    ""value"": ""1428"",
+    ""count"": ""5950""
+  }, {
+    ""value"": ""1368"",
+    ""count"": ""4505""
+  }, {
+    ""value"": ""1348"",
+    ""count"": ""3754""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""3400""
+  }]
+}"
+false,20115,Charter Communications,US,24619,1.7,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""12600""
+  }, {
+    ""value"": ""1448"",
+    ""count"": ""8562""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""1573""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""975""
+  }]
+}"
+false,400188,,US,23901,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1238"",
+    ""count"": ""23901""
+  }]
+}"
+false,701,"MCI Communications Services, Inc. d/b/a Verizon Business",US,23614,4.9,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""12227""
+  }, {
+    ""value"": ""1448"",
+    ""count"": ""7557""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""969""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""909""
+  }]
+}"
+false,9299,Philippine Long Distance Telephone Company,PH,23115,0.7,"{
+  ""top_mss"": [{
+    ""value"": ""1408"",
+    ""count"": ""8346""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""4952""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""4601""
+  }, {
+    ""value"": ""1412"",
+    ""count"": ""1878""
+  }]
+}"
+false,22616,"ZSCALER, INC.",BR,20878,0.0,"{
+  ""top_mss"": [{
+    ""value"": ""1448"",
+    ""count"": ""18936""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""1942""
+  }]
+}"
+true,6805,Telefonica Germany GmbH & Co.OHG,DE,20019,36.9,"{
+  ""top_mss"": [{
+    ""value"": ""1428"",
+    ""count"": ""6834""
+  }, {
+    ""value"": ""1348"",
+    ""count"": ""4283""
+  }, {
+    ""value"": ""1378"",
+    ""count"": ""2213""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""1635""
+  }]
+}"
+true,28573,CLARO S.A.,BR,19867,2.5,"{
+  ""top_mss"": [{
+    ""value"": ""1428"",
+    ""count"": ""8506""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""6529""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""2035""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""1776""
+  }]
+}"
+false,3209,Vodafone GmbH,DE,19824,2.5,"{
+  ""top_mss"": [{
+    ""value"": ""1448"",
+    ""count"": ""5418""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""3586""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""2781""
+  }, {
+    ""value"": ""1460"",
+    ""count"": ""2710""
+  }]
+}"
+false,22773,Cox Communications Inc.,US,19424,6.5,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""9088""
+  }, {
+    ""value"": ""1448"",
+    ""count"": ""3998""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""3223""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""1704""
+  }]
+}"
+true,18881,TELEFÔNICA BRASIL S.A,BR,19095,5.0,"{
+  ""top_mss"": [{
+    ""value"": ""1432"",
+    ""count"": ""7831""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""6156""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""2210""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""1784""
+  }]
+}"
+false,133982,Excitel Broadband Private Limited,IN,18733,1.7,"{
+  ""top_mss"": [{
+    ""value"": ""1440"",
+    ""count"": ""10059""
+  }, {
+    ""value"": ""1452"",
+    ""count"": ""4034""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""2654""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""870""
+  }]
+}"
+true,14593,Space Exploration Technologies Corporation,CL,17802,0.1,"{
+  ""top_mss"": [{
+    ""value"": ""1428"",
+    ""count"": ""12319""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""3560""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""1502""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""387""
+  }]
+}"
+false,24186,RailTel Corporation is an Internet Service Provider. It has one of,IN,17229,2.7,"{
+  ""top_mss"": [{
+    ""value"": ""1440"",
+    ""count"": ""5846""
+  }, {
+    ""value"": ""1452"",
+    ""count"": ""2900""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""2510""
+  }, {
+    ""value"": ""1428"",
+    ""count"": ""2215""
+  }]
+}"
+false,8220,COLT Technology Services Group Limited,GB,16270,23.2,"{
+  ""top_mss"": [{
+    ""value"": ""1448"",
+    ""count"": ""11748""
+  }, {
+    ""value"": ""1238"",
+    ""count"": ""3647""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""701""
+  }, {
+    ""value"": ""1298"",
+    ""count"": ""76""
+  }]
+}"
+false,577,Bell Canada,CA,16198,0.8,"{
+  ""top_mss"": [{
+    ""value"": ""1440"",
+    ""count"": ""3637""
+  }, {
+    ""value"": ""1452"",
+    ""count"": ""2971""
+  }, {
+    ""value"": ""1422"",
+    ""count"": ""2775""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""2371""
+  }]
+}"
+false,209,"Qwest Communications Company, LLC",US,16117,1.9,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""3483""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""3153""
+  }, {
+    ""value"": ""1452"",
+    ""count"": ""2852""
+  }, {
+    ""value"": ""1448"",
+    ""count"": ""2361""
+  }]
+}"
+false,30722,Vodafone Italia S.p.A.,IT,16096,23.2,"{
+  ""top_mss"": [{
+    ""value"": ""1388"",
+    ""count"": ""5446""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""3136""
+  }, {
+    ""value"": ""1452"",
+    ""count"": ""1702""
+  }, {
+    ""value"": ""1298"",
+    ""count"": ""1616""
+  }]
+}"
+false,17639,Converge ICT Solutions Inc.,PH,15249,0.4,"{
+  ""top_mss"": [{
+    ""value"": ""1388"",
+    ""count"": ""7529""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""6172""
+  }, {
+    ""value"": ""1412"",
+    ""count"": ""1086""
+  }, {
+    ""value"": ""1448"",
+    ""count"": ""178""
+  }]
+}"
+false,23693,PT. Telekomunikasi Selular,ID,15229,9.9,"{
+  ""top_mss"": [{
+    ""value"": ""1400"",
+    ""count"": ""8077""
+  }, {
+    ""value"": ""1448"",
+    ""count"": ""2736""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""2180""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""688""
+  }]
+}"
+true,13335,"Cloudflare, Inc.",DE,15149,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1348"",
+    ""count"": ""15149""
+  }]
+}"
+true,5607,Sky UK Limited,GB,14997,0.2,"{
+  ""top_mss"": [{
+    ""value"": ""1414"",
+    ""count"": ""9093""
+  }, {
+    ""value"": ""1426"",
+    ""count"": ""4385""
+  }, {
+    ""value"": ""1428"",
+    ""count"": ""549""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""502""
+  }]
+}"
+true,38266,Vodafone India Ltd.,IN,14937,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1368"",
+    ""count"": ""5254""
+  }, {
+    ""value"": ""1328"",
+    ""count"": ""3606""
+  }, {
+    ""value"": ""1348"",
+    ""count"": ""3100""
+  }, {
+    ""value"": ""1360"",
+    ""count"": ""1189""
+  }]
+}"
+false,10139,"Smart Broadband, Inc.",PH,14656,10.0,"{
+  ""top_mss"": [{
+    ""value"": ""1388"",
+    ""count"": ""10693""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""2378""
+  }, {
+    ""value"": ""1348"",
+    ""count"": ""772""
+  }, {
+    ""value"": ""1358"",
+    ""count"": ""246""
+  }]
+}"
+false,3269,Telecom Italia S.p.a.,IT,14519,1.2,"{
+  ""top_mss"": [{
+    ""value"": ""1440"",
+    ""count"": ""7585""
+  }, {
+    ""value"": ""1452"",
+    ""count"": ""4295""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""889""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""579""
+  }]
+}"
+false,5650,"Frontier Communications of America, Inc.",US,14396,1.9,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""5406""
+  }, {
+    ""value"": ""1448"",
+    ""count"": ""4799""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""1045""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""1032""
+  }]
+}"
+false,1267,Wind Telecomunicazioni SpA,IT,13924,63.6,"{
+  ""top_mss"": [{
+    ""value"": ""1340"",
+    ""count"": ""4421""
+  }, {
+    ""value"": ""1328"",
+    ""count"": ""3787""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""2609""
+  }, {
+    ""value"": ""1452"",
+    ""count"": ""1293""
+  }]
+}"
+false,20001,Time Warner Cable Internet LLC,US,13651,4.6,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""5502""
+  }, {
+    ""value"": ""1448"",
+    ""count"": ""4601""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""1439""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""1232""
+  }]
+}"
+true,22773,Cox Communications Inc.,US,13588,0.6,"{
+  ""top_mss"": [{
+    ""value"": ""1440"",
+    ""count"": ""4679""
+  }, {
+    ""value"": ""1428"",
+    ""count"": ""4526""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""2377""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""1917""
+  }]
+}"
+true,7713,PT Telekomunikasi Indonesia,ID,13577,18.6,"{
+  ""top_mss"": [{
+    ""value"": ""1420"",
+    ""count"": ""3677""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""2351""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""2077""
+  }, {
+    ""value"": ""1432"",
+    ""count"": ""1846""
+  }]
+}"
+false,6128,Cablevision Systems Corp.,US,13535,5.0,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""6856""
+  }, {
+    ""value"": ""1448"",
+    ""count"": ""5785""
+  }, {
+    ""value"": ""1238"",
+    ""count"": ""427""
+  }, {
+    ""value"": ""1380"",
+    ""count"": ""129""
+  }]
+}"
+false,3320,Deutsche Telekom AG,DE,13273,7.0,"{
+  ""top_mss"": [{
+    ""value"": ""1440"",
+    ""count"": ""4752""
+  }, {
+    ""value"": ""1452"",
+    ""count"": ""2335""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""1078""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""1032""
+  }]
+}"
+true,701,"MCI Communications Services, Inc. d/b/a Verizon Business",US,12869,0.0,"{
+  ""top_mss"": [{
+    ""value"": ""1428"",
+    ""count"": ""6686""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""5212""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""488""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""479""
+  }]
+}"
+false,3352,TELEFONICA DE ESPANA,ES,12657,2.8,"{
+  ""top_mss"": [{
+    ""value"": ""1440"",
+    ""count"": ""4134""
+  }, {
+    ""value"": ""1452"",
+    ""count"": ""3201""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""2136""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""895""
+  }]
+}"
+false,36903,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,MA,12323,5.1,"{
+  ""top_mss"": [{
+    ""value"": ""1400"",
+    ""count"": ""3224""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""3057""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""2721""
+  }, {
+    ""value"": ""1452"",
+    ""count"": ""1097""
+  }]
+}"
+false,21928,"T-Mobile USA, Inc.",US,12220,85.1,"{
+  ""top_mss"": [{
+    ""value"": ""1364"",
+    ""count"": ""5018""
+  }, {
+    ""value"": ""1376"",
+    ""count"": ""2788""
+  }, {
+    ""value"": ""1384"",
+    ""count"": ""1531""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""1096""
+  }]
+}"
+false,132199,Globe Telecom Inc.,PH,12189,3.2,"{
+  ""top_mss"": [{
+    ""value"": ""1400"",
+    ""count"": ""5940""
+  }, {
+    ""value"": ""1412"",
+    ""count"": ""3135""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""1091""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""628""
+  }]
+}"
+false,17676,Softbank BB Corp.,JP,11665,55.2,"{
+  ""top_mss"": [{
+    ""value"": ""1370"",
+    ""count"": ""4159""
+  }, {
+    ""value"": ""1382"",
+    ""count"": ""1936""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""1401""
+  }, {
+    ""value"": ""1402"",
+    ""count"": ""1105""
+  }]
+}"
+false,702,"MCI Communications Services, Inc. d/b/a Verizon Business",GB,11578,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1238"",
+    ""count"": ""11568""
+  }, {
+    ""value"": ""1368"",
+    ""count"": ""3""
+  }, {
+    ""value"": ""1448"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""1312"",
+    ""count"": ""1""
+  }]
+}"
+false,14593,Space Exploration Technologies Corporation,CA,11471,2.6,"{
+  ""top_mss"": [{
+    ""value"": ""1448"",
+    ""count"": ""7001""
+  }, {
+    ""value"": ""1460"",
+    ""count"": ""2701""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""860""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""233""
+  }]
+}"
+false,10796,Time Warner Cable Internet LLC,US,11202,6.5,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""4844""
+  }, {
+    ""value"": ""1448"",
+    ""count"": ""2373""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""2031""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""1058""
+  }]
+}"
+false,24309,Atria Convergence Technologies Pvt. Ltd.  Broadband Internet Service Provider INDIA,IN,11141,3.5,"{
+  ""top_mss"": [{
+    ""value"": ""1428"",
+    ""count"": ""3132""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""2262""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""1624""
+  }, {
+    ""value"": ""1448"",
+    ""count"": ""1091""
+  }]
+}"
+false,2856,British Telecommunications PLC,GB,11100,43.0,"{
+  ""top_mss"": [{
+    ""value"": ""1440"",
+    ""count"": ""2911""
+  }, {
+    ""value"": ""1350"",
+    ""count"": ""2800""
+  }, {
+    ""value"": ""1452"",
+    ""count"": ""1731""
+  }, {
+    ""value"": ""1362"",
+    ""count"": ""820""
+  }]
+}"
+false,17488,Hathway IP Over Cable Internet,IN,10771,2.9,"{
+  ""top_mss"": [{
+    ""value"": ""1440"",
+    ""count"": ""4027""
+  }, {
+    ""value"": ""1452"",
+    ""count"": ""2205""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""1667""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""893""
+  }]
+}"
+false,6805,Telefonica Germany GmbH & Co.OHG,DE,10750,27.0,"{
+  ""top_mss"": [{
+    ""value"": ""1448"",
+    ""count"": ""3425""
+  }, {
+    ""value"": ""1348"",
+    ""count"": ""2227""
+  }, {
+    ""value"": ""1460"",
+    ""count"": ""1079""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""957""
+  }]
+}"
+false,18881,TELEFÔNICA BRASIL S.A,BR,10632,0.8,"{
+  ""top_mss"": [{
+    ""value"": ""1440"",
+    ""count"": ""3889""
+  }, {
+    ""value"": ""1452"",
+    ""count"": ""3015""
+  }, {
+    ""value"": ""1428"",
+    ""count"": ""1319""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""1278""
+  }]
+}"
+false,206067,Hutchison 3G UK Limited,GB,10585,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1308"",
+    ""count"": ""9993""
+  }, {
+    ""value"": ""1208"",
+    ""count"": ""591""
+  }, {
+    ""value"": ""1380"",
+    ""count"": ""1""
+  }]
+}"
+true,45271,Idea Cellular Limited,IN,10584,89.5,"{
+  ""top_mss"": [{
+    ""value"": ""1368"",
+    ""count"": ""3700""
+  }, {
+    ""value"": ""1348"",
+    ""count"": ""1881""
+  }, {
+    ""value"": ""1328"",
+    ""count"": ""1592""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""904""
+  }]
+}"
+true,20115,Charter Communications,US,10567,0.5,"{
+  ""top_mss"": [{
+    ""value"": ""1428"",
+    ""count"": ""5193""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""4072""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""688""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""547""
+  }]
+}"
+false,6167,Cellco Partnership DBA Verizon Wireless,US,10301,64.0,"{
+  ""top_mss"": [{
+    ""value"": ""1376"",
+    ""count"": ""6445""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""3120""
+  }, {
+    ""value"": ""1448"",
+    ""count"": ""269""
+  }, {
+    ""value"": ""1460"",
+    ""count"": ""167""
+  }]
+}"
+true,812,Rogers Communications Canada Inc.,CA,10032,19.0,"{
+  ""top_mss"": [{
+    ""value"": ""1428"",
+    ""count"": ""3501""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""2260""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""1565""
+  }, {
+    ""value"": ""1378"",
+    ""count"": ""1098""
+  }]
+}"
+false,4761,INDOSAT Internet Network Provider,ID,9898,43.7,"{
+  ""top_mss"": [{
+    ""value"": ""1388"",
+    ""count"": ""4835""
+  }, {
+    ""value"": ""1380"",
+    ""count"": ""1946""
+  }, {
+    ""value"": ""1368"",
+    ""count"": ""1289""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""604""
+  }]
+}"
+false,6181,Cincinnati Bell Telephone Company LLC,US,9863,83.6,"{
+  ""top_mss"": [{
+    ""value"": ""1238"",
+    ""count"": ""8220""
+  }, {
+    ""value"": ""1460"",
+    ""count"": ""784""
+  }, {
+    ""value"": ""1448"",
+    ""count"": ""313""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""288""
+  }]
+}"
+true,1221,Telstra Pty Ltd,AU,9810,50.1,"{
+  ""top_mss"": [{
+    ""value"": ""1346"",
+    ""count"": ""3743""
+  }, {
+    ""value"": ""1428"",
+    ""count"": ""2185""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""2181""
+  }, {
+    ""value"": ""1358"",
+    ""count"": ""963""
+  }]
+}"
+true,17676,Softbank BB Corp.,JP,9624,18.7,"{
+  ""top_mss"": [{
+    ""value"": ""1428"",
+    ""count"": ""3366""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""1897""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""1507""
+  }, {
+    ""value"": ""1378"",
+    ""count"": ""987""
+  }]
+}"
+false,4804,Microplex PTY LTD,AU,9468,0.8,"{
+  ""top_mss"": [{
+    ""value"": ""1408"",
+    ""count"": ""2775""
+  }, {
+    ""value"": ""1448"",
+    ""count"": ""2158""
+  }, {
+    ""value"": ""1460"",
+    ""count"": ""1729""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""1324""
+  }]
+}"
+true,4713,NTT Communications Corporation,JP,9382,3.7,"{
+  ""top_mss"": [{
+    ""value"": ""1428"",
+    ""count"": ""3335""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""2247""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""1980""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""1308""
+  }]
+}"
+false,45916,Gujarat Telelink Pvt Ltd,IN,9177,2.2,"{
+  ""top_mss"": [{
+    ""value"": ""1440"",
+    ""count"": ""3223""
+  }, {
+    ""value"": ""1452"",
+    ""count"": ""1610""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""1459""
+  }, {
+    ""value"": ""1428"",
+    ""count"": ""1431""
+  }]
+}"
+true,20001,Time Warner Cable Internet LLC,US,8970,0.3,"{
+  ""top_mss"": [{
+    ""value"": ""1428"",
+    ""count"": ""4050""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""3171""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""967""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""746""
+  }]
+}"
+false,12430,VODAFONE ESPANA S.A.U.,ES,8926,11.1,"{
+  ""top_mss"": [{
+    ""value"": ""1398"",
+    ""count"": ""3632""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""1628""
+  }, {
+    ""value"": ""1452"",
+    ""count"": ""1058""
+  }, {
+    ""value"": ""1410"",
+    ""count"": ""804""
+  }]
+}"
+false,11427,Time Warner Cable Internet LLC,US,8858,2.1,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""4610""
+  }, {
+    ""value"": ""1448"",
+    ""count"": ""1901""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""1266""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""515""
+  }]
+}"
+true,9299,Philippine Long Distance Telephone Company,PH,8802,14.1,"{
+  ""top_mss"": [{
+    ""value"": ""1400"",
+    ""count"": ""3224""
+  }, {
+    ""value"": ""1412"",
+    ""count"": ""2591""
+  }, {
+    ""value"": ""1380"",
+    ""count"": ""1014""
+  }, {
+    ""value"": ""1428"",
+    ""count"": ""551""
+  }]
+}"
+false,12479,Orange Espagne SA,ES,8657,1.8,"{
+  ""top_mss"": [{
+    ""value"": ""1398"",
+    ""count"": ""2559""
+  }, {
+    ""value"": ""1448"",
+    ""count"": ""2251""
+  }, {
+    ""value"": ""1460"",
+    ""count"": ""1969""
+  }, {
+    ""value"": ""1410"",
+    ""count"": ""617""
+  }]
+}"
+false,16232,TELECOM ITALIA SPA,IT,8321,16.2,"{
+  ""top_mss"": [{
+    ""value"": ""1400"",
+    ""count"": ""4826""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""2143""
+  }, {
+    ""value"": ""1360"",
+    ""count"": ""672""
+  }, {
+    ""value"": ""1348"",
+    ""count"": ""315""
+  }]
+}"
+false,24203,PT Excelcomindo Pratama (Network Access Provider),ID,8320,44.7,"{
+  ""top_mss"": [{
+    ""value"": ""1388"",
+    ""count"": ""2863""
+  }, {
+    ""value"": ""1368"",
+    ""count"": ""2589""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""956""
+  }, {
+    ""value"": ""1380"",
+    ""count"": ""519""
+  }]
+}"
+true,3215,Orange S.A.,FR,8199,11.8,"{
+  ""top_mss"": [{
+    ""value"": ""1428"",
+    ""count"": ""3611""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""2633""
+  }, {
+    ""value"": ""1378"",
+    ""count"": ""964""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""669""
+  }]
+}"
+false,4775,Globe Telecoms,PH,8151,1.7,"{
+  ""top_mss"": [{
+    ""value"": ""1448"",
+    ""count"": ""7324""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""205""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""148""
+  }, {
+    ""value"": ""1460"",
+    ""count"": ""117""
+  }]
+}"
+true,8881,1&1 Versatel Deutschland GmbH,DE,8105,1.4,"{
+  ""top_mss"": [{
+    ""value"": ""1420"",
+    ""count"": ""4137""
+  }, {
+    ""value"": ""1432"",
+    ""count"": ""2747""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""653""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""453""
+  }]
+}"
+false,29447,ONLINE S.A.S.,IT,8087,98.9,"{
+  ""top_mss"": [{
+    ""value"": ""1348"",
+    ""count"": ""3895""
+  }, {
+    ""value"": ""1288"",
+    ""count"": ""1935""
+  }, {
+    ""value"": ""1300"",
+    ""count"": ""1112""
+  }, {
+    ""value"": ""1360"",
+    ""count"": ""1053""
+  }]
+}"
+false,23860,Alliance Broadband Services Pvt. Ltd.,IN,8045,4.6,"{
+  ""top_mss"": [{
+    ""value"": ""1448"",
+    ""count"": ""3028""
+  }, {
+    ""value"": ""1460"",
+    ""count"": ""2212""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""1196""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""675""
+  }]
+}"
+false,19108,Suddenlink Communications,US,8007,0.9,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""3104""
+  }, {
+    ""value"": ""1448"",
+    ""count"": ""2827""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""1027""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""928""
+  }]
+}"
+false,4713,NTT Communications Corporation,JP,7985,6.4,"{
+  ""top_mss"": [{
+    ""value"": ""1402"",
+    ""count"": ""3117""
+  }, {
+    ""value"": ""1414"",
+    ""count"": ""1743""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""1465""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""509""
+  }]
+}"
+true,8151,Uninet S.A. de C.V.,MX,7611,4.0,"{
+  ""top_mss"": [{
+    ""value"": ""1420"",
+    ""count"": ""3966""
+  }, {
+    ""value"": ""1432"",
+    ""count"": ""1433""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""1112""
+  }, {
+    ""value"": ""1412"",
+    ""count"": ""426""
+  }]
+}"
+false,33363,"BRIGHT HOUSE NETWORKS, LLC",US,7569,1.4,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""4442""
+  }, {
+    ""value"": ""1448"",
+    ""count"": ""1966""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""506""
+  }, {
+    ""value"": ""1432"",
+    ""count"": ""387""
+  }]
+}"
+false,7545,TPG Internet Pty Ltd,AU,7554,1.6,"{
+  ""top_mss"": [{
+    ""value"": ""1440"",
+    ""count"": ""2322""
+  }, {
+    ""value"": ""1428"",
+    ""count"": ""2135""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""485""
+  }, {
+    ""value"": ""1460"",
+    ""count"": ""485""
+  }]
+}"
+false,28573,CLARO S.A.,BR,7533,2.6,"{
+  ""top_mss"": [{
+    ""value"": ""1448"",
+    ""count"": ""3560""
+  }, {
+    ""value"": ""1460"",
+    ""count"": ""2075""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""747""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""429""
+  }]
+}"
+false,1221,Telstra Pty Ltd,AU,7462,6.8,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""3238""
+  }, {
+    ""value"": ""1448"",
+    ""count"": ""1485""
+  }, {
+    ""value"": ""1408"",
+    ""count"": ""711""
+  }, {
+    ""value"": ""1420"",
+    ""count"": ""597""
+  }]
+}"
+false,38266,Vodafone India Ltd.,IN,7260,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1368"",
+    ""count"": ""3515""
+  }, {
+    ""value"": ""1348"",
+    ""count"": ""1093""
+  }, {
+    ""value"": ""1328"",
+    ""count"": ""996""
+  }, {
+    ""value"": ""1380"",
+    ""count"": ""815""
+  }]
+}"
+false,45727,"Hutchison CP Telecommunications, PT",ID,7181,49.9,"{
+  ""top_mss"": [{
+    ""value"": ""1388"",
+    ""count"": ""3128""
+  }, {
+    ""value"": ""1380"",
+    ""count"": ""1459""
+  }, {
+    ""value"": ""1368"",
+    ""count"": ""1409""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""467""
+  }]
+}"
+false,13285,TalkTalk Communications Limited,GB,7168,1.0,"{
+  ""top_mss"": [{
+    ""value"": ""1448"",
+    ""count"": ""3720""
+  }, {
+    ""value"": ""1460"",
+    ""count"": ""1952""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""398""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""276""
+  }]
+}"
+false,174,Cogent Communications,NL,7153,73.7,"{
+  ""top_mss"": [{
+    ""value"": ""1238"",
+    ""count"": ""3944""
+  }, {
+    ""value"": ""1460"",
+    ""count"": ""735""
+  }, {
+    ""value"": ""1448"",
+    ""count"": ""607""
+  }, {
+    ""value"": ""1351"",
+    ""count"": ""506""
+  }]
+}"
+false,36884,Wana Corporate,MA,7075,46.8,"{
+  ""top_mss"": [{
+    ""value"": ""1368"",
+    ""count"": ""2445""
+  }, {
+    ""value"": ""1388"",
+    ""count"": ""1447""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""1271""
+  }, {
+    ""value"": ""1380"",
+    ""count"": ""570""
+  }]
+}"

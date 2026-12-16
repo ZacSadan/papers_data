@@ -1,0 +1,26 @@
+where,label,k,n,pct,ci_lo,ci_hi,source
+tab:withinas,"tzulo AS11878 v4, Mullvad blocks",304,305,99.67,98.17,99.94,B8v3
+tab:withinas,"tzulo AS11878 v4, rest",29,87,33.33,24.32,43.76,B8v3
+tab:withinas,"Host Universal AS136557 v4, Mullvad blocks",35,43,81.4,67.38,90.26,B8v3
+tab:withinas,"Host Universal AS136557 v4, rest",91,288,31.6,26.5,37.18,B8v3
+tab:withinas,"Zenlayer AS21859 v4, Mullvad blocks",31,31,100.0,88.97,100.0,B8v3
+tab:withinas,"Zenlayer AS21859 v4, rest",547,1025,53.37,50.3,56.4,B8v3
+tab:withinas,"M247 AS9009 v6, Mullvad blocks",326,427,76.35,72.09,80.13,B8v3
+tab:withinas,"M247 AS9009 v6, rest",133,819,16.24,13.87,18.92,B8v3
+tab:withinas,"Datacamp AS60068 v6, Mullvad blocks",112,112,100.0,96.68,100.0,B8v3
+tab:withinas,"Datacamp AS60068 v6, rest",73,764,9.55,7.67,11.85,B8v3
+tab:pcapos,"Linux, option order agrees",125,125,100.0,97.02,100.0,B18 + pcaps
+tab:pcapos,"Android, option order agrees",27,29,93.1,78.04,98.09,B18 + pcaps
+tab:pcapos,"macOS and iOS, option order agrees",33,35,94.29,81.39,98.42,B18 + pcaps
+tab:pcapos,"Windows, option order agrees",81,94,86.17,77.76,91.74,B18 + pcaps
+tab:pcapos,"All, option order agrees",266,283,93.99,90.59,96.22,B18 + pcaps
+tab:pcapos,"All, order and TTL agree",231,283,81.63,76.7,85.7,B18 + pcaps
+tab:pcapos,"All, order disagrees",17,283,6.01,3.78,9.41,B18 + pcaps
+text WireGuard,"Mullvad WireGuard v4 (same /24), low",1432,1713,83.6,81.77,85.27,B8v3
+text WireGuard,"Mullvad WireGuard v6 (same /48), low",667,780,85.51,82.87,87.81,B8v3
+text bridges,"Mullvad bridge blocks v4, low",41,88,46.59,36.53,56.94,B8v3
+text bridges,"Mullvad bridge blocks v6, low",73,128,57.03,48.37,65.28,B8v3
+text bridges,"M247 bridge block v4, low",6,53,11.32,5.29,22.58,B8v3
+text TEFINCOM,"TEFINCOM v4, low",2,3913,0.05,0.01,0.19,B8v3 / B23c
+text TEFINCOM,TEFINCOM captured SYNs with MSS 1460,17,17,100.0,81.57,100.0,pcaps
+text X4BNet,"LEXELL v4, low",0,1103,0.0,0.0,0.35,B8v3
