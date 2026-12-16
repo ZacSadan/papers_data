@@ -110,6 +110,29 @@ for v in ("v4", "v6"):
         for s, val in (("all", allv), ("panel", pv), ("panel_reweighted_2026", rw), ("panel_reweighted_2020", rw0)):
             out.append({"analysis": "fixed_panel", "v": v, "date": d, "series": s, "value": round(val, 2)})
 
+print("\n=== (a2) Panel vs out-of-panel, 2020-10-15 -> 2026-12-14 (referee round 2, codex 4) ===")
+for v in ("v4", "v6"):
+    present = defaultdict(set)
+    rows = defaultdict(dict)
+    for r in b11:
+        if IPV[r["v6"]] == v:
+            present[r["asn"]].add(r["date"])
+            rows[r["date"]][r["asn"]] = r
+    panel = {a for a, s in present.items() if len(s) == len(dates)}
+    res = {}
+    for d in ("2020-10-15", "2026-12-14"):
+        allrows = list(rows[d].values())
+        ps, pn = share([rows[d][a] for a in panel])
+        os_, on = share([r for a, r in rows[d].items() if a not in panel])
+        als, an = share(allrows)
+        res[d] = (als, ps, pn / an, os_)
+        print(f"  {v} {d}: all {als:.1f}% | panel (changing weights) {ps:.1f}% on {100*pn/an:.1f}% of tests | out of panel {os_:.1f}%")
+        out.append({"analysis": "panel_vs_out", "v": v, "date": d, "series": "out_of_panel", "value": round(os_, 2)})
+        out.append({"analysis": "panel_vs_out", "v": v, "date": d, "series": "panel_weight", "value": round(100 * pn / an, 2)})
+    (a0, p0, w0_, o0), (a1, p1, w1_, o1) = res["2020-10-15"], res["2026-12-14"]
+    print(f"  {v}: total +{a1-a0:.1f}; of which panel rates at 2020 panel weight +{w0_*(p1-p0):.1f}, "
+          f"out-of-panel rates +{(1-w0_)*(o1-o0):.1f}, shift of weight to out-of-panel +{(w1_-w0_)*(p1-o1):.1f}")
+
 print("\n=== (c) Per class: share < 1400 (and share of tests) per date ===")
 CL = ["mobile_list", "mobile_name", "other", "hosting", "cloud_platform", "secure_gateway"]
 for v in ("v4", "v6"):

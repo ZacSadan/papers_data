@@ -27,4 +27,16 @@ The study uses public Measurement Lab (M-Lab) ndt7 data in BigQuery (`measuremen
 3. Rebuild the inlined queries with `code/b7_inline.py` and `code/b8_vpn_list.py` + `code/b8_inline.py`.
 4. Run the analysis scripts from this folder, e.g. `python code/n1_figs.py`.
 
+## What can be regenerated from what
+
+| Results | Rebuilt from | Notes |
+|---|---|---|
+| Every table and figure in the paper | The released aggregates in `results/` and `data/`, with the `code/n1_*.py` scripts | No BigQuery and no third-party list needed, except the two rows below. |
+| Extended p0f MTU table (`code/n1_b20_b23.py`) | `data/p0f_mtu_modified.txt` (not released) | The p0f-mtu fork has been unchanged since its last commit (23 April 2016), so the same table can be downloaded again; check its SHA-256 in `third_party_sources.csv`. |
+| PeeringDB comparison (`code/n1_peeringdb.py`) | `data/peeringdb/net_2026-12-16.json` (not released) | PeeringDB changes daily; a new download gives slightly different coverage. |
+| Census, trend, cap, timestamp, OS and upload queries (all `code/b*.sql` except those below) | M-Lab's public BigQuery tables | Reproducible as long as M-Lab keeps the archived dates unchanged. |
+| Private Relay results (`B7*`, `B17`, `B23b`) | Apple's egress list of 16 December 2026 | Apple publishes only the current list. A new download gives a different list; the SHA-256 in `third_party_sources.csv` tells whether you have the same version. |
+| VPN results (`B8*`, `B23c`) | Mullvad's relay list and X4BNet's VPN list of 16 December 2026 | Both change over time. X4BNet's history is in its Git repository; Mullvad publishes only the current list. |
+| SYN fields per test (`data/syn/`, `data/syn_*.csv`) | M-Lab packet-capture archives (`code/b13_gsutil.sh`, `code/syn_extract.py`) | The archives are public; the parsed fields are released so the archives are not needed for the analysis. |
+
 Licences: code MIT (`LICENSE`), data CC BY 4.0 (`LICENSE-DATA.md`).
