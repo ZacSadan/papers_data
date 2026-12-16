@@ -55,12 +55,15 @@ for r in rows("B23a_mss_hist_2026-12-14.csv"):
     hist_unc[v][m] += int(r["tests"])
 
 # labelled positives (B23b relay, B23c VPN)
-pos = defaultdict(lambda: defaultdict(int))           # (v, group) -> mss -> cap10
+# The sweep uses ALL tests (no per-client limit), like Table tab:positives: a VPN or relay egress
+# address carries many users, so the limit would drop real users (referee round 2, claude M8; 2026-12-16).
+SWEEP_COL = "tests"
+pos = defaultdict(lambda: defaultdict(int))           # (v, group) -> mss -> tests (SWEEP_COL)
 for r in rows("B23b_relay_hist_2026-12-14.csv"):
     v = IPV[r["v6"]]
     op = {"13335": "Cloudflare", "36183": "Akamai", "54113": "Fastly"}.get(r["asn"], r["asn"])
-    pos[(v, "Private Relay (all)")][int(r["mss"])] += int(r["tests_cap10"])
-    pos[(v, "Private Relay " + op)][int(r["mss"])] += int(r["tests_cap10"])
+    pos[(v, "Private Relay (all)")][int(r["mss"])] += int(r[SWEEP_COL])
+    pos[(v, "Private Relay " + op)][int(r["mss"])] += int(r[SWEEP_COL])
 for r in rows("B23c_vpn_hist_2026-12-14.csv"):
     v = IPV[r["v6"]]
     prov, kind, level = r["label"].split(":")
@@ -68,10 +71,10 @@ for r in rows("B23c_vpn_hist_2026-12-14.csv"):
          "x4bnet_vpn": "X4BNet VPN ranges"}[prov]
     if prov == "mullvad_wireguard":
         g += " (exact)" if level == "exact" else " (same /24 or /48)"
-    pos[(v, g)][int(r["mss"])] += int(r["tests_cap10"])
+    pos[(v, g)][int(r["mss"])] += int(r[SWEEP_COL])
 
-# background without the labelled tests (relay + VPN), for the sweep
-bg = {v: dict(hist_all[v]) for v in ("v4", "v6")}
+# background without the labelled tests (relay + VPN), for the sweep (same column as pos)
+bg = {v: dict(hist_unc[v]) for v in ("v4", "v6")}
 for (v, g), h in pos.items():
     if g.startswith("Private Relay ") and g != "Private Relay (all)":
         continue
@@ -107,7 +110,7 @@ for v in ("v4", "v6"):
 TH = list(range(1200, 1461, 10))
 with open(os.path.join(OUT, "sweep.csv"), "w", newline="") as f:
     w = csv.writer(f)
-    w.writerow(["v", "threshold", "group", "tests_cap10", "pct_below"])
+    w.writerow(["v", "threshold", "group", "tests", "pct_below"])
     for v in ("v4", "v6"):
         groups = {"background (unlabelled)": bg[v]}
         groups.update({g: h for (vv, g), h in pos.items() if vv == v})
@@ -115,7 +118,7 @@ with open(os.path.join(OUT, "sweep.csv"), "w", newline="") as f:
             for t in TH:
                 s, tot = share_below(h, t)
                 w.writerow([v, t, g, tot, f"{s:.2f}"])
-print("\n=== Sweep (% of tests with MSS < T), cap10 ===")
+print("\n=== Sweep (% of tests with MSS < T), all tests (no per-client limit) ===")
 KEY = [1300, 1340, 1360, 1380, 1400, 1420, 1440, 1460]
 for v in ("v4", "v6"):
     groups = {"background": bg[v]}

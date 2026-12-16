@@ -423,6 +423,14 @@ fixed_panel,v6,2026-12-14,all,53.28
 fixed_panel,v6,2026-12-14,panel,55.68
 fixed_panel,v6,2026-12-14,panel_reweighted_2026,55.68
 fixed_panel,v6,2026-12-14,panel_reweighted_2020,36.72
+panel_vs_out,v4,2020-10-15,out_of_panel,18.72
+panel_vs_out,v4,2020-10-15,panel_weight,81.72
+panel_vs_out,v4,2026-12-14,out_of_panel,15.7
+panel_vs_out,v4,2026-12-14,panel_weight,67.66
+panel_vs_out,v6,2020-10-15,out_of_panel,49.29
+panel_vs_out,v6,2020-10-15,panel_weight,88.99
+panel_vs_out,v6,2026-12-14,out_of_panel,49.0
+panel_vs_out,v6,2026-12-14,panel_weight,64.03
 class_share_low,v4,2020-07-15,mobile_list,78.96
 class_mix,v4,2020-07-15,mobile_list,7.53
 class_share_low,v4,2020-07-15,mobile_name,31.67
