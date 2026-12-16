@@ -1,0 +1,406 @@
+v,threshold,group,tests_cap10,pct_below
+v4,1200,background (unlabelled),2158480,0.36
+v4,1210,background (unlabelled),2158480,0.46
+v4,1220,background (unlabelled),2158480,0.47
+v4,1230,background (unlabelled),2158480,0.90
+v4,1240,background (unlabelled),2158480,0.92
+v4,1250,background (unlabelled),2158480,1.56
+v4,1260,background (unlabelled),2158480,5.10
+v4,1270,background (unlabelled),2158480,6.41
+v4,1280,background (unlabelled),2158480,7.69
+v4,1290,background (unlabelled),2158480,10.53
+v4,1300,background (unlabelled),2158480,10.61
+v4,1310,background (unlabelled),2158480,12.41
+v4,1320,background (unlabelled),2158480,13.10
+v4,1330,background (unlabelled),2158480,13.85
+v4,1340,background (unlabelled),2158480,14.14
+v4,1350,background (unlabelled),2158480,15.39
+v4,1360,background (unlabelled),2158480,16.48
+v4,1370,background (unlabelled),2158480,19.88
+v4,1380,background (unlabelled),2158480,20.29
+v4,1390,background (unlabelled),2158480,23.03
+v4,1400,background (unlabelled),2158480,23.68
+v4,1410,background (unlabelled),2158480,32.76
+v4,1420,background (unlabelled),2158480,40.74
+v4,1430,background (unlabelled),2158480,43.03
+v4,1440,background (unlabelled),2158480,43.66
+v4,1450,background (unlabelled),2158480,50.16
+v4,1460,background (unlabelled),2158480,64.04
+v4,1200,Private Relay (all),4279,0.00
+v4,1210,Private Relay (all),4279,0.00
+v4,1220,Private Relay (all),4279,0.00
+v4,1230,Private Relay (all),4279,0.00
+v4,1240,Private Relay (all),4279,0.00
+v4,1250,Private Relay (all),4279,0.00
+v4,1260,Private Relay (all),4279,0.00
+v4,1270,Private Relay (all),4279,0.00
+v4,1280,Private Relay (all),4279,0.00
+v4,1290,Private Relay (all),4279,0.00
+v4,1300,Private Relay (all),4279,0.00
+v4,1310,Private Relay (all),4279,0.00
+v4,1320,Private Relay (all),4279,0.00
+v4,1330,Private Relay (all),4279,0.00
+v4,1340,Private Relay (all),4279,0.00
+v4,1350,Private Relay (all),4279,0.00
+v4,1360,Private Relay (all),4279,0.00
+v4,1370,Private Relay (all),4279,0.00
+v4,1380,Private Relay (all),4279,0.00
+v4,1390,Private Relay (all),4279,4.67
+v4,1400,Private Relay (all),4279,20.96
+v4,1410,Private Relay (all),4279,20.99
+v4,1420,Private Relay (all),4279,20.99
+v4,1430,Private Relay (all),4279,20.99
+v4,1440,Private Relay (all),4279,43.56
+v4,1450,Private Relay (all),4279,43.70
+v4,1460,Private Relay (all),4279,43.70
+v4,1200,Private Relay Cloudflare,200,0.00
+v4,1210,Private Relay Cloudflare,200,0.00
+v4,1220,Private Relay Cloudflare,200,0.00
+v4,1230,Private Relay Cloudflare,200,0.00
+v4,1240,Private Relay Cloudflare,200,0.00
+v4,1250,Private Relay Cloudflare,200,0.00
+v4,1260,Private Relay Cloudflare,200,0.00
+v4,1270,Private Relay Cloudflare,200,0.00
+v4,1280,Private Relay Cloudflare,200,0.00
+v4,1290,Private Relay Cloudflare,200,0.00
+v4,1300,Private Relay Cloudflare,200,0.00
+v4,1310,Private Relay Cloudflare,200,0.00
+v4,1320,Private Relay Cloudflare,200,0.00
+v4,1330,Private Relay Cloudflare,200,0.00
+v4,1340,Private Relay Cloudflare,200,0.00
+v4,1350,Private Relay Cloudflare,200,0.00
+v4,1360,Private Relay Cloudflare,200,0.00
+v4,1370,Private Relay Cloudflare,200,0.00
+v4,1380,Private Relay Cloudflare,200,0.00
+v4,1390,Private Relay Cloudflare,200,100.00
+v4,1400,Private Relay Cloudflare,200,100.00
+v4,1410,Private Relay Cloudflare,200,100.00
+v4,1420,Private Relay Cloudflare,200,100.00
+v4,1430,Private Relay Cloudflare,200,100.00
+v4,1440,Private Relay Cloudflare,200,100.00
+v4,1450,Private Relay Cloudflare,200,100.00
+v4,1460,Private Relay Cloudflare,200,100.00
+v4,1200,Private Relay Akamai,316,0.00
+v4,1210,Private Relay Akamai,316,0.00
+v4,1220,Private Relay Akamai,316,0.00
+v4,1230,Private Relay Akamai,316,0.00
+v4,1240,Private Relay Akamai,316,0.00
+v4,1250,Private Relay Akamai,316,0.00
+v4,1260,Private Relay Akamai,316,0.00
+v4,1270,Private Relay Akamai,316,0.00
+v4,1280,Private Relay Akamai,316,0.00
+v4,1290,Private Relay Akamai,316,0.00
+v4,1300,Private Relay Akamai,316,0.00
+v4,1310,Private Relay Akamai,316,0.00
+v4,1320,Private Relay Akamai,316,0.00
+v4,1330,Private Relay Akamai,316,0.00
+v4,1340,Private Relay Akamai,316,0.00
+v4,1350,Private Relay Akamai,316,0.00
+v4,1360,Private Relay Akamai,316,0.00
+v4,1370,Private Relay Akamai,316,0.00
+v4,1380,Private Relay Akamai,316,0.00
+v4,1390,Private Relay Akamai,316,0.00
+v4,1400,Private Relay Akamai,316,0.00
+v4,1410,Private Relay Akamai,316,0.00
+v4,1420,Private Relay Akamai,316,0.00
+v4,1430,Private Relay Akamai,316,0.00
+v4,1440,Private Relay Akamai,316,0.00
+v4,1450,Private Relay Akamai,316,0.00
+v4,1460,Private Relay Akamai,316,0.00
+v4,1200,Private Relay Fastly,3763,0.00
+v4,1210,Private Relay Fastly,3763,0.00
+v4,1220,Private Relay Fastly,3763,0.00
+v4,1230,Private Relay Fastly,3763,0.00
+v4,1240,Private Relay Fastly,3763,0.00
+v4,1250,Private Relay Fastly,3763,0.00
+v4,1260,Private Relay Fastly,3763,0.00
+v4,1270,Private Relay Fastly,3763,0.00
+v4,1280,Private Relay Fastly,3763,0.00
+v4,1290,Private Relay Fastly,3763,0.00
+v4,1300,Private Relay Fastly,3763,0.00
+v4,1310,Private Relay Fastly,3763,0.00
+v4,1320,Private Relay Fastly,3763,0.00
+v4,1330,Private Relay Fastly,3763,0.00
+v4,1340,Private Relay Fastly,3763,0.00
+v4,1350,Private Relay Fastly,3763,0.00
+v4,1360,Private Relay Fastly,3763,0.00
+v4,1370,Private Relay Fastly,3763,0.00
+v4,1380,Private Relay Fastly,3763,0.00
+v4,1390,Private Relay Fastly,3763,0.00
+v4,1400,Private Relay Fastly,3763,18.52
+v4,1410,Private Relay Fastly,3763,18.55
+v4,1420,Private Relay Fastly,3763,18.55
+v4,1430,Private Relay Fastly,3763,18.55
+v4,1440,Private Relay Fastly,3763,44.22
+v4,1450,Private Relay Fastly,3763,44.38
+v4,1460,Private Relay Fastly,3763,44.38
+v4,1200,Mullvad bridge,83,4.82
+v4,1210,Mullvad bridge,83,4.82
+v4,1220,Mullvad bridge,83,4.82
+v4,1230,Mullvad bridge,83,4.82
+v4,1240,Mullvad bridge,83,4.82
+v4,1250,Mullvad bridge,83,12.05
+v4,1260,Mullvad bridge,83,12.05
+v4,1270,Mullvad bridge,83,12.05
+v4,1280,Mullvad bridge,83,12.05
+v4,1290,Mullvad bridge,83,12.05
+v4,1300,Mullvad bridge,83,12.05
+v4,1310,Mullvad bridge,83,13.25
+v4,1320,Mullvad bridge,83,13.25
+v4,1330,Mullvad bridge,83,13.25
+v4,1340,Mullvad bridge,83,13.25
+v4,1350,Mullvad bridge,83,48.19
+v4,1360,Mullvad bridge,83,48.19
+v4,1370,Mullvad bridge,83,48.19
+v4,1380,Mullvad bridge,83,48.19
+v4,1390,Mullvad bridge,83,48.19
+v4,1400,Mullvad bridge,83,48.19
+v4,1410,Mullvad bridge,83,48.19
+v4,1420,Mullvad bridge,83,48.19
+v4,1430,Mullvad bridge,83,48.19
+v4,1440,Mullvad bridge,83,48.19
+v4,1450,Mullvad bridge,83,48.19
+v4,1460,Mullvad bridge,83,48.19
+v4,1200,Mullvad WireGuard (same /24 or /48),1672,4.13
+v4,1210,Mullvad WireGuard (same /24 or /48),1672,4.25
+v4,1220,Mullvad WireGuard (same /24 or /48),1672,4.25
+v4,1230,Mullvad WireGuard (same /24 or /48),1672,5.44
+v4,1240,Mullvad WireGuard (same /24 or /48),1672,5.44
+v4,1250,Mullvad WireGuard (same /24 or /48),1672,26.61
+v4,1260,Mullvad WireGuard (same /24 or /48),1672,26.79
+v4,1270,Mullvad WireGuard (same /24 or /48),1672,27.39
+v4,1280,Mullvad WireGuard (same /24 or /48),1672,27.63
+v4,1290,Mullvad WireGuard (same /24 or /48),1672,34.33
+v4,1300,Mullvad WireGuard (same /24 or /48),1672,34.33
+v4,1310,Mullvad WireGuard (same /24 or /48),1672,34.51
+v4,1320,Mullvad WireGuard (same /24 or /48),1672,34.57
+v4,1330,Mullvad WireGuard (same /24 or /48),1672,36.72
+v4,1340,Mullvad WireGuard (same /24 or /48),1672,51.67
+v4,1350,Mullvad WireGuard (same /24 or /48),1672,81.10
+v4,1360,Mullvad WireGuard (same /24 or /48),1672,81.28
+v4,1370,Mullvad WireGuard (same /24 or /48),1672,81.52
+v4,1380,Mullvad WireGuard (same /24 or /48),1672,81.52
+v4,1390,Mullvad WireGuard (same /24 or /48),1672,83.31
+v4,1400,Mullvad WireGuard (same /24 or /48),1672,83.31
+v4,1410,Mullvad WireGuard (same /24 or /48),1672,83.43
+v4,1420,Mullvad WireGuard (same /24 or /48),1672,83.43
+v4,1430,Mullvad WireGuard (same /24 or /48),1672,83.43
+v4,1440,Mullvad WireGuard (same /24 or /48),1672,83.43
+v4,1450,Mullvad WireGuard (same /24 or /48),1672,83.43
+v4,1460,Mullvad WireGuard (same /24 or /48),1672,83.43
+v4,1200,X4BNet VPN ranges,26768,0.03
+v4,1210,X4BNet VPN ranges,26768,0.03
+v4,1220,X4BNet VPN ranges,26768,0.05
+v4,1230,X4BNet VPN ranges,26768,0.15
+v4,1240,X4BNet VPN ranges,26768,0.15
+v4,1250,X4BNet VPN ranges,26768,4.06
+v4,1260,X4BNet VPN ranges,26768,4.17
+v4,1270,X4BNet VPN ranges,26768,4.22
+v4,1280,X4BNet VPN ranges,26768,4.22
+v4,1290,X4BNet VPN ranges,26768,4.32
+v4,1300,X4BNet VPN ranges,26768,4.32
+v4,1310,X4BNet VPN ranges,26768,4.40
+v4,1320,X4BNet VPN ranges,26768,4.43
+v4,1330,X4BNet VPN ranges,26768,4.51
+v4,1340,X4BNet VPN ranges,26768,12.92
+v4,1350,X4BNet VPN ranges,26768,13.61
+v4,1360,X4BNet VPN ranges,26768,13.84
+v4,1370,X4BNet VPN ranges,26768,14.85
+v4,1380,X4BNet VPN ranges,26768,14.86
+v4,1390,X4BNet VPN ranges,26768,17.58
+v4,1400,X4BNet VPN ranges,26768,20.22
+v4,1410,X4BNet VPN ranges,26768,20.40
+v4,1420,X4BNet VPN ranges,26768,20.40
+v4,1430,X4BNet VPN ranges,26768,20.40
+v4,1440,X4BNet VPN ranges,26768,24.03
+v4,1450,X4BNet VPN ranges,26768,24.05
+v4,1460,X4BNet VPN ranges,26768,24.05
+v6,1200,background (unlabelled),1347680,0.01
+v6,1210,background (unlabelled),1347680,0.02
+v6,1220,background (unlabelled),1347680,0.02
+v6,1230,background (unlabelled),1347680,0.75
+v6,1240,background (unlabelled),1347680,5.94
+v6,1250,background (unlabelled),1347680,7.74
+v6,1260,background (unlabelled),1347680,12.16
+v6,1270,background (unlabelled),1347680,12.17
+v6,1280,background (unlabelled),1347680,12.32
+v6,1290,background (unlabelled),1347680,15.81
+v6,1300,background (unlabelled),1347680,16.62
+v6,1310,background (unlabelled),1347680,27.63
+v6,1320,background (unlabelled),1347680,27.82
+v6,1330,background (unlabelled),1347680,28.56
+v6,1340,background (unlabelled),1347680,28.69
+v6,1350,background (unlabelled),1347680,33.77
+v6,1360,background (unlabelled),1347680,34.21
+v6,1370,background (unlabelled),1347680,37.47
+v6,1380,background (unlabelled),1347680,41.41
+v6,1390,background (unlabelled),1347680,46.71
+v6,1400,background (unlabelled),1347680,51.64
+v6,1410,background (unlabelled),1347680,52.86
+v6,1420,background (unlabelled),1347680,54.92
+v6,1430,background (unlabelled),1347680,57.96
+v6,1440,background (unlabelled),1347680,68.03
+v6,1450,background (unlabelled),1347680,100.00
+v6,1460,background (unlabelled),1347680,100.00
+v6,1200,Private Relay (all),41457,0.00
+v6,1210,Private Relay (all),41457,0.00
+v6,1220,Private Relay (all),41457,0.00
+v6,1230,Private Relay (all),41457,30.04
+v6,1240,Private Relay (all),41457,30.04
+v6,1250,Private Relay (all),41457,30.04
+v6,1260,Private Relay (all),41457,30.04
+v6,1270,Private Relay (all),41457,30.04
+v6,1280,Private Relay (all),41457,30.04
+v6,1290,Private Relay (all),41457,30.04
+v6,1300,Private Relay (all),41457,30.04
+v6,1310,Private Relay (all),41457,30.04
+v6,1320,Private Relay (all),41457,30.04
+v6,1330,Private Relay (all),41457,30.04
+v6,1340,Private Relay (all),41457,30.04
+v6,1350,Private Relay (all),41457,30.04
+v6,1360,Private Relay (all),41457,30.04
+v6,1370,Private Relay (all),41457,83.27
+v6,1380,Private Relay (all),41457,83.27
+v6,1390,Private Relay (all),41457,83.27
+v6,1400,Private Relay (all),41457,83.27
+v6,1410,Private Relay (all),41457,83.27
+v6,1420,Private Relay (all),41457,83.27
+v6,1430,Private Relay (all),41457,83.27
+v6,1440,Private Relay (all),41457,83.27
+v6,1450,Private Relay (all),41457,100.00
+v6,1460,Private Relay (all),41457,100.00
+v6,1200,Private Relay Cloudflare,22068,0.00
+v6,1210,Private Relay Cloudflare,22068,0.00
+v6,1220,Private Relay Cloudflare,22068,0.00
+v6,1230,Private Relay Cloudflare,22068,0.00
+v6,1240,Private Relay Cloudflare,22068,0.00
+v6,1250,Private Relay Cloudflare,22068,0.00
+v6,1260,Private Relay Cloudflare,22068,0.00
+v6,1270,Private Relay Cloudflare,22068,0.00
+v6,1280,Private Relay Cloudflare,22068,0.00
+v6,1290,Private Relay Cloudflare,22068,0.00
+v6,1300,Private Relay Cloudflare,22068,0.00
+v6,1310,Private Relay Cloudflare,22068,0.00
+v6,1320,Private Relay Cloudflare,22068,0.00
+v6,1330,Private Relay Cloudflare,22068,0.00
+v6,1340,Private Relay Cloudflare,22068,0.00
+v6,1350,Private Relay Cloudflare,22068,0.00
+v6,1360,Private Relay Cloudflare,22068,0.00
+v6,1370,Private Relay Cloudflare,22068,100.00
+v6,1380,Private Relay Cloudflare,22068,100.00
+v6,1390,Private Relay Cloudflare,22068,100.00
+v6,1400,Private Relay Cloudflare,22068,100.00
+v6,1410,Private Relay Cloudflare,22068,100.00
+v6,1420,Private Relay Cloudflare,22068,100.00
+v6,1430,Private Relay Cloudflare,22068,100.00
+v6,1440,Private Relay Cloudflare,22068,100.00
+v6,1450,Private Relay Cloudflare,22068,100.00
+v6,1460,Private Relay Cloudflare,22068,100.00
+v6,1200,Private Relay Akamai,6937,0.00
+v6,1210,Private Relay Akamai,6937,0.00
+v6,1220,Private Relay Akamai,6937,0.00
+v6,1230,Private Relay Akamai,6937,0.00
+v6,1240,Private Relay Akamai,6937,0.00
+v6,1250,Private Relay Akamai,6937,0.00
+v6,1260,Private Relay Akamai,6937,0.00
+v6,1270,Private Relay Akamai,6937,0.00
+v6,1280,Private Relay Akamai,6937,0.00
+v6,1290,Private Relay Akamai,6937,0.00
+v6,1300,Private Relay Akamai,6937,0.00
+v6,1310,Private Relay Akamai,6937,0.00
+v6,1320,Private Relay Akamai,6937,0.00
+v6,1330,Private Relay Akamai,6937,0.00
+v6,1340,Private Relay Akamai,6937,0.00
+v6,1350,Private Relay Akamai,6937,0.00
+v6,1360,Private Relay Akamai,6937,0.00
+v6,1370,Private Relay Akamai,6937,0.00
+v6,1380,Private Relay Akamai,6937,0.00
+v6,1390,Private Relay Akamai,6937,0.00
+v6,1400,Private Relay Akamai,6937,0.00
+v6,1410,Private Relay Akamai,6937,0.00
+v6,1420,Private Relay Akamai,6937,0.00
+v6,1430,Private Relay Akamai,6937,0.00
+v6,1440,Private Relay Akamai,6937,0.00
+v6,1450,Private Relay Akamai,6937,100.00
+v6,1460,Private Relay Akamai,6937,100.00
+v6,1200,Private Relay Fastly,12452,0.00
+v6,1210,Private Relay Fastly,12452,0.00
+v6,1220,Private Relay Fastly,12452,0.00
+v6,1230,Private Relay Fastly,12452,100.00
+v6,1240,Private Relay Fastly,12452,100.00
+v6,1250,Private Relay Fastly,12452,100.00
+v6,1260,Private Relay Fastly,12452,100.00
+v6,1270,Private Relay Fastly,12452,100.00
+v6,1280,Private Relay Fastly,12452,100.00
+v6,1290,Private Relay Fastly,12452,100.00
+v6,1300,Private Relay Fastly,12452,100.00
+v6,1310,Private Relay Fastly,12452,100.00
+v6,1320,Private Relay Fastly,12452,100.00
+v6,1330,Private Relay Fastly,12452,100.00
+v6,1340,Private Relay Fastly,12452,100.00
+v6,1350,Private Relay Fastly,12452,100.00
+v6,1360,Private Relay Fastly,12452,100.00
+v6,1370,Private Relay Fastly,12452,100.00
+v6,1380,Private Relay Fastly,12452,100.00
+v6,1390,Private Relay Fastly,12452,100.00
+v6,1400,Private Relay Fastly,12452,100.00
+v6,1410,Private Relay Fastly,12452,100.00
+v6,1420,Private Relay Fastly,12452,100.00
+v6,1430,Private Relay Fastly,12452,100.00
+v6,1440,Private Relay Fastly,12452,100.00
+v6,1450,Private Relay Fastly,12452,100.00
+v6,1460,Private Relay Fastly,12452,100.00
+v6,1200,Mullvad bridge,114,7.02
+v6,1210,Mullvad bridge,114,7.02
+v6,1220,Mullvad bridge,114,7.02
+v6,1230,Mullvad bridge,114,32.46
+v6,1240,Mullvad bridge,114,32.46
+v6,1250,Mullvad bridge,114,38.60
+v6,1260,Mullvad bridge,114,47.37
+v6,1270,Mullvad bridge,114,48.25
+v6,1280,Mullvad bridge,114,48.25
+v6,1290,Mullvad bridge,114,48.25
+v6,1300,Mullvad bridge,114,48.25
+v6,1310,Mullvad bridge,114,50.00
+v6,1320,Mullvad bridge,114,51.75
+v6,1330,Mullvad bridge,114,53.51
+v6,1340,Mullvad bridge,114,53.51
+v6,1350,Mullvad bridge,114,53.51
+v6,1360,Mullvad bridge,114,53.51
+v6,1370,Mullvad bridge,114,54.39
+v6,1380,Mullvad bridge,114,54.39
+v6,1390,Mullvad bridge,114,54.39
+v6,1400,Mullvad bridge,114,54.39
+v6,1410,Mullvad bridge,114,54.39
+v6,1420,Mullvad bridge,114,54.39
+v6,1430,Mullvad bridge,114,54.39
+v6,1440,Mullvad bridge,114,54.39
+v6,1450,Mullvad bridge,114,100.00
+v6,1460,Mullvad bridge,114,100.00
+v6,1200,Mullvad WireGuard (same /24 or /48),699,1.86
+v6,1210,Mullvad WireGuard (same /24 or /48),699,2.15
+v6,1220,Mullvad WireGuard (same /24 or /48),699,2.15
+v6,1230,Mullvad WireGuard (same /24 or /48),699,63.38
+v6,1240,Mullvad WireGuard (same /24 or /48),699,63.38
+v6,1250,Mullvad WireGuard (same /24 or /48),699,64.52
+v6,1260,Mullvad WireGuard (same /24 or /48),699,64.52
+v6,1270,Mullvad WireGuard (same /24 or /48),699,72.53
+v6,1280,Mullvad WireGuard (same /24 or /48),699,72.53
+v6,1290,Mullvad WireGuard (same /24 or /48),699,72.82
+v6,1300,Mullvad WireGuard (same /24 or /48),699,72.82
+v6,1310,Mullvad WireGuard (same /24 or /48),699,74.25
+v6,1320,Mullvad WireGuard (same /24 or /48),699,74.39
+v6,1330,Mullvad WireGuard (same /24 or /48),699,82.55
+v6,1340,Mullvad WireGuard (same /24 or /48),699,82.55
+v6,1350,Mullvad WireGuard (same /24 or /48),699,82.55
+v6,1360,Mullvad WireGuard (same /24 or /48),699,82.55
+v6,1370,Mullvad WireGuard (same /24 or /48),699,83.83
+v6,1380,Mullvad WireGuard (same /24 or /48),699,83.83
+v6,1390,Mullvad WireGuard (same /24 or /48),699,84.12
+v6,1400,Mullvad WireGuard (same /24 or /48),699,84.12
+v6,1410,Mullvad WireGuard (same /24 or /48),699,84.12
+v6,1420,Mullvad WireGuard (same /24 or /48),699,84.12
+v6,1430,Mullvad WireGuard (same /24 or /48),699,84.12
+v6,1440,Mullvad WireGuard (same /24 or /48),699,84.12
+v6,1450,Mullvad WireGuard (same /24 or /48),699,100.00
+v6,1460,Mullvad WireGuard (same /24 or /48),699,100.00

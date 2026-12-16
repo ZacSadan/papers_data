@@ -1,0 +1,331 @@
+v6,label,asn,as_name,mss,tests,tests_cap10
+false,mullvad_bridge:entry:same_net,9009,M247 Ltd,1240,4,4
+false,mullvad_bridge:entry:same_net,9009,M247 Ltd,1308,1,1
+false,mullvad_bridge:entry:same_net,9009,M247 Ltd,1340,1,1
+false,mullvad_bridge:entry:same_net,9009,M247 Ltd,1460,47,43
+false,mullvad_bridge:entry:same_net,39351,31173 Services AB,1180,4,4
+false,mullvad_bridge:entry:same_net,39351,31173 Services AB,1240,2,2
+false,mullvad_bridge:entry:same_net,39351,31173 Services AB,1340,29,28
+false,mullvad_wireguard:entry:same_net,1030,GONET,1120,5,5
+false,mullvad_wireguard:entry:same_net,1030,GONET,1240,5,5
+false,mullvad_wireguard:entry:same_net,1030,GONET,1265,1,1
+false,mullvad_wireguard:entry:same_net,1030,GONET,1340,13,13
+false,mullvad_wireguard:entry:same_net,3170,Galatea FHU Dominik Budzowski,1340,1,1
+false,mullvad_wireguard:entry:same_net,9009,M247 Ltd,536,1,1
+false,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1080,1,1
+false,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1120,1,1
+false,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1160,1,1
+false,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1180,3,3
+false,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1220,3,3
+false,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1225,2,2
+false,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1240,77,77
+false,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1273,4,4
+false,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1280,17,17
+false,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1285,9,9
+false,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1286,1,1
+false,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1320,9,9
+false,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1330,6,6
+false,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1340,100,100
+false,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1360,1,1
+false,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1380,6,6
+false,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1400,2,2
+false,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1460,50,50
+false,mullvad_wireguard:entry:same_net,9312,xTom Hong Kong Limited,1180,2,2
+false,mullvad_wireguard:entry:same_net,9312,xTom Hong Kong Limited,1240,1,1
+false,mullvad_wireguard:entry:same_net,9312,xTom Hong Kong Limited,1260,2,2
+false,mullvad_wireguard:entry:same_net,9312,xTom Hong Kong Limited,1285,4,4
+false,mullvad_wireguard:entry:same_net,9312,xTom Hong Kong Limited,1320,1,1
+false,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",580,3,3
+false,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",860,1,1
+false,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",1100,1,1
+false,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",1120,1,1
+false,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",1200,1,1
+false,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",1220,5,5
+false,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",1225,1,1
+false,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",1240,85,77
+false,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",1241,2,2
+false,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",1280,11,11
+false,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",1285,13,13
+false,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",1286,4,4
+false,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",1300,2,2
+false,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",1320,3,3
+false,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",1340,171,149
+false,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",1460,1,1
+false,mullvad_wireguard:entry:same_net,17243,BRTRC,1280,1,1
+false,mullvad_wireguard:entry:same_net,17243,BRTRC,1340,7,7
+false,mullvad_wireguard:entry:same_net,21859,Zenlayer Inc,1100,1,1
+false,mullvad_wireguard:entry:same_net,21859,Zenlayer Inc,1120,5,5
+false,mullvad_wireguard:entry:same_net,21859,Zenlayer Inc,1180,1,1
+false,mullvad_wireguard:entry:same_net,21859,Zenlayer Inc,1240,9,9
+false,mullvad_wireguard:entry:same_net,21859,Zenlayer Inc,1280,3,3
+false,mullvad_wireguard:entry:same_net,21859,Zenlayer Inc,1285,1,1
+false,mullvad_wireguard:entry:same_net,21859,Zenlayer Inc,1286,1,1
+false,mullvad_wireguard:entry:same_net,21859,Zenlayer Inc,1340,10,10
+false,mullvad_wireguard:entry:same_net,23959,Owl Limited,1240,8,8
+false,mullvad_wireguard:entry:same_net,23959,Owl Limited,1280,1,1
+false,mullvad_wireguard:entry:same_net,23959,Owl Limited,1285,1,1
+false,mullvad_wireguard:entry:same_net,25737,TechSpace Inc.,1024,5,5
+false,mullvad_wireguard:entry:same_net,30671,Helicopter Association International,1240,2,2
+false,mullvad_wireguard:entry:same_net,30671,Helicopter Association International,1285,1,1
+false,mullvad_wireguard:entry:same_net,32727,SB Professional Services,1240,2,2
+false,mullvad_wireguard:entry:same_net,32727,SB Professional Services,1340,6,6
+false,mullvad_wireguard:entry:same_net,39351,31173 Services AB,1180,5,5
+false,mullvad_wireguard:entry:same_net,39351,31173 Services AB,1220,2,2
+false,mullvad_wireguard:entry:same_net,39351,31173 Services AB,1240,13,13
+false,mullvad_wireguard:entry:same_net,39351,31173 Services AB,1260,1,1
+false,mullvad_wireguard:entry:same_net,39351,31173 Services AB,1265,3,3
+false,mullvad_wireguard:entry:same_net,39351,31173 Services AB,1280,5,5
+false,mullvad_wireguard:entry:same_net,39351,31173 Services AB,1285,1,1
+false,mullvad_wireguard:entry:same_net,39351,31173 Services AB,1340,33,33
+false,mullvad_wireguard:entry:same_net,43357,Owl Limited,536,1,1
+false,mullvad_wireguard:entry:same_net,43357,Owl Limited,1240,13,13
+false,mullvad_wireguard:entry:same_net,43357,Owl Limited,1280,1,1
+false,mullvad_wireguard:entry:same_net,43357,Owl Limited,1320,9,9
+false,mullvad_wireguard:entry:same_net,43357,Owl Limited,1340,20,20
+false,mullvad_wireguard:entry:same_net,50304,Blix Solutions AS,1240,2,2
+false,mullvad_wireguard:entry:same_net,50304,Blix Solutions AS,1285,1,1
+false,mullvad_wireguard:entry:same_net,50304,Blix Solutions AS,1340,9,9
+false,mullvad_wireguard:entry:same_net,60068,Datacamp Limited,1240,5,5
+false,mullvad_wireguard:entry:same_net,60068,Datacamp Limited,1285,2,2
+false,mullvad_wireguard:entry:same_net,60068,Datacamp Limited,1320,3,3
+false,mullvad_wireguard:entry:same_net,60068,Datacamp Limited,1340,3,3
+false,mullvad_wireguard:entry:same_net,60068,Datacamp Limited,1460,3,3
+false,mullvad_wireguard:entry:same_net,136557,Host Universal Pty Ltd,1220,1,1
+false,mullvad_wireguard:entry:same_net,136557,Host Universal Pty Ltd,1240,8,8
+false,mullvad_wireguard:entry:same_net,136557,Host Universal Pty Ltd,1285,15,10
+false,mullvad_wireguard:entry:same_net,136557,Host Universal Pty Ltd,1340,9,9
+false,mullvad_wireguard:entry:same_net,136557,Host Universal Pty Ltd,1380,2,2
+false,mullvad_wireguard:entry:same_net,136557,Host Universal Pty Ltd,1460,8,8
+false,mullvad_wireguard:entry:same_net,197706,Keminet Ltd.,1160,1,1
+false,mullvad_wireguard:entry:same_net,197706,Keminet Ltd.,1220,1,1
+false,mullvad_wireguard:entry:same_net,197706,Keminet Ltd.,1240,3,3
+false,mullvad_wireguard:entry:same_net,197706,Keminet Ltd.,1280,2,2
+false,mullvad_wireguard:entry:same_net,197706,Keminet Ltd.,1286,2,2
+false,mullvad_wireguard:entry:same_net,197706,Keminet Ltd.,1340,9,9
+false,mullvad_wireguard:entry:same_net,197854,Home Broker Nieruchomosci S.A.,1180,1,1
+false,mullvad_wireguard:entry:same_net,197854,Home Broker Nieruchomosci S.A.,1240,2,2
+false,mullvad_wireguard:entry:same_net,197854,Home Broker Nieruchomosci S.A.,1265,1,1
+false,mullvad_wireguard:entry:same_net,197854,Home Broker Nieruchomosci S.A.,1320,2,2
+false,mullvad_wireguard:entry:same_net,197854,Home Broker Nieruchomosci S.A.,1340,4,4
+false,mullvad_wireguard:entry:same_net,212238,,1100,4,4
+false,mullvad_wireguard:entry:same_net,212238,,1120,2,2
+false,mullvad_wireguard:entry:same_net,212238,,1180,4,4
+false,mullvad_wireguard:entry:same_net,212238,,1200,1,1
+false,mullvad_wireguard:entry:same_net,212238,,1220,5,5
+false,mullvad_wireguard:entry:same_net,212238,,1240,118,116
+false,mullvad_wireguard:entry:same_net,212238,,1245,3,3
+false,mullvad_wireguard:entry:same_net,212238,,1250,1,1
+false,mullvad_wireguard:entry:same_net,212238,,1258,2,2
+false,mullvad_wireguard:entry:same_net,212238,,1260,1,1
+false,mullvad_wireguard:entry:same_net,212238,,1265,1,1
+false,mullvad_wireguard:entry:same_net,212238,,1280,10,10
+false,mullvad_wireguard:entry:same_net,212238,,1285,7,7
+false,mullvad_wireguard:entry:same_net,212238,,1286,1,1
+false,mullvad_wireguard:entry:same_net,212238,,1300,1,1
+false,mullvad_wireguard:entry:same_net,212238,,1310,1,1
+false,mullvad_wireguard:entry:same_net,212238,,1320,3,3
+false,mullvad_wireguard:entry:same_net,212238,,1324,3,3
+false,mullvad_wireguard:entry:same_net,212238,,1330,246,244
+false,mullvad_wireguard:entry:same_net,212238,,1340,106,106
+false,mullvad_wireguard:entry:same_net,212238,,1352,3,3
+false,mullvad_wireguard:entry:same_net,212238,,1360,3,3
+false,mullvad_wireguard:entry:same_net,212238,,1380,19,19
+false,mullvad_wireguard:entry:same_net,212238,,1384,1,1
+false,mullvad_wireguard:entry:same_net,212238,,1460,217,215
+false,mullvad_wireguard:entry:same_net,394256,Tech Futures Interactive Inc.,1240,1,1
+false,mullvad_wireguard:entry:same_net,394256,Tech Futures Interactive Inc.,1285,1,1
+false,mullvad_wireguard:entry:same_net,394256,Tech Futures Interactive Inc.,1320,2,2
+false,mullvad_wireguard:entry:same_net,394256,Tech Futures Interactive Inc.,1340,8,8
+false,mullvad_wireguard:entry:same_net,394256,Tech Futures Interactive Inc.,1380,2,2
+false,mullvad_wireguard:entry:same_net,397668,,1024,11,11
+false,mullvad_wireguard:entry:same_net,399737,,1024,7,7
+false,mullvad_wireguard:entry:same_net,399935,,1240,2,2
+false,mullvad_wireguard:entry:same_net,399935,,1340,3,3
+false,mullvad_wireguard:entry:same_net,400882,,1020,1,1
+false,mullvad_wireguard:entry:same_net,400882,,1240,3,3
+false,mullvad_wireguard:entry:same_net,400882,,1280,1,1
+false,mullvad_wireguard:entry:same_net,400882,,1320,1,1
+false,mullvad_wireguard:entry:same_net,400882,,1340,2,2
+false,x4bnet_vpn:range:exact,,,1460,1,1
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1060,1,1
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1212,3,3
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1220,11,11
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1240,405,388
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1250,2,2
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1258,6,5
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1260,13,13
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1280,16,16
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1286,2,2
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1300,1,1
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1310,4,4
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1320,1,1
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1324,1,0
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1326,3,3
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1328,2,2
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1330,623,619
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1336,2,2
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1338,8,8
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1340,40,30
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1352,3,3
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1355,28,10
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1356,2,2
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1358,10,10
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1359,5,5
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1360,71,71
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1361,19,19
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1380,188,181
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1385,2,2
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1386,1,1
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1400,12,12
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,1460,1951,1823
+false,x4bnet_vpn:range:exact,13335,"Cloudflare, Inc.",1380,203,200
+false,x4bnet_vpn:range:exact,25369,Hydra Communications Ltd,1460,2,2
+false,x4bnet_vpn:range:exact,32489,Amanah Tech Inc.,1460,2,2
+false,x4bnet_vpn:range:exact,36183,"Akamai Technologies, Inc.",1460,316,316
+false,x4bnet_vpn:range:exact,43350,NForce Entertainment B.V.,1460,6,6
+false,x4bnet_vpn:range:exact,46475,"Limestone Networks, Inc.",1460,1,1
+false,x4bnet_vpn:range:exact,46868,VPNET INC,1434,2,2
+false,x4bnet_vpn:range:exact,49981,WorldStream B.V.,1460,14,14
+false,x4bnet_vpn:range:exact,54113,Fastly,1392,6,6
+false,x4bnet_vpn:range:exact,54113,Fastly,1396,1039,691
+false,x4bnet_vpn:range:exact,54113,Fastly,1400,2,1
+false,x4bnet_vpn:range:exact,54113,Fastly,1436,1472,966
+false,x4bnet_vpn:range:exact,54113,Fastly,1440,6,6
+false,x4bnet_vpn:range:exact,54113,Fastly,1460,2848,2093
+false,x4bnet_vpn:range:exact,60068,Datacamp Limited,1460,5,5
+false,x4bnet_vpn:range:exact,62240,Clouvider Limited,1460,1,1
+false,x4bnet_vpn:range:exact,63023,GTHost,1460,1,1
+false,x4bnet_vpn:range:exact,136557,Host Universal Pty Ltd,1460,22,19
+false,x4bnet_vpn:range:exact,136787,TEFINCOM S.A.,1240,1,1
+false,x4bnet_vpn:range:exact,136787,TEFINCOM S.A.,1310,1,1
+false,x4bnet_vpn:range:exact,136787,TEFINCOM S.A.,1460,3911,3824
+false,x4bnet_vpn:range:exact,197706,Keminet Ltd.,1460,2,2
+false,x4bnet_vpn:range:exact,199218,SAS Neo Services,1240,28,28
+false,x4bnet_vpn:range:exact,199218,SAS Neo Services,1352,6,6
+false,x4bnet_vpn:range:exact,199218,SAS Neo Services,1360,7,7
+false,x4bnet_vpn:range:exact,199218,SAS Neo Services,1380,18,18
+false,x4bnet_vpn:range:exact,199218,SAS Neo Services,1460,388,364
+false,x4bnet_vpn:range:exact,206092,Security Firewall Limited,1460,2,2
+false,x4bnet_vpn:range:exact,206804,ESTNOC-GLOBAL,1460,1,1
+false,x4bnet_vpn:range:exact,207137,LEXELL MICHAL SZYDLOWSKI,1460,1103,1095
+false,x4bnet_vpn:range:exact,207957,,1240,1,1
+false,x4bnet_vpn:range:exact,207957,,1300,6,6
+false,x4bnet_vpn:range:exact,207957,,1336,3,3
+false,x4bnet_vpn:range:exact,207957,,1460,2,2
+false,x4bnet_vpn:range:exact,208172,,1220,1,1
+false,x4bnet_vpn:range:exact,208172,,1240,4,4
+false,x4bnet_vpn:range:exact,208172,,1380,4,4
+false,x4bnet_vpn:range:exact,208172,,1460,1198,1062
+false,x4bnet_vpn:range:exact,209103,,1460,4,4
+false,x4bnet_vpn:range:exact,209854,,1330,670,652
+false,x4bnet_vpn:range:exact,209854,,1460,175,175
+false,x4bnet_vpn:range:exact,212238,,960,1,1
+false,x4bnet_vpn:range:exact,212238,,1060,4,4
+false,x4bnet_vpn:range:exact,212238,,1103,1,1
+false,x4bnet_vpn:range:exact,212238,,1131,1,1
+false,x4bnet_vpn:range:exact,212238,,1210,2,2
+false,x4bnet_vpn:range:exact,212238,,1220,15,15
+false,x4bnet_vpn:range:exact,212238,,1240,631,625
+false,x4bnet_vpn:range:exact,212238,,1250,21,21
+false,x4bnet_vpn:range:exact,212238,,1260,1,1
+false,x4bnet_vpn:range:exact,212238,,1280,1,1
+false,x4bnet_vpn:range:exact,212238,,1284,2,2
+false,x4bnet_vpn:range:exact,212238,,1289,7,7
+false,x4bnet_vpn:range:exact,212238,,1300,18,13
+false,x4bnet_vpn:range:exact,212238,,1304,1,1
+false,x4bnet_vpn:range:exact,212238,,1310,3,3
+false,x4bnet_vpn:range:exact,212238,,1320,4,4
+false,x4bnet_vpn:range:exact,212238,,1324,6,6
+false,x4bnet_vpn:range:exact,212238,,1327,5,5
+false,x4bnet_vpn:range:exact,212238,,1330,971,964
+false,x4bnet_vpn:range:exact,212238,,1336,3,3
+false,x4bnet_vpn:range:exact,212238,,1340,10,10
+false,x4bnet_vpn:range:exact,212238,,1346,8,8
+false,x4bnet_vpn:range:exact,212238,,1347,2,2
+false,x4bnet_vpn:range:exact,212238,,1352,3,3
+false,x4bnet_vpn:range:exact,212238,,1358,8,8
+false,x4bnet_vpn:range:exact,212238,,1360,175,175
+false,x4bnet_vpn:range:exact,212238,,1374,1,1
+false,x4bnet_vpn:range:exact,212238,,1380,305,303
+false,x4bnet_vpn:range:exact,212238,,1385,1,1
+false,x4bnet_vpn:range:exact,212238,,1386,18,18
+false,x4bnet_vpn:range:exact,212238,,1390,4,4
+false,x4bnet_vpn:range:exact,212238,,1399,6,6
+false,x4bnet_vpn:range:exact,212238,,1400,35,35
+false,x4bnet_vpn:range:exact,212238,,1436,8,5
+false,x4bnet_vpn:range:exact,212238,,1460,9787,9511
+false,x4bnet_vpn:range:exact,215224,,1460,3,3
+false,x4bnet_vpn:range:exact,398391,,1340,141,135
+false,x4bnet_vpn:range:exact,398391,,1353,14,14
+true,mullvad_bridge:entry:same_net,9009,M247 Ltd,1179,1,1
+true,mullvad_bridge:entry:same_net,9009,M247 Ltd,1192,7,7
+true,mullvad_bridge:entry:same_net,9009,M247 Ltd,1220,29,29
+true,mullvad_bridge:entry:same_net,9009,M247 Ltd,1240,7,7
+true,mullvad_bridge:entry:same_net,9009,M247 Ltd,1252,21,10
+true,mullvad_bridge:entry:same_net,9009,M247 Ltd,1260,1,1
+true,mullvad_bridge:entry:same_net,9009,M247 Ltd,1306,2,2
+true,mullvad_bridge:entry:same_net,9009,M247 Ltd,1310,2,2
+true,mullvad_bridge:entry:same_net,9009,M247 Ltd,1320,2,2
+true,mullvad_bridge:entry:same_net,9009,M247 Ltd,1360,1,1
+true,mullvad_bridge:entry:same_net,9009,M247 Ltd,1440,55,52
+true,mullvad_wireguard:entry:same_net,1030,GONET,1220,3,3
+true,mullvad_wireguard:entry:same_net,1030,GONET,1260,1,1
+true,mullvad_wireguard:entry:same_net,1030,GONET,1320,3,3
+true,mullvad_wireguard:entry:same_net,6233,Netrus,1220,3,3
+true,mullvad_wireguard:entry:same_net,6233,Netrus,1440,4,4
+true,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1220,293,234
+true,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1225,1,1
+true,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1240,8,8
+true,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1260,8,7
+true,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1266,2,2
+true,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1320,7,7
+true,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1360,4,4
+true,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1366,1,1
+true,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1380,2,2
+true,mullvad_wireguard:entry:same_net,9009,M247 Ltd,1440,101,99
+true,mullvad_wireguard:entry:same_net,9312,xTom Hong Kong Limited,1220,3,3
+true,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",1200,2,2
+true,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",1220,66,66
+true,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",1260,19,19
+true,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",1280,1,1
+true,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",1300,6,6
+true,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",1310,1,1
+true,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",1320,16,16
+true,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",1440,5,5
+true,mullvad_wireguard:entry:same_net,17243,BRTRC,1220,1,1
+true,mullvad_wireguard:entry:same_net,21859,Zenlayer Inc,1220,15,15
+true,mullvad_wireguard:entry:same_net,21859,Zenlayer Inc,1260,1,1
+true,mullvad_wireguard:entry:same_net,23959,Owl Limited,1220,2,2
+true,mullvad_wireguard:entry:same_net,30671,Helicopter Association International,1220,3,3
+true,mullvad_wireguard:entry:same_net,39351,31173 Services AB,1220,10,10
+true,mullvad_wireguard:entry:same_net,39351,31173 Services AB,1260,3,3
+true,mullvad_wireguard:entry:same_net,39351,31173 Services AB,1300,1,1
+true,mullvad_wireguard:entry:same_net,39351,31173 Services AB,1320,3,3
+true,mullvad_wireguard:entry:same_net,43357,Owl Limited,1024,13,13
+true,mullvad_wireguard:entry:same_net,43357,Owl Limited,1220,15,15
+true,mullvad_wireguard:entry:same_net,43357,Owl Limited,1260,1,1
+true,mullvad_wireguard:entry:same_net,43357,Owl Limited,1320,2,2
+true,mullvad_wireguard:entry:same_net,51852,Private Layer INC,1220,2,2
+true,mullvad_wireguard:entry:same_net,51852,Private Layer INC,1280,1,1
+true,mullvad_wireguard:entry:same_net,51852,Private Layer INC,1300,1,1
+true,mullvad_wireguard:entry:same_net,51852,Private Layer INC,1320,1,1
+true,mullvad_wireguard:entry:same_net,60068,Datacamp Limited,1220,56,54
+true,mullvad_wireguard:entry:same_net,60068,Datacamp Limited,1260,11,11
+true,mullvad_wireguard:entry:same_net,60068,Datacamp Limited,1266,4,4
+true,mullvad_wireguard:entry:same_net,60068,Datacamp Limited,1300,1,1
+true,mullvad_wireguard:entry:same_net,60068,Datacamp Limited,1320,40,23
+true,mullvad_wireguard:entry:same_net,136557,Host Universal Pty Ltd,1220,3,3
+true,mullvad_wireguard:entry:same_net,136557,Host Universal Pty Ltd,1260,2,2
+true,mullvad_wireguard:entry:same_net,136557,Host Universal Pty Ltd,1320,1,1
+true,mullvad_wireguard:entry:same_net,136557,Host Universal Pty Ltd,1360,3,3
+true,mullvad_wireguard:entry:same_net,136557,Host Universal Pty Ltd,1440,3,3
+true,mullvad_wireguard:entry:same_net,212238,,1220,6,6
+true,mullvad_wireguard:entry:same_net,212238,,1260,2,2
+true,mullvad_wireguard:entry:same_net,212238,,1300,1,1
+true,mullvad_wireguard:entry:same_net,394256,Tech Futures Interactive Inc.,1220,3,3
+true,mullvad_wireguard:entry:same_net,394256,Tech Futures Interactive Inc.,1260,2,2
+true,mullvad_wireguard:entry:same_net,394256,Tech Futures Interactive Inc.,1360,1,1
+true,mullvad_wireguard:entry:same_net,399935,,1220,1,1
+true,mullvad_wireguard:entry:same_net,399935,,1260,1,1
+true,mullvad_wireguard:entry:same_net,399935,,1320,1,1
+true,mullvad_wireguard:entry:same_net,400882,,1220,3,3

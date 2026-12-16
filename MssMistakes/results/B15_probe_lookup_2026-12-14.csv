@@ -1,0 +1,177 @@
+grp,found_as,connections,top_as_name,top_client_name,top_mss,median_download_ms
+large_file_gt100kB,download,48,"{
+  ""top_as_name"": [{
+    ""value"": ""Microsoft Corporation"",
+    ""count"": ""6""
+  }, {
+    ""value"": ""Comcast Cable Communications, LLC"",
+    ""count"": ""6""
+  }, {
+    ""value"": ""AT\u0026T Services, Inc."",
+    ""count"": ""6""
+  }]
+}","{
+  ""top_client_name"": [{
+    ""value"": ""ist"",
+    ""count"": ""24""
+  }, {
+    ""value"": ""hrb-speedtest"",
+    ""count"": ""17""
+  }, {
+    ""value"": ""ndt7-android"",
+    ""count"": ""2""
+  }]
+}","{
+  ""top_mss"": [{
+    ""value"": ""1420"",
+    ""count"": ""28""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""9""
+  }, {
+    ""value"": ""1398"",
+    ""count"": ""6""
+  }]
+}",10031
+large_file_gt100kB,upload,41,"{
+  ""top_as_name"": [{
+    ""value"": ""AT\u0026T Services, Inc."",
+    ""count"": ""8""
+  }, {
+    ""value"": ""Microsoft Corporation"",
+    ""count"": ""5""
+  }, {
+    ""value"": ""Comcast Cable Communications, LLC"",
+    ""count"": ""5""
+  }]
+}","{
+  ""top_client_name"": [{
+    ""value"": ""ist"",
+    ""count"": ""18""
+  }, {
+    ""value"": ""hrb-speedtest"",
+    ""count"": ""16""
+  }, {
+    ""value"": ""fing-mlab-ndt7"",
+    ""count"": ""2""
+  }]
+}","{
+  ""top_mss"": [{
+    ""value"": null,
+    ""count"": ""41""
+  }]
+}",
+no_syn,upload,1,"{
+  ""top_as_name"": [{
+    ""value"": ""T-Mobile USA, Inc."",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client_name"": [{
+    ""value"": ""ist"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_mss"": [{
+    ""value"": null,
+    ""count"": ""1""
+  }]
+}",
+other_small,download,9,"{
+  ""top_as_name"": [{
+    ""value"": ""Time Warner Cable Internet LLC"",
+    ""count"": ""3""
+  }, {
+    ""value"": ""Comcast Cable Communications, LLC"",
+    ""count"": ""3""
+  }, {
+    ""value"": ""T-Mobile USA, Inc."",
+    ""count"": ""2""
+  }]
+}","{
+  ""top_client_name"": [{
+    ""value"": ""ist"",
+    ""count"": ""9""
+  }]
+}","{
+  ""top_mss"": [{
+    ""value"": ""1420"",
+    ""count"": ""4""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""3""
+  }, {
+    ""value"": ""1376"",
+    ""count"": ""1""
+  }]
+}",4558
+other_small,not_in_ndt7,87,"{
+  ""top_as_name"": [{
+    ""value"": null,
+    ""count"": ""87""
+  }]
+}","{
+  ""top_client_name"": [{
+    ""value"": null,
+    ""count"": ""87""
+  }]
+}","{
+  ""top_mss"": [{
+    ""value"": null,
+    ""count"": ""87""
+  }]
+}",
+other_small,upload,8,"{
+  ""top_as_name"": [{
+    ""value"": ""Space Exploration Technologies Corporation"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""Comcast Cable Communications, LLC"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""T-Mobile USA, Inc."",
+    ""count"": ""2""
+  }]
+}","{
+  ""top_client_name"": [{
+    ""value"": ""ist"",
+    ""count"": ""8""
+  }]
+}","{
+  ""top_mss"": [{
+    ""value"": null,
+    ""count"": ""8""
+  }]
+}",
+probe_v4_mss1420_win42600,not_in_ndt7,96,"{
+  ""top_as_name"": [{
+    ""value"": null,
+    ""count"": ""96""
+  }]
+}","{
+  ""top_client_name"": [{
+    ""value"": null,
+    ""count"": ""96""
+  }]
+}","{
+  ""top_mss"": [{
+    ""value"": null,
+    ""count"": ""96""
+  }]
+}",
+probe_v6_hlim64_mss1400_win64400,not_in_ndt7,105,"{
+  ""top_as_name"": [{
+    ""value"": null,
+    ""count"": ""105""
+  }]
+}","{
+  ""top_client_name"": [{
+    ""value"": null,
+    ""count"": ""105""
+  }]
+}","{
+  ""top_mss"": [{
+    ""value"": null,
+    ""count"": ""105""
+  }]
+}",

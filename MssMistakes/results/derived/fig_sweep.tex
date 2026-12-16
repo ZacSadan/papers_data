@@ -1,0 +1,44 @@
+\begin{tikzpicture}
+\begin{axis}[
+  width=0.52\linewidth, height=5.6cm,
+  xmin=1200, xmax=1460, ymin=0, ymax=100,
+  xtick={1200,1260,1320,1380,1440},
+  xticklabel style={/pgf/number format/1000 sep=, font=\scriptsize},
+  yticklabel style={font=\scriptsize},
+  title={IPv4}, title style={font=\small},
+  grid=major, grid style={gray!20},
+  xlabel={Threshold $T$ (MSS)}, ylabel={Tests with MSS $<T$ (\%)}, legend columns=2, legend style={font=\scriptsize, /tikz/every even column/.append style={column sep=6pt}}, legend to name=legsweep,
+]
+\addplot[black, very thick] coordinates {(1200,0.4) (1210,0.5) (1220,0.5) (1230,0.9) (1240,0.9) (1250,1.6) (1260,5.1) (1270,6.4) (1280,7.7) (1290,10.5) (1300,10.6) (1310,12.4) (1320,13.1) (1330,13.8) (1340,14.1) (1350,15.4) (1360,16.5) (1370,19.9) (1380,20.3) (1390,23.0) (1400,23.7) (1410,32.8) (1420,40.7) (1430,43.0) (1440,43.7) (1450,50.2) (1460,64.0)};
+\addlegendentry{Unlabelled tests}
+\addplot[red!75!black, thick, mark=*, mark size=1pt] coordinates {(1200,4.1) (1210,4.2) (1220,4.2) (1230,5.4) (1240,5.4) (1250,26.6) (1260,26.8) (1270,27.4) (1280,27.6) (1290,34.3) (1300,34.3) (1310,34.5) (1320,34.6) (1330,36.7) (1340,51.7) (1350,81.1) (1360,81.3) (1370,81.5) (1380,81.5) (1390,83.3) (1400,83.3) (1410,83.4) (1420,83.4) (1430,83.4) (1440,83.4) (1450,83.4) (1460,83.4)};
+\addlegendentry{Mullvad WireGuard blocks}
+\addplot[blue!70!black, thick, dashed] coordinates {(1200,0.0) (1210,0.0) (1220,0.0) (1230,0.0) (1240,0.0) (1250,0.0) (1260,0.0) (1270,0.0) (1280,0.0) (1290,0.0) (1300,0.0) (1310,0.0) (1320,0.0) (1330,0.0) (1340,0.0) (1350,0.0) (1360,0.0) (1370,0.0) (1380,0.0) (1390,4.7) (1400,21.0) (1410,21.0) (1420,21.0) (1430,21.0) (1440,43.6) (1450,43.7) (1460,43.7)};
+\addlegendentry{Private Relay, all}
+\addplot[orange!80!black, thick, dotted] coordinates {(1200,0.0) (1210,0.0) (1220,0.1) (1230,0.1) (1240,0.1) (1250,4.1) (1260,4.2) (1270,4.2) (1280,4.2) (1290,4.3) (1300,4.3) (1310,4.4) (1320,4.4) (1330,4.5) (1340,12.9) (1350,13.6) (1360,13.8) (1370,14.8) (1380,14.9) (1390,17.6) (1400,20.2) (1410,20.4) (1420,20.4) (1430,20.4) (1440,24.0) (1450,24.1) (1460,24.1)};
+\addlegendentry{X4BNet VPN ranges}
+\draw[gray, densely dashed] (axis cs:1400,0) -- (axis cs:1400,100);
+\end{axis}
+\end{tikzpicture}\hfill
+\begin{tikzpicture}
+\begin{axis}[
+  width=0.52\linewidth, height=5.6cm,
+  xmin=1200, xmax=1450, ymin=0, ymax=100,
+  xtick={1200,1260,1320,1380,1440},
+  xticklabel style={/pgf/number format/1000 sep=, font=\scriptsize},
+  yticklabel style={font=\scriptsize},
+  title={IPv6}, title style={font=\small},
+  grid=major, grid style={gray!20},
+  xlabel={Threshold $T$ (MSS)},
+]
+\addplot[black, very thick] coordinates {(1200,0.0) (1210,0.0) (1220,0.0) (1230,0.8) (1240,5.9) (1250,7.7) (1260,12.2) (1270,12.2) (1280,12.3) (1290,15.8) (1300,16.6) (1310,27.6) (1320,27.8) (1330,28.6) (1340,28.7) (1350,33.8) (1360,34.2) (1370,37.5) (1380,41.4) (1390,46.7) (1400,51.6) (1410,52.9) (1420,54.9) (1430,58.0) (1440,68.0) (1450,100.0)};
+%\addlegendentry{Unlabelled tests}
+\addplot[red!75!black, thick, mark=*, mark size=1pt] coordinates {(1200,1.9) (1210,2.1) (1220,2.1) (1230,63.4) (1240,63.4) (1250,64.5) (1260,64.5) (1270,72.5) (1280,72.5) (1290,72.8) (1300,72.8) (1310,74.2) (1320,74.4) (1330,82.5) (1340,82.5) (1350,82.5) (1360,82.5) (1370,83.8) (1380,83.8) (1390,84.1) (1400,84.1) (1410,84.1) (1420,84.1) (1430,84.1) (1440,84.1) (1450,100.0)};
+%\addlegendentry{Mullvad WireGuard blocks}
+\addplot[blue!70!black, thick, dashed] coordinates {(1200,0.0) (1210,0.0) (1220,0.0) (1230,30.0) (1240,30.0) (1250,30.0) (1260,30.0) (1270,30.0) (1280,30.0) (1290,30.0) (1300,30.0) (1310,30.0) (1320,30.0) (1330,30.0) (1340,30.0) (1350,30.0) (1360,30.0) (1370,83.3) (1380,83.3) (1390,83.3) (1400,83.3) (1410,83.3) (1420,83.3) (1430,83.3) (1440,83.3) (1450,100.0)};
+%\addlegendentry{Private Relay, all}
+\draw[gray, densely dashed] (axis cs:1400,0) -- (axis cs:1400,100);
+\end{axis}
+\end{tikzpicture}
+
+\vspace{2pt}\ref{legsweep}

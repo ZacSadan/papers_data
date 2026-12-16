@@ -1,0 +1,2012 @@
+v6,label,asn,as_name,tests,clients,max_tests_per_client,pct_lt_1420,pct_lt_1400,pct_lt_1380,pct_lt_1360,pct_lt_1300,pct_lt_1400_cap10,pct_lt_1400_cap1,pct_lt_1400_old,top_mss,top_client
+true,mullvad_bridge:entry:same_net,9009,M247 Ltd,128,46,21,57.0,57.0,57.0,56.3,51.6,54.4,75.6,57.0,"{
+  ""top_mss"": [{
+    ""value"": ""1440"",
+    ""count"": ""55""
+  }, {
+    ""value"": ""1220"",
+    ""count"": ""29""
+  }, {
+    ""value"": ""1252"",
+    ""count"": ""21""
+  }, {
+    ""value"": ""1192"",
+    ""count"": ""7""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""7""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""117""
+  }, {
+    ""value"": ""highspeedinternet-speedtest"",
+    ""count"": ""5""
+  }, {
+    ""value"": ""ndt7-android"",
+    ""count"": ""3""
+  }]
+}"
+false,mullvad_bridge:entry:same_net,9009,M247 Ltd,53,13,13,11.3,11.3,11.3,11.3,7.5,12.2,38.5,11.3,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""47""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""4""
+  }, {
+    ""value"": ""1308"",
+    ""count"": ""1""
+  }, {
+    ""value"": ""1340"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""52""
+  }, {
+    ""value"": null,
+    ""count"": ""1""
+  }]
+}"
+false,mullvad_bridge:entry:same_net,39351,31173 Services AB,35,16,11,100.0,100.0,100.0,100.0,17.1,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1340"",
+    ""count"": ""29""
+  }, {
+    ""value"": ""1180"",
+    ""count"": ""4""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""2""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""25""
+  }, {
+    ""value"": ""speed.is"",
+    ""count"": ""8""
+  }, {
+    ""value"": ""fing-mlab-ndt7"",
+    ""count"": ""2""
+  }]
+}"
+false,mullvad_wireguard:entry:same_net,212238,,763,368,12,71.6,71.6,68.9,68.5,21.0,71.6,75.0,71.6,"{
+  ""top_mss"": [{
+    ""value"": ""1330"",
+    ""count"": ""246""
+  }, {
+    ""value"": ""1460"",
+    ""count"": ""217""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""118""
+  }, {
+    ""value"": ""1340"",
+    ""count"": ""106""
+  }, {
+    ""value"": ""1380"",
+    ""count"": ""19""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""713""
+  }, {
+    ""value"": null,
+    ""count"": ""13""
+  }, {
+    ""value"": ""ndt7-client-ios"",
+    ""count"": ""10""
+  }]
+}"
+true,mullvad_wireguard:entry:same_net,9009,M247 Ltd,427,122,22,76.3,76.3,75.9,74.7,73.1,72.9,73.7,76.3,"{
+  ""top_mss"": [{
+    ""value"": ""1220"",
+    ""count"": ""293""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""101""
+  }, {
+    ""value"": ""1260"",
+    ""count"": ""8""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""8""
+  }, {
+    ""value"": ""1320"",
+    ""count"": ""7""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""392""
+  }, {
+    ""value"": null,
+    ""count"": ""15""
+  }, {
+    ""value"": ""ndt7-android"",
+    ""count"": ""8""
+  }]
+}"
+false,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",305,185,33,99.7,99.7,99.7,99.7,42.0,99.6,99.5,99.7,"{
+  ""top_mss"": [{
+    ""value"": ""1340"",
+    ""count"": ""171""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""85""
+  }, {
+    ""value"": ""1285"",
+    ""count"": ""13""
+  }, {
+    ""value"": ""1280"",
+    ""count"": ""11""
+  }, {
+    ""value"": ""1220"",
+    ""count"": ""5""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""289""
+  }, {
+    ""value"": null,
+    ""count"": ""6""
+  }, {
+    ""value"": ""fing-mlab-ndt7"",
+    ""count"": ""4""
+  }]
+}"
+false,mullvad_wireguard:entry:same_net,9009,M247 Ltd,294,207,10,83.0,82.3,80.3,79.9,40.8,82.3,87.0,82.3,"{
+  ""top_mss"": [{
+    ""value"": ""1340"",
+    ""count"": ""100""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""77""
+  }, {
+    ""value"": ""1460"",
+    ""count"": ""50""
+  }, {
+    ""value"": ""1280"",
+    ""count"": ""17""
+  }, {
+    ""value"": ""1320"",
+    ""count"": ""9""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""284""
+  }, {
+    ""value"": null,
+    ""count"": ""4""
+  }, {
+    ""value"": ""ndt7-android"",
+    ""count"": ""2""
+  }]
+}"
+true,mullvad_wireguard:entry:same_net,11878,"tzulo, inc.",116,71,7,95.7,95.7,95.7,95.7,75.9,95.7,94.4,95.7,"{
+  ""top_mss"": [{
+    ""value"": ""1220"",
+    ""count"": ""66""
+  }, {
+    ""value"": ""1260"",
+    ""count"": ""19""
+  }, {
+    ""value"": ""1320"",
+    ""count"": ""16""
+  }, {
+    ""value"": ""1300"",
+    ""count"": ""6""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""5""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""111""
+  }, {
+    ""value"": ""highspeedinternet-speedtest"",
+    ""count"": ""3""
+  }, {
+    ""value"": ""iyen-speedtest-android"",
+    ""count"": ""2""
+  }]
+}"
+true,mullvad_wireguard:entry:same_net,60068,Datacamp Limited,112,34,21,100.0,100.0,100.0,100.0,63.4,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1220"",
+    ""count"": ""56""
+  }, {
+    ""value"": ""1320"",
+    ""count"": ""40""
+  }, {
+    ""value"": ""1260"",
+    ""count"": ""11""
+  }, {
+    ""value"": ""1266"",
+    ""count"": ""4""
+  }, {
+    ""value"": ""1300"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""108""
+  }, {
+    ""value"": ""speed-measurementlab-net"",
+    ""count"": ""2""
+  }, {
+    ""value"": null,
+    ""count"": ""2""
+  }]
+}"
+false,mullvad_wireguard:entry:same_net,39351,31173 Services AB,63,45,5,100.0,100.0,100.0,100.0,47.6,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1340"",
+    ""count"": ""33""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""13""
+  }, {
+    ""value"": ""1280"",
+    ""count"": ""5""
+  }, {
+    ""value"": ""1180"",
+    ""count"": ""5""
+  }, {
+    ""value"": ""1265"",
+    ""count"": ""3""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""55""
+  }, {
+    ""value"": ""fing-mlab-ndt7"",
+    ""count"": ""7""
+  }, {
+    ""value"": ""auvik_netmon"",
+    ""count"": ""1""
+  }]
+}"
+false,mullvad_wireguard:entry:same_net,43357,Owl Limited,44,26,8,100.0,100.0,100.0,100.0,34.1,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1340"",
+    ""count"": ""20""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""13""
+  }, {
+    ""value"": ""1320"",
+    ""count"": ""9""
+  }, {
+    ""value"": ""1280"",
+    ""count"": ""1""
+  }, {
+    ""value"": ""536"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""41""
+  }, {
+    ""value"": null,
+    ""count"": ""2""
+  }, {
+    ""value"": ""ndt7-client-ios"",
+    ""count"": ""1""
+  }]
+}"
+false,mullvad_wireguard:entry:same_net,136557,Host Universal Pty Ltd,43,21,15,81.4,81.4,76.7,76.7,55.8,78.9,75.0,81.4,"{
+  ""top_mss"": [{
+    ""value"": ""1285"",
+    ""count"": ""15""
+  }, {
+    ""value"": ""1340"",
+    ""count"": ""9""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""8""
+  }, {
+    ""value"": ""1460"",
+    ""count"": ""8""
+  }, {
+    ""value"": ""1380"",
+    ""count"": ""2""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""41""
+  }, {
+    ""value"": null,
+    ""count"": ""1""
+  }, {
+    ""value"": ""fing-mlab-ndt7"",
+    ""count"": ""1""
+  }]
+}"
+true,mullvad_wireguard:entry:same_net,43357,Owl Limited,31,10,7,100.0,100.0,100.0,100.0,93.5,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1220"",
+    ""count"": ""15""
+  }, {
+    ""value"": ""1024"",
+    ""count"": ""13""
+  }, {
+    ""value"": ""1320"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""1260"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""31""
+  }]
+}"
+false,mullvad_wireguard:entry:same_net,21859,Zenlayer Inc,31,18,5,100.0,100.0,100.0,100.0,67.7,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1340"",
+    ""count"": ""10""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""9""
+  }, {
+    ""value"": ""1120"",
+    ""count"": ""5""
+  }, {
+    ""value"": ""1280"",
+    ""count"": ""3""
+  }, {
+    ""value"": ""1285"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""20""
+  }, {
+    ""value"": ""highspeedinternet-speedtest"",
+    ""count"": ""9""
+  }, {
+    ""value"": ""Cox"",
+    ""count"": ""2""
+  }]
+}"
+false,mullvad_wireguard:entry:same_net,1030,GONET,24,13,4,100.0,100.0,100.0,100.0,45.8,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1340"",
+    ""count"": ""13""
+  }, {
+    ""value"": ""1120"",
+    ""count"": ""5""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""5""
+  }, {
+    ""value"": ""1265"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""22""
+  }, {
+    ""value"": ""GoToMyPC"",
+    ""count"": ""2""
+  }]
+}"
+false,mullvad_wireguard:entry:same_net,197706,Keminet Ltd.,18,15,3,100.0,100.0,100.0,100.0,50.0,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1340"",
+    ""count"": ""9""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""3""
+  }, {
+    ""value"": ""1286"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""1280"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""1160"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""18""
+  }]
+}"
+true,mullvad_wireguard:entry:same_net,39351,31173 Services AB,17,7,5,100.0,100.0,100.0,100.0,76.5,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1220"",
+    ""count"": ""10""
+  }, {
+    ""value"": ""1320"",
+    ""count"": ""3""
+  }, {
+    ""value"": ""1260"",
+    ""count"": ""3""
+  }, {
+    ""value"": ""1300"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""15""
+  }, {
+    ""value"": ""highspeedinternet-speedtest"",
+    ""count"": ""2""
+  }]
+}"
+false,mullvad_wireguard:entry:same_net,60068,Datacamp Limited,16,11,3,81.3,81.3,81.3,81.3,43.8,81.3,90.9,81.3,"{
+  ""top_mss"": [{
+    ""value"": ""1240"",
+    ""count"": ""5""
+  }, {
+    ""value"": ""1320"",
+    ""count"": ""3""
+  }, {
+    ""value"": ""1340"",
+    ""count"": ""3""
+  }, {
+    ""value"": ""1460"",
+    ""count"": ""3""
+  }, {
+    ""value"": ""1285"",
+    ""count"": ""2""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""16""
+  }]
+}"
+true,mullvad_wireguard:entry:same_net,21859,Zenlayer Inc,16,4,10,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1220"",
+    ""count"": ""15""
+  }, {
+    ""value"": ""1260"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""16""
+  }]
+}"
+false,mullvad_wireguard:entry:same_net,394256,Tech Futures Interactive Inc.,14,8,3,100.0,100.0,85.7,85.7,14.3,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1340"",
+    ""count"": ""8""
+  }, {
+    ""value"": ""1320"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""1380"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""1285"",
+    ""count"": ""1""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""14""
+  }]
+}"
+false,mullvad_wireguard:entry:same_net,50304,Blix Solutions AS,12,8,5,100.0,100.0,100.0,100.0,25.0,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1340"",
+    ""count"": ""9""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""1285"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""12""
+  }]
+}"
+true,mullvad_wireguard:entry:same_net,136557,Host Universal Pty Ltd,12,7,3,75.0,75.0,75.0,50.0,41.7,75.0,85.7,75.0,"{
+  ""top_mss"": [{
+    ""value"": ""1440"",
+    ""count"": ""3""
+  }, {
+    ""value"": ""1360"",
+    ""count"": ""3""
+  }, {
+    ""value"": ""1220"",
+    ""count"": ""3""
+  }, {
+    ""value"": ""1260"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""1320"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""8""
+  }, {
+    ""value"": ""highspeedinternet-speedtest"",
+    ""count"": ""2""
+  }, {
+    ""value"": null,
+    ""count"": ""2""
+  }]
+}"
+false,mullvad_wireguard:entry:same_net,397668,,11,8,2,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1024"",
+    ""count"": ""11""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""10""
+  }, {
+    ""value"": ""speed-measurementlab-net"",
+    ""count"": ""1""
+  }]
+}"
+false,mullvad_wireguard:entry:same_net,23959,Owl Limited,10,6,3,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1240"",
+    ""count"": ""8""
+  }, {
+    ""value"": ""1280"",
+    ""count"": ""1""
+  }, {
+    ""value"": ""1285"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""10""
+  }]
+}"
+false,mullvad_wireguard:entry:same_net,197854,Home Broker Nieruchomosci S.A.,10,10,1,100.0,100.0,100.0,100.0,40.0,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1340"",
+    ""count"": ""4""
+  }, {
+    ""value"": ""1320"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""1265"",
+    ""count"": ""1""
+  }, {
+    ""value"": ""1180"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""9""
+  }, {
+    ""value"": ""highspeedinternet-speedtest"",
+    ""count"": ""1""
+  }]
+}"
+false,mullvad_wireguard:entry:same_net,9312,xTom Hong Kong Limited,10,6,3,100.0,100.0,100.0,100.0,90.0,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1285"",
+    ""count"": ""4""
+  }, {
+    ""value"": ""1260"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""1180"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""1320"",
+    ""count"": ""1""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""10""
+  }]
+}"
+true,mullvad_wireguard:entry:same_net,212238,,9,6,4,100.0,100.0,100.0,100.0,88.9,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1220"",
+    ""count"": ""6""
+  }, {
+    ""value"": ""1260"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""1300"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""8""
+  }, {
+    ""value"": ""highspeedinternet-speedtest"",
+    ""count"": ""1""
+  }]
+}"
+false,mullvad_wireguard:entry:same_net,400882,,8,7,2,100.0,100.0,100.0,100.0,62.5,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1240"",
+    ""count"": ""3""
+  }, {
+    ""value"": ""1340"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""1020"",
+    ""count"": ""1""
+  }, {
+    ""value"": ""1320"",
+    ""count"": ""1""
+  }, {
+    ""value"": ""1280"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""7""
+  }, {
+    ""value"": ""highspeedinternet-speedtest"",
+    ""count"": ""1""
+  }]
+}"
+false,mullvad_wireguard:entry:same_net,32727,SB Professional Services,8,7,2,100.0,100.0,100.0,100.0,25.0,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1340"",
+    ""count"": ""6""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""2""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""6""
+  }, {
+    ""value"": ""highspeedinternet-speedtest"",
+    ""count"": ""2""
+  }]
+}"
+false,mullvad_wireguard:entry:same_net,17243,BRTRC,8,7,2,100.0,100.0,100.0,100.0,12.5,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1340"",
+    ""count"": ""7""
+  }, {
+    ""value"": ""1280"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""8""
+  }]
+}"
+true,mullvad_wireguard:entry:same_net,6233,Netrus,7,1,7,42.9,42.9,42.9,42.9,42.9,42.9,0.0,42.9,"{
+  ""top_mss"": [{
+    ""value"": ""1440"",
+    ""count"": ""4""
+  }, {
+    ""value"": ""1220"",
+    ""count"": ""3""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""7""
+  }]
+}"
+true,mullvad_wireguard:entry:same_net,1030,GONET,7,2,6,100.0,100.0,100.0,100.0,57.1,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1220"",
+    ""count"": ""3""
+  }, {
+    ""value"": ""1320"",
+    ""count"": ""3""
+  }, {
+    ""value"": ""1260"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""7""
+  }]
+}"
+false,mullvad_wireguard:entry:same_net,399737,,7,6,2,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1024"",
+    ""count"": ""7""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""7""
+  }]
+}"
+true,mullvad_wireguard:entry:same_net,394256,Tech Futures Interactive Inc.,6,3,3,100.0,100.0,100.0,83.3,83.3,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1220"",
+    ""count"": ""3""
+  }, {
+    ""value"": ""1260"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""1360"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""6""
+  }]
+}"
+false,mullvad_wireguard:entry:same_net,25737,TechSpace Inc.,5,4,2,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1024"",
+    ""count"": ""5""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""5""
+  }]
+}"
+false,mullvad_wireguard:entry:same_net,399935,,5,5,1,100.0,100.0,100.0,100.0,40.0,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1340"",
+    ""count"": ""3""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""2""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""5""
+  }]
+}"
+true,mullvad_wireguard:entry:same_net,51852,Private Layer INC,5,2,3,100.0,100.0,100.0,100.0,60.0,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1220"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""1320"",
+    ""count"": ""1""
+  }, {
+    ""value"": ""1280"",
+    ""count"": ""1""
+  }, {
+    ""value"": ""1300"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""highspeedinternet-speedtest"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""speed-measurementlab-net-1"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""ist"",
+    ""count"": ""1""
+  }]
+}"
+true,mullvad_wireguard:entry:same_net,30671,Helicopter Association International,3,1,3,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1220"",
+    ""count"": ""3""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""3""
+  }]
+}"
+true,mullvad_wireguard:entry:same_net,400882,,3,1,3,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1220"",
+    ""count"": ""3""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""3""
+  }]
+}"
+true,mullvad_wireguard:entry:same_net,9312,xTom Hong Kong Limited,3,1,3,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1220"",
+    ""count"": ""3""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""3""
+  }]
+}"
+false,mullvad_wireguard:entry:same_net,30671,Helicopter Association International,3,3,1,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1240"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""1285"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""3""
+  }]
+}"
+true,mullvad_wireguard:entry:same_net,399935,,3,1,3,100.0,100.0,100.0,100.0,66.7,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1220"",
+    ""count"": ""1""
+  }, {
+    ""value"": ""1260"",
+    ""count"": ""1""
+  }, {
+    ""value"": ""1320"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""speed-measurementlab-net"",
+    ""count"": ""1""
+  }]
+}"
+true,mullvad_wireguard:entry:same_net,23959,Owl Limited,2,1,2,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1220"",
+    ""count"": ""2""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""2""
+  }]
+}"
+true,mullvad_wireguard:entry:same_net,17243,BRTRC,1,1,1,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1220"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""1""
+  }]
+}"
+false,mullvad_wireguard:entry:same_net,3170,Galatea FHU Dominik Budzowski,1,1,1,100.0,100.0,100.0,100.0,0.0,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1340"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""1""
+  }]
+}"
+false,x4bnet_vpn:range:exact,212238,,12069,6520,26,18.8,18.6,15.8,14.3,5.7,18.9,17.5,18.5,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""9787""
+  }, {
+    ""value"": ""1330"",
+    ""count"": ""971""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""631""
+  }, {
+    ""value"": ""1380"",
+    ""count"": ""305""
+  }, {
+    ""value"": ""1360"",
+    ""count"": ""175""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""11310""
+  }, {
+    ""value"": null,
+    ""count"": ""141""
+  }, {
+    ""value"": ""ndt7-client-ios"",
+    ""count"": ""126""
+  }]
+}"
+false,x4bnet_vpn:range:exact,54113,Fastly,5373,1282,88,19.5,19.4,0.0,0.0,0.0,18.5,17.0,19.4,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""2848""
+  }, {
+    ""value"": ""1436"",
+    ""count"": ""1472""
+  }, {
+    ""value"": ""1396"",
+    ""count"": ""1039""
+  }, {
+    ""value"": ""1392"",
+    ""count"": ""6""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""6""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""5042""
+  }, {
+    ""value"": ""highspeedinternet-speedtest"",
+    ""count"": ""248""
+  }, {
+    ""value"": null,
+    ""count"": ""51""
+  }]
+}"
+false,x4bnet_vpn:range:exact,136787,TEFINCOM S.A.,3913,2308,25,0.1,0.1,0.1,0.1,0.0,0.1,0.1,0.1,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""3911""
+  }, {
+    ""value"": ""1310"",
+    ""count"": ""1""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""3717""
+  }, {
+    ""value"": ""ndt7-client-ios"",
+    ""count"": ""62""
+  }, {
+    ""value"": ""fing-mlab-ndt7"",
+    ""count"": ""35""
+  }]
+}"
+false,x4bnet_vpn:range:exact,9009,M247 Ltd,3436,1513,42,43.2,42.9,37.3,34.7,13.4,43.5,50.0,42.9,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""1951""
+  }, {
+    ""value"": ""1330"",
+    ""count"": ""623""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""405""
+  }, {
+    ""value"": ""1380"",
+    ""count"": ""188""
+  }, {
+    ""value"": ""1360"",
+    ""count"": ""71""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""3124""
+  }, {
+    ""value"": ""ndt7-client-ios"",
+    ""count"": ""94""
+  }, {
+    ""value"": null,
+    ""count"": ""88""
+  }]
+}"
+false,x4bnet_vpn:range:exact,208172,,1207,318,30,0.7,0.7,0.4,0.4,0.4,0.8,2.9,0.7,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""1198""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""4""
+  }, {
+    ""value"": ""1380"",
+    ""count"": ""4""
+  }, {
+    ""value"": ""1220"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""1142""
+  }, {
+    ""value"": ""ndt7-android"",
+    ""count"": ""17""
+  }, {
+    ""value"": ""ndt7-android-java"",
+    ""count"": ""14""
+  }]
+}"
+false,x4bnet_vpn:range:exact,207137,LEXELL MICHAL SZYDLOWSKI,1103,664,17,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""1103""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""1071""
+  }, {
+    ""value"": ""fing-mlab-ndt7"",
+    ""count"": ""10""
+  }, {
+    ""value"": ""ndt7-android"",
+    ""count"": ""7""
+  }]
+}"
+false,x4bnet_vpn:range:exact,209854,,845,416,16,79.3,79.3,79.3,79.3,0.0,78.8,73.0,79.3,"{
+  ""top_mss"": [{
+    ""value"": ""1330"",
+    ""count"": ""670""
+  }, {
+    ""value"": ""1460"",
+    ""count"": ""175""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""797""
+  }, {
+    ""value"": ""speed-measurementlab-net"",
+    ""count"": ""10""
+  }, {
+    ""value"": ""iyen-speedtest-android"",
+    ""count"": ""9""
+  }]
+}"
+false,x4bnet_vpn:range:exact,199218,SAS Neo Services,447,175,33,13.2,13.2,9.2,7.6,6.3,13.9,22.0,13.2,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""388""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""28""
+  }, {
+    ""value"": ""1380"",
+    ""count"": ""18""
+  }, {
+    ""value"": ""1360"",
+    ""count"": ""7""
+  }, {
+    ""value"": ""1352"",
+    ""count"": ""6""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""435""
+  }, {
+    ""value"": ""ndt7-client-ios"",
+    ""count"": ""4""
+  }, {
+    ""value"": ""highspeedinternet-speedtest"",
+    ""count"": ""2""
+  }]
+}"
+false,x4bnet_vpn:range:exact,36183,"Akamai Technologies, Inc.",316,228,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""316""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""313""
+  }, {
+    ""value"": ""speed.is"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""speed-measurementlab-net"",
+    ""count"": ""1""
+  }]
+}"
+false,x4bnet_vpn:range:exact,13335,"Cloudflare, Inc.",203,118,13,100.0,100.0,0.0,0.0,0.0,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1380"",
+    ""count"": ""203""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""201""
+  }, {
+    ""value"": ""zoneadsl-speedtest"",
+    ""count"": ""2""
+  }]
+}"
+false,x4bnet_vpn:range:exact,398391,,155,74,15,100.0,100.0,100.0,100.0,0.0,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1340"",
+    ""count"": ""141""
+  }, {
+    ""value"": ""1353"",
+    ""count"": ""14""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""148""
+  }, {
+    ""value"": ""GoToMyPC"",
+    ""count"": ""5""
+  }, {
+    ""value"": null,
+    ""count"": ""2""
+  }]
+}"
+false,x4bnet_vpn:range:exact,136557,Host Universal Pty Ltd,22,8,13,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""22""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""22""
+  }]
+}"
+false,x4bnet_vpn:range:exact,49981,WorldStream B.V.,14,10,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""14""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""14""
+  }]
+}"
+false,x4bnet_vpn:range:exact,207957,,12,9,4,83.3,83.3,83.3,83.3,8.3,83.3,77.8,83.3,"{
+  ""top_mss"": [{
+    ""value"": ""1300"",
+    ""count"": ""6""
+  }, {
+    ""value"": ""1336"",
+    ""count"": ""3""
+  }, {
+    ""value"": ""1460"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""12""
+  }]
+}"
+false,x4bnet_vpn:range:exact,43350,NForce Entertainment B.V.,6,4,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""6""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""6""
+  }]
+}"
+false,x4bnet_vpn:range:exact,60068,Datacamp Limited,5,4,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""5""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""4""
+  }, {
+    ""value"": ""ndt7-client-ios"",
+    ""count"": ""1""
+  }]
+}"
+false,x4bnet_vpn:range:exact,209103,,4,4,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""4""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""3""
+  }, {
+    ""value"": null,
+    ""count"": ""1""
+  }]
+}"
+false,x4bnet_vpn:range:exact,215224,,3,2,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""3""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""fing-mlab-ndt7"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""ist"",
+    ""count"": ""1""
+  }]
+}"
+false,x4bnet_vpn:range:exact,46868,VPNET INC,2,2,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"{
+  ""top_mss"": [{
+    ""value"": ""1434"",
+    ""count"": ""2""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ndt7-android"",
+    ""count"": ""2""
+  }]
+}"
+false,x4bnet_vpn:range:exact,32489,Amanah Tech Inc.,2,1,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""2""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""2""
+  }]
+}"
+false,x4bnet_vpn:range:exact,197706,Keminet Ltd.,2,1,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""2""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""2""
+  }]
+}"
+false,x4bnet_vpn:range:exact,25369,Hydra Communications Ltd,2,1,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""2""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""2""
+  }]
+}"
+false,x4bnet_vpn:range:exact,206092,Security Firewall Limited,2,2,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""2""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""2""
+  }]
+}"
+false,x4bnet_vpn:range:exact,63023,GTHost,1,1,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""1""
+  }]
+}"
+false,x4bnet_vpn:range:exact,,,1,1,5,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""1""
+  }]
+}"
+false,x4bnet_vpn:range:exact,62240,Clouvider Limited,1,1,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""1""
+  }]
+}"
+false,x4bnet_vpn:range:exact,206804,ESTNOC-GLOBAL,1,1,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""1""
+  }]
+}"
+false,x4bnet_vpn:range:exact,46475,"Limestone Networks, Inc.",1,1,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""1""
+  }]
+}"
+true,none,13335,"Cloudflare, Inc.",30199,18837,51,100.0,100.0,100.0,0.0,0.0,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1360"",
+    ""count"": ""30199""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""29305""
+  }, {
+    ""value"": null,
+    ""count"": ""378""
+  }, {
+    ""value"": ""highspeedinternet-speedtest"",
+    ""count"": ""195""
+  }]
+}"
+true,none,54113,Fastly,12892,12633,7,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,"{
+  ""top_mss"": [{
+    ""value"": ""1220"",
+    ""count"": ""12892""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""12129""
+  }, {
+    ""value"": ""highspeedinternet-speedtest"",
+    ""count"": ""525""
+  }, {
+    ""value"": null,
+    ""count"": ""162""
+  }]
+}"
+true,none,36183,"Akamai Technologies, Inc.",11931,2661,371,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"{
+  ""top_mss"": [{
+    ""value"": ""1440"",
+    ""count"": ""11931""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""11729""
+  }, {
+    ""value"": null,
+    ""count"": ""86""
+  }, {
+    ""value"": ""highspeedinternet-speedtest"",
+    ""count"": ""80""
+  }]
+}"
+false,none,13335,"Cloudflare, Inc.",3250,842,60,100.0,99.9,0.9,0.6,0.0,99.9,99.8,99.9,"{
+  ""top_mss"": [{
+    ""value"": ""1380"",
+    ""count"": ""3219""
+  }, {
+    ""value"": ""1360"",
+    ""count"": ""10""
+  }, {
+    ""value"": ""1315"",
+    ""count"": ""9""
+  }, {
+    ""value"": ""1327"",
+    ""count"": ""5""
+  }, {
+    ""value"": ""1347"",
+    ""count"": ""2""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""1616""
+  }, {
+    ""value"": null,
+    ""count"": ""1597""
+  }, {
+    ""value"": ""speed-measurementlab-net-1"",
+    ""count"": ""10""
+  }]
+}"
+false,none,62240,Clouvider Limited,2946,1759,23,21.2,21.2,17.2,17.1,3.1,20.8,16.3,21.1,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""2321""
+  }, {
+    ""value"": ""1330"",
+    ""count"": ""411""
+  }, {
+    ""value"": ""1380"",
+    ""count"": ""106""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""69""
+  }, {
+    ""value"": ""1220"",
+    ""count"": ""15""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""2745""
+  }, {
+    ""value"": ""highspeedinternet-speedtest"",
+    ""count"": ""59""
+  }, {
+    ""value"": ""ndt7-android"",
+    ""count"": ""28""
+  }]
+}"
+false,none,25369,Hydra Communications Ltd,1532,846,124,28.3,28.3,27.2,27.0,3.5,27.7,20.5,28.3,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""1098""
+  }, {
+    ""value"": ""1330"",
+    ""count"": ""339""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""50""
+  }, {
+    ""value"": ""1340"",
+    ""count"": ""17""
+  }, {
+    ""value"": ""1380"",
+    ""count"": ""17""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""1458""
+  }, {
+    ""value"": null,
+    ""count"": ""23""
+  }, {
+    ""value"": ""fing-mlab-ndt7"",
+    ""count"": ""17""
+  }]
+}"
+false,none,63023,GTHost,1299,582,27,76.4,76.4,73.6,65.6,62.4,77.3,78.7,76.4,"{
+  ""top_mss"": [{
+    ""value"": ""1240"",
+    ""count"": ""680""
+  }, {
+    ""value"": ""1460"",
+    ""count"": ""306""
+  }, {
+    ""value"": ""1360"",
+    ""count"": ""99""
+  }, {
+    ""value"": ""1250"",
+    ""count"": ""65""
+  }, {
+    ""value"": ""1220"",
+    ""count"": ""58""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""1211""
+  }, {
+    ""value"": ""highspeedinternet-speedtest"",
+    ""count"": ""33""
+  }, {
+    ""value"": ""ndt7-client-ios"",
+    ""count"": ""19""
+  }]
+}"
+false,none,206092,Security Firewall Limited,1184,1064,6,2.6,2.6,2.2,2.2,2.0,2.6,1.8,2.5,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""1153""
+  }, {
+    ""value"": ""1131"",
+    ""count"": ""14""
+  }, {
+    ""value"": ""1399"",
+    ""count"": ""4""
+  }, {
+    ""value"": ""1255"",
+    ""count"": ""4""
+  }, {
+    ""value"": ""927"",
+    ""count"": ""3""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""1103""
+  }, {
+    ""value"": ""highspeedinternet-speedtest"",
+    ""count"": ""22""
+  }, {
+    ""value"": ""GoToMyPC"",
+    ""count"": ""16""
+  }]
+}"
+false,none,60068,Datacamp Limited,1166,553,26,68.0,67.4,57.2,54.1,21.2,69.9,73.8,67.3,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""373""
+  }, {
+    ""value"": ""1330"",
+    ""count"": ""331""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""219""
+  }, {
+    ""value"": ""1380"",
+    ""count"": ""115""
+  }, {
+    ""value"": ""1360"",
+    ""count"": ""34""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""1037""
+  }, {
+    ""value"": ""highspeedinternet-speedtest"",
+    ""count"": ""33""
+  }, {
+    ""value"": ""ndt7-client-ios"",
+    ""count"": ""32""
+  }]
+}"
+false,none,21859,Zenlayer Inc,1025,642,9,55.2,53.4,25.5,22.4,21.5,53.4,52.0,53.3,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""453""
+  }, {
+    ""value"": ""1380"",
+    ""count"": ""282""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""211""
+  }, {
+    ""value"": ""1360"",
+    ""count"": ""31""
+  }, {
+    ""value"": ""1400"",
+    ""count"": ""12""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""918""
+  }, {
+    ""value"": null,
+    ""count"": ""33""
+  }, {
+    ""value"": ""highspeedinternet-speedtest"",
+    ""count"": ""22""
+  }]
+}"
+true,none,9009,M247 Ltd,819,184,22,16.2,16.2,16.2,16.1,16.1,16.8,23.9,16.2,"{
+  ""top_mss"": [{
+    ""value"": ""1440"",
+    ""count"": ""686""
+  }, {
+    ""value"": ""1220"",
+    ""count"": ""109""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""14""
+  }, {
+    ""value"": ""1192"",
+    ""count"": ""7""
+  }, {
+    ""value"": ""1260"",
+    ""count"": ""2""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""487""
+  }, {
+    ""value"": null,
+    ""count"": ""295""
+  }, {
+    ""value"": ""speed-measurementlab-net"",
+    ""count"": ""15""
+  }]
+}"
+true,none,60068,Datacamp Limited,764,245,20,9.6,9.6,9.6,4.3,4.3,9.6,7.3,9.6,"{
+  ""top_mss"": [{
+    ""value"": ""1440"",
+    ""count"": ""691""
+  }, {
+    ""value"": ""1360"",
+    ""count"": ""40""
+  }, {
+    ""value"": ""1220"",
+    ""count"": ""33""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""657""
+  }, {
+    ""value"": null,
+    ""count"": ""63""
+  }, {
+    ""value"": ""ndt7-android"",
+    ""count"": ""15""
+  }]
+}"
+true,none,212238,,639,150,28,3.0,3.0,3.0,2.2,2.0,3.4,6.8,3.0,"{
+  ""top_mss"": [{
+    ""value"": ""1440"",
+    ""count"": ""620""
+  }, {
+    ""value"": ""1220"",
+    ""count"": ""13""
+  }, {
+    ""value"": ""1360"",
+    ""count"": ""5""
+  }, {
+    ""value"": ""1340"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""371""
+  }, {
+    ""value"": null,
+    ""count"": ""219""
+  }, {
+    ""value"": ""speed-measurementlab-net"",
+    ""count"": ""30""
+  }]
+}"
+false,none,49981,WorldStream B.V.,573,378,9,59.2,59.2,30.9,30.9,28.3,59.2,58.2,59.2,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""233""
+  }, {
+    ""value"": ""1380"",
+    ""count"": ""162""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""150""
+  }, {
+    ""value"": ""1320"",
+    ""count"": ""10""
+  }, {
+    ""value"": ""1220"",
+    ""count"": ""7""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""556""
+  }, {
+    ""value"": ""speed-measurementlab-net"",
+    ""count"": ""3""
+  }, {
+    ""value"": ""speed.is"",
+    ""count"": ""3""
+  }]
+}"
+false,none,46475,"Limestone Networks, Inc.",367,233,9,95.9,95.6,29.2,28.3,27.8,95.6,96.1,95.6,"{
+  ""top_mss"": [{
+    ""value"": ""1380"",
+    ""count"": ""244""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""101""
+  }, {
+    ""value"": ""1460"",
+    ""count"": ""15""
+  }, {
+    ""value"": ""1360"",
+    ""count"": ""3""
+  }, {
+    ""value"": ""1358"",
+    ""count"": ""2""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""266""
+  }, {
+    ""value"": ""highspeedinternet-speedtest"",
+    ""count"": ""52""
+  }, {
+    ""value"": ""GoToMyPC"",
+    ""count"": ""33""
+  }]
+}"
+false,none,136557,Host Universal Pty Ltd,288,125,15,31.6,31.6,30.9,30.6,0.3,32.5,24.4,31.6,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""197""
+  }, {
+    ""value"": ""1330"",
+    ""count"": ""84""
+  }, {
+    ""value"": ""1358"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""1380"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""277""
+  }, {
+    ""value"": ""ndt7-client-ios"",
+    ""count"": ""9""
+  }, {
+    ""value"": ""speed.is"",
+    ""count"": ""1""
+  }]
+}"
+false,none,54113,Fastly,156,145,3,17.9,17.9,0.0,0.0,0.0,17.9,16.6,17.9,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""85""
+  }, {
+    ""value"": ""1436"",
+    ""count"": ""31""
+  }, {
+    ""value"": ""1396"",
+    ""count"": ""28""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""12""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""147""
+  }, {
+    ""value"": ""highspeedinternet-speedtest"",
+    ""count"": ""4""
+  }, {
+    ""value"": null,
+    ""count"": ""4""
+  }]
+}"
+false,none,197706,Keminet Ltd.,98,37,11,74.5,74.5,31.6,27.6,27.6,74.2,67.6,74.5,"{
+  ""top_mss"": [{
+    ""value"": ""1380"",
+    ""count"": ""39""
+  }, {
+    ""value"": ""1460"",
+    ""count"": ""25""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""24""
+  }, {
+    ""value"": ""1360"",
+    ""count"": ""4""
+  }, {
+    ""value"": ""1060"",
+    ""count"": ""2""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""94""
+  }, {
+    ""value"": ""fing-mlab-ndt7"",
+    ""count"": ""4""
+  }]
+}"
+false,none,43350,NForce Entertainment B.V.,94,49,8,1.1,1.1,1.1,1.1,1.1,1.1,2.3,1.1,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""93""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""90""
+  }, {
+    ""value"": ""ndt7-client-ios"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""ndt7-android"",
+    ""count"": ""1""
+  }]
+}"
+false,none,11878,"tzulo, inc.",87,62,9,34.5,33.3,16.1,14.9,14.9,33.3,30.6,33.3,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""57""
+  }, {
+    ""value"": ""1380"",
+    ""count"": ""14""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""6""
+  }, {
+    ""value"": ""1280"",
+    ""count"": ""6""
+  }, {
+    ""value"": ""1220"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""77""
+  }, {
+    ""value"": ""durid"",
+    ""count"": ""9""
+  }, {
+    ""value"": ""ndt7-client-ios"",
+    ""count"": ""1""
+  }]
+}"
+true,none,49981,WorldStream B.V.,66,31,9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"{
+  ""top_mss"": [{
+    ""value"": ""1440"",
+    ""count"": ""66""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""63""
+  }, {
+    ""value"": ""ndt7-android"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""iyen-speedtest-android"",
+    ""count"": ""1""
+  }]
+}"
+true,none,21859,Zenlayer Inc,38,19,15,2.6,2.6,2.6,2.6,0.0,3.0,5.3,2.6,"{
+  ""top_mss"": [{
+    ""value"": ""1440"",
+    ""count"": ""37""
+  }, {
+    ""value"": ""1328"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""38""
+  }]
+}"
+true,none,63023,GTHost,33,13,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"{
+  ""top_mss"": [{
+    ""value"": ""1440"",
+    ""count"": ""33""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""17""
+  }, {
+    ""value"": null,
+    ""count"": ""7""
+  }, {
+    ""value"": ""highspeedinternet-speedtest"",
+    ""count"": ""6""
+  }]
+}"
+false,none,32489,Amanah Tech Inc.,29,23,4,93.1,93.1,20.7,17.2,13.8,93.1,91.3,93.1,"{
+  ""top_mss"": [{
+    ""value"": ""1380"",
+    ""count"": ""21""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""3""
+  }, {
+    ""value"": ""1460"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""1280"",
+    ""count"": ""1""
+  }, {
+    ""value"": ""1360"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""25""
+  }, {
+    ""value"": ""GoToMyPC"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""ndt7-client-ios"",
+    ""count"": ""1""
+  }]
+}"
+false,none,3170,Galatea FHU Dominik Budzowski,20,14,4,30.0,30.0,5.0,0.0,0.0,30.0,28.6,30.0,"{
+  ""top_mss"": [{
+    ""value"": ""1460"",
+    ""count"": ""10""
+  }, {
+    ""value"": ""1380"",
+    ""count"": ""4""
+  }, {
+    ""value"": ""1440"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""1452"",
+    ""count"": ""2""
+  }, {
+    ""value"": ""1360"",
+    ""count"": ""1""
+  }]
+}","{
+  ""top_client"": [{
+    ""value"": ""ist"",
+    ""count"": ""14""
+  }, {
+    ""value"": ""ndt7-client-go-cmd"",
+    ""count"": ""4""
+  }, {
+    ""value"": null,
+    ""count"": ""2""
+  }]
+}"

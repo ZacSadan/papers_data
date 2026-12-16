@@ -1,0 +1,24 @@
+asn,as_name,tests,slash24s,tests_cap10,pct_lt_1400,pct_lt_1400_cap10,top_mss,top_client_name
+714,Apple Inc.,89,61,89,92.1,92.1,"{
+  ""top_mss"": [{
+    ""value"": ""1350"",
+    ""count"": ""53""
+  }, {
+    ""value"": ""1240"",
+    ""count"": ""12""
+  }, {
+    ""value"": ""1250"",
+    ""count"": ""9""
+  }, {
+    ""value"": ""1460"",
+    ""count"": ""7""
+  }, {
+    ""value"": ""1343"",
+    ""count"": ""4""
+  }]
+}","{
+  ""top_client_name"": [{
+    ""value"": ""ist"",
+    ""count"": ""89""
+  }]
+}"

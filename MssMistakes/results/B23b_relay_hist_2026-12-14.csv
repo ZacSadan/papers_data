@@ -1,0 +1,12 @@
+v6,asn,as_name,mss,tests,tests_cap10
+false,13335,"Cloudflare, Inc.",1380,203,200
+false,36183,"Akamai Technologies, Inc.",1460,316,316
+false,54113,Fastly,1392,6,6
+false,54113,Fastly,1396,1039,691
+false,54113,Fastly,1400,2,1
+false,54113,Fastly,1436,1472,966
+false,54113,Fastly,1440,6,6
+false,54113,Fastly,1460,2848,2093
+true,13335,"Cloudflare, Inc.",1360,22896,22068
+true,36183,"Akamai Technologies, Inc.",1440,11931,6937
+true,54113,Fastly,1220,12452,12452
