@@ -8,7 +8,7 @@ import csv
 import os
 from collections import defaultdict
 
-from n1_tokens import classify
+from n1_tokens import classify   # n1_tokens.py is not released: supply your own classify(asn, as_name) -> class name
 
 R = "results"
 OUT = os.path.join(R, "derived")

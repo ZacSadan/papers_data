@@ -14,7 +14,7 @@ from collections import defaultdict
 from datetime import date, timedelta
 
 sys.path.insert(0, os.path.dirname(__file__))
-from n1_tokens import classify
+from n1_tokens import classify   # n1_tokens.py is not released: supply your own classify(asn, as_name) -> class name
 
 IPV = {"false": "v4", "true": "v6"}
 

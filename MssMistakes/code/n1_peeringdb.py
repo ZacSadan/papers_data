@@ -21,7 +21,7 @@ import sys
 from collections import defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from n1_tokens import classify
+from n1_tokens import classify   # n1_tokens.py is not released: supply your own classify(asn, as_name) -> class name
 
 OURS_VPN = {"hosting", "cloud_platform", "secure_gateway"}  # the paper's "VPN-capable" side
 PDB_GROUP = {

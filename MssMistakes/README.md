@@ -11,7 +11,7 @@ The study uses public Measurement Lab (M-Lab) ndt7 data in BigQuery (`measuremen
 | `code/b*.sql` | BigQuery queries (Standard SQL). Each file's header says what it computes. Queries output counts per network (AS), label or date, never single IP addresses. |
 | `code/b7_inline.py`, `code/b8_vpn_list.py`, `code/b8_inline.py` | Build the Private Relay and VPN queries by inlining the third-party lists. In the released SQL files the inlined list is replaced by a placeholder; rerun these scripts to rebuild them. |
 | `code/b13_gsutil.sh`, `code/syn_extract.py` | Download the packet-capture archives and parse the client SYN of each test. |
-| `code/n1_tokens.py` | Name tokens used to sort networks into classes (mobile, hosting, cloud, secure gateway, ...). |
+| (not released) | The network-class classifier (`n1_tokens.py`, `classify(asn, as_name)`) used by `n1_b20_b23.py`, `n1_b22.py` and `n1_peeringdb.py` is not part of this release; supply your own `classify` to run those scripts. |
 | `code/n1_*.py` | Analysis scripts: tables, figures, confidence intervals, trend checks, PeeringDB comparison. |
 | `results/B*.csv` | Query outputs, named after the query (`B11_...` comes from `code/b11_*.sql`). |
 | `results/derived/` | Outputs of the analysis scripts, including the figure sources. |
